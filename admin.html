@@ -74,6 +74,7 @@
   .dropzone { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 28px 16px; margin-bottom: 12px; border: 2px dashed var(--line); border-radius: 12px; text-align: center; cursor: pointer; }
   .dropzone.over, .dropzone:hover, .dropzone:focus-visible { border-color: var(--accent, #FF3E8A); background: rgba(255,62,138,.06); outline: none; }
   .dropzone.busy { opacity: .7; cursor: progress; }
+  textarea.over { border-color: var(--accent); background: rgba(255,62,138,.06); }
   .search { max-width: 280px; }
   select.filter { width: auto; max-width: 220px; }
   .row .tag { white-space: nowrap; max-width: 260px; overflow: hidden; text-overflow: ellipsis; flex-shrink: 0; }
@@ -1086,10 +1087,23 @@ function bulkPins(m) {
     const n = new Set(ok.map(p => p.item.id)).size;
     out.replaceChildren(
       h('div', null, ok.length ? `${ok.length} pin${ok.length > 1 ? 's' : ''} for ${n} item${n > 1 ? 's' : ''} ready.` : 'Nothing to add yet.'),
-      bad.length ? h('ul', { class: 'errors' }, bad.slice(0, 10).map(b => h('li', null, b)), bad.length > 10 && h('li', null, `…and ${bad.length - 10} more`)) : null);
+      ...(bad.length ? [h('ul', { class: 'errors' }, bad.slice(0, 10).map(b => h('li', null, b)), bad.length > 10 && h('li', null, `…and ${bad.length - 10} more`))] : []));
     return { ok, bad };
   };
   area.addEventListener('input', preview);
+  // A CSV (or TSV / TXT) file fills the box, then shows the same preview before anything is added.
+  const file = h('input', { type: 'file', accept: '.csv,.tsv,.txt,text/csv,text/plain', style: 'display:none' });
+  const load = async f => {
+    if (!f) return;
+    if (f.size > 2_000_000) return toast('That file is over 2 MB. Split it into smaller files.');
+    area.value = (await f.text()).replace(/^\uFEFF/, ''); // drop Excel's byte-order mark
+    preview();
+    toast(`Loaded ${f.name}. Check the count below, then press Add pins.`);
+  };
+  file.addEventListener('change', () => { load(file.files[0]); file.value = ''; });
+  area.addEventListener('dragover', e => { e.preventDefault(); area.classList.add('over'); });
+  area.addEventListener('dragleave', () => area.classList.remove('over'));
+  area.addEventListener('drop', e => { if (e.dataTransfer.files[0]) { e.preventDefault(); area.classList.remove('over'); load(e.dataTransfer.files[0]); } });
   const apply = () => {
     const r = preview();
     if (!r?.ok.length) return toast('No valid lines to add.');
@@ -1105,9 +1119,11 @@ function bulkPins(m) {
   };
   return h('div', { class: 'card' },
     h('b', null, 'Bulk add pins'),
-    h('p', { class: 'hint' }, 'One pin per line: item id or exact name, x, y, then an optional label. x and y are pixels on the full-size map (', h('b', null, `${m.width || '?'}×${m.height || '?'}`), ') or fractions from 0 to 1. Paste from a spreadsheet works too. Lines starting with #, rows without x and y, and columns after the label are skipped.'),
+    h('p', { class: 'hint' }, 'One pin per line: item id or exact name, x, y, then an optional label. x and y are pixels on the full-size map (', h('b', null, `${m.width || '?'}×${m.height || '?'}`), ') or fractions from 0 to 1. Paste, drop a CSV on the box, or use Upload CSV file. Lines starting with #, rows without x and y, and columns after the label are skipped.'),
     area, mode, out,
-    h('div', { class: 'btns', style: 'display:flex;gap:8px;margin-top:8px' }, h('button', { class: 'btn primary', type: 'button', onclick: apply }, 'Add pins')));
+    h('div', { class: 'btns', style: 'display:flex;gap:8px;margin-top:8px' },
+      h('button', { class: 'btn', type: 'button', onclick: () => file.click() }, 'Upload CSV file'), file,
+      h('button', { class: 'btn primary', type: 'button', onclick: apply }, 'Add pins')));
 }
 
 // Pins on the in-app map: click the map image to add one, click a pin to remove it.
