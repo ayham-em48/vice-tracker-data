@@ -191,14 +191,15 @@ const repoUrl = () => `https://github.com/${state.repo}`;
 
 // Key order used when saving, so diffs stay clean when optional fields are added.
 const ORDER = {
-  root: ['$schema', 'version', 'updatedAt', 'update', 'cards', 'ads', 'countdown', 'categories', 'challenges', 'milestones', 'cheats'],
+  root: ['$schema', 'version', 'updatedAt', 'update', 'cards', 'ads', 'countdown', 'mapImage', 'categories', 'challenges', 'milestones', 'cheats'],
   update: ['latestVersion', 'minVersion', 'androidUrl', 'iosUrl', 'title', 'message'],
   card: ['id', 'type', 'categoryId', 'order', 'status', 'title', 'notice', 'comingSoonText', 'badge'],
   badge: ['label', 'style', 'expiresAt'],
   ads: ['enabled', 'nativeEvery', 'listBanner', 'detailBanner'],
   countdown: ['enabled', 'launchDate', 'game', 'outNowLabel', 'outNowDays'],
+  mapImage: ['title', 'image', 'width', 'height', 'tiles', 'tileSize', 'home', 'credit'],
   category: ['id', 'name', 'map', 'items'],
-  item: ['id', 'name', 'description', 'character', 'giver', 'count', 'map', 'spoiler'],
+  item: ['id', 'name', 'description', 'character', 'giver', 'count', 'map', 'pins', 'spoiler'],
   cheat: ['id', 'name', 'effect', 'details', 'tag', 'unlock', 'codes'],
   unlock: ['type', 'group', 'count', 'id'],
   codes: ['playstation', 'xbox'],
@@ -215,6 +216,7 @@ function normalize(d) {
   if (out.update) out.update = ordered(out.update, ORDER.update);
   if (out.ads) out.ads = ordered(out.ads, ORDER.ads);
   if (out.countdown) out.countdown = ordered(out.countdown, ORDER.countdown);
+  if (out.mapImage) out.mapImage = ordered(out.mapImage, ORDER.mapImage);
   if (Array.isArray(out.cards)) out.cards = out.cards.map(c => {
     const card = ordered(c, ORDER.card);
     if (card.badge) card.badge = ordered(card.badge, ORDER.badge);
@@ -510,7 +512,7 @@ function summarize(next, prev) {
   diff('Milestone groups', (next.milestones || []).map(({ items, ...g }) => g), (prev.milestones || []).map(({ items, ...g }) => g));
   diff('Cheats', next.cheats, prev.cheats);
   diff('Home cards', next.cards, prev.cards);
-  for (const [k, label] of [['update', 'Update prompt'], ['ads', 'Ads'], ['countdown', 'Countdown']])
+  for (const [k, label] of [['update', 'Update prompt'], ['ads', 'Ads'], ['countdown', 'Countdown'], ['mapImage', 'Map']])
     if (JSON.stringify(next[k]) !== JSON.stringify(normalize(prev)[k])) out.push(`${label}: changed`);
   return out;
 }
@@ -696,6 +698,7 @@ function sections() {
     ['update', 'Update prompt'],
     ['ads', 'Ads'],
     ['countdown', 'Countdown'],
+    ['mapImage', 'Map'],
     ['cards', 'Home cards', d.cards?.length ?? 0],
     ['Content'],
     ...d.categories.map((c, i) => ['cat:' + i, c.name || c.id || 'New category', c.items.length]),
@@ -773,6 +776,19 @@ function renderSection(main) {
     text(c, 'game', 'Game'),
     text(c, 'outNowLabel', '"Out now" label', { hint: 'Shown instead of the countdown once the date passes.' }),
     num(c, 'outNowDays', 'Show "out now" for (days)', { min: 0 }),
+  )));
+  if (s === 'mapImage') return main.append(...optionalSection('mapImage', 'Map', 'The in-app map. Any image works: upload it here in GitHub (or anywhere https), then paste its link and its full size in pixels. Pins are placed per item.', {
+    title: 'Leonida map', image: '', width: 4096, height: 4096, home: true,
+  }, m => h('div', { class: 'card grid' },
+    text(m, 'title', 'Title', { placeholder: 'Leonida map' }),
+    text(m, 'image', 'Image link', { wide: true, type: 'url', required: true, placeholder: 'https://ayham-em48.github.io/vice-tracker-data/map/…/map.webp', hint: 'The whole map as one image. Also the Home banner picture.' }),
+    num(m, 'width', 'Width (px)', { min: 256, required: true }),
+    num(m, 'height', 'Height (px)', { min: 256, required: true }),
+    text(m, 'tiles', 'Tiles link', { wide: true, type: 'url', placeholder: 'Optional: https://…/{z}/{x}/{y}.webp', hint: 'For big images. Cut them with scripts/tile-map.py. Empty: the app zooms the single image.' }),
+    num(m, 'tileSize', 'Tile size (px)', { min: 128, placeholder: '1024' }),
+    bool(m, 'home', 'Show the map banner on Home'),
+    text(m, 'credit', 'Credit line', { placeholder: 'Optional, e.g. "Map art by …"' }),
+    m.image ? h('img', { src: m.image, alt: 'Map preview', style: 'grid-column:1/-1;width:100%;max-width:420px;border-radius:10px;border:1px solid var(--line)' }) : null,
   )));
   if (s === 'cards') return main.append(...cardsSection());
   if (s === 'cheats') return main.append(...cheatsSection());
@@ -905,7 +921,7 @@ function itemsSection(cat) {
       return item;
     },
     rowBits: x => [chaptered && chapterOf(x) !== null && h('span', { class: 'tag' }, 'Ch ' + chapterOf(x)), x.character && h('span', { class: 'tag' }, x.character),
-      x.giver && h('span', { class: 'tag' }, x.giver), x.spoiler && h('span', { class: 'tag' }, 'spoiler'), x.count && h('span', { class: 'tag' }, '×' + x.count), x.map && h('span', { class: 'tag' }, 'map')],
+      x.giver && h('span', { class: 'tag' }, x.giver), x.spoiler && h('span', { class: 'tag' }, 'spoiler'), x.count && h('span', { class: 'tag' }, '×' + x.count), x.map && h('span', { class: 'tag' }, 'map'), x.pins?.length && h('span', { class: 'tag' }, '📍' + x.pins.length)],
     editor: (x, onName) => h('div', { class: 'grid' },
       idField(x, 'Id', state.liveIds.has(x.id)),
       text(x, 'name', 'Name', { required: true, onInput: onName }),
@@ -914,9 +930,48 @@ function itemsSection(cat) {
       text(x, 'giver', 'Quest giver', { placeholder: 'Optional (side quests)' }),
       num(x, 'count', 'Count', { min: 1, placeholder: 'Optional', hint: 'Collectibles: how many to find. The app counts up to it and ticks the item at this number.' }),
       text(x, 'map', 'Map link', { wide: true, type: 'url', placeholder: cat.map || 'https://mapgenie.io/…', hint: 'Optional. "Show on map" opens this page in the app. Paste the share link for this item\'s marker. Empty uses the section\'s link.' }),
+      pinsField(x),
       bool(x, 'spoiler', 'Spoiler (hide name until completed)', { omitFalse: true }),
     ),
   });
+}
+
+// Pins on the in-app map: click the map image to add one, click a pin to remove it.
+// Saved as fractions of the image (0 to 1), so they stay put if the image is swapped for a bigger one.
+function pinsField(x) {
+  const summary = () => x.pins?.length ? `${x.pins.length} pin${x.pins.length > 1 ? 's' : ''}` : 'No pins';
+  const label = h('span', null, summary());
+  const open = () => {
+    const m = state.data.mapImage;
+    if (!m?.image) return toast('Add the map image first (General > Map).');
+    const pins = clone(x.pins || []);
+    const layer = h('div', { style: 'position:absolute;inset:0' });
+    const img = h('img', { src: m.image, alt: 'Map', style: 'width:100%;display:block;cursor:crosshair;border-radius:8px' });
+    const wrapEl = h('div', { style: 'position:relative' }, img, layer);
+    const count = h('p', { class: 'hint' });
+    const draw = () => {
+      layer.replaceChildren(...pins.map((p, i) => h('button', {
+        title: 'Remove this pin', style: `position:absolute;left:${p.x * 100}%;top:${p.y * 100}%;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:8px;border:2px solid #fff;background:#FF3E8A;padding:0;cursor:pointer`,
+        onclick: e => { e.stopPropagation(); pins.splice(i, 1); draw(); },
+      })));
+      count.textContent = `${pins.length} pin${pins.length === 1 ? '' : 's'}. Click the map to add, click a pin to remove.`;
+    };
+    layer.addEventListener('click', e => {
+      const r = img.getBoundingClientRect();
+      const r4 = v => Math.round(v * 10000) / 10000;
+      pins.push({ x: r4((e.clientX - r.left) / r.width), y: r4((e.clientY - r.top) / r.height) });
+      draw();
+    });
+    draw();
+    const md = modal({ title: `📍 ${x.name || x.id} on the map`, body: [count, wrapEl], actions: [
+      { label: 'Cancel' },
+      { label: 'Save pins', primary: true, onClick: close => { if (pins.length) x.pins = pins; else delete x.pins; label.textContent = summary(); changed(); close(); } },
+    ] });
+    md.box.style.width = 'min(900px, 100%)';
+  };
+  return h('div', { class: 'f wide' }, h('span', null, 'Map pins'),
+    h('div', { style: 'display:flex;gap:10px;align-items:center' }, label, h('button', { class: 'btn small', type: 'button', onclick: open }, 'Place on map')),
+    h('small', { class: 'hint' }, 'Where this item is on the in-app map. Click the map to drop pins.'));
 }
 
 // Chapter number + description, saved together as "Chapter 3: description".

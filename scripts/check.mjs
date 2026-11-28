@@ -40,6 +40,14 @@ export function check(data, prev) {
       if (item?.spoiler !== undefined && typeof item.spoiler !== 'boolean') fail(`${at}: "spoiler" must be true or false`);
       for (const f of ['character', 'giver']) if (item?.[f] !== undefined) text(item[f], at, f);
       if (item?.count !== undefined && !(Number.isInteger(item.count) && item.count >= 1)) fail(`${at}: "count" must be a whole number, 1 or higher`);
+      if (item?.pins !== undefined) {
+        if (!Array.isArray(item.pins)) fail(`${at}: "pins" must be a list`);
+        else item.pins.forEach((p, pi) => {
+          const ok = v => typeof v === 'number' && v >= 0 && v <= 1;
+          if (!ok(p?.x) || !ok(p?.y)) fail(`${at}: pins[${pi}] needs x and y between 0 and 1`);
+          if (p?.label !== undefined) text(p.label, `${at} > pins[${pi}]`, 'label');
+        });
+      }
     }
   }
 
@@ -127,6 +135,22 @@ export function check(data, prev) {
         if (b?.style !== undefined && !BADGE_STYLES.includes(b.style)) fail(`${at}: "badge.style" must be one of ${BADGE_STYLES.join(', ')}`);
         if (b?.expiresAt !== undefined && (typeof b.expiresAt !== 'string' || !DATE.test(b.expiresAt))) fail(`${at}: "badge.expiresAt" must be a date like 2026-11-26`);
       }
+    }
+  }
+
+  // The in-app map: one image (plus optional tiles) and its size in pixels.
+  if (data.mapImage !== undefined) {
+    const m = data.mapImage;
+    const https = v => typeof v === 'string' && v.startsWith('https://');
+    if (typeof m !== 'object' || m === null || Array.isArray(m)) fail('"mapImage" must be an object');
+    else {
+      if (!https(m.image)) fail('mapImage: "image" must be an https:// link');
+      for (const f of ['width', 'height']) if (!(Number.isInteger(m[f]) && m[f] >= 256)) fail(`mapImage: "${f}" must be a whole number of pixels, 256 or more`);
+      if (m.tiles !== undefined && !(https(m.tiles) && /\{z\}.*\{x\}.*\{y\}/.test(m.tiles))) fail('mapImage: "tiles" must be an https:// link with {z}, {x} and {y}');
+      if (m.tileSize !== undefined && !(Number.isInteger(m.tileSize) && m.tileSize >= 128)) fail('mapImage: "tileSize" must be a whole number, 128 or more');
+      if (m.home !== undefined && typeof m.home !== 'boolean') fail('mapImage: "home" must be true or false');
+      maxLen(m.title, 40, 'mapImage', 'title');
+      maxLen(m.credit, 80, 'mapImage', 'credit');
     }
   }
 

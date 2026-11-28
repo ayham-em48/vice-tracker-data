@@ -1,7 +1,7 @@
 {
   "$schema": "./data.schema.json",
-  "version": 3.8,
-  "updatedAt": "2026-11-26",
+  "version": 3.9,
+  "updatedAt": "2026-11-28",
   "update": {
     "latestVersion": "1.1.0",
     "minVersion": "1.0.0",
@@ -97,6 +97,15 @@
     "game": "GTA 6",
     "outNowLabel": "Out now",
     "outNowDays": 7
+  },
+  "mapImage": {
+    "title": "Leonida map",
+    "image": "https://ayham-em48.github.io/vice-tracker-data/map/leonida/preview.webp",
+    "width": 8192,
+    "height": 8192,
+    "tiles": "https://ayham-em48.github.io/vice-tracker-data/map/leonida/{z}/{x}/{y}.webp",
+    "tileSize": 1024,
+    "home": true
   },
   "categories": [
     {
