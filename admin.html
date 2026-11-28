@@ -782,7 +782,7 @@ function renderSection(main) {
   )));
   if (s === 'mapImage') return main.append(...optionalSection('mapImage', 'Map', 'The in-app map. Drop your map image below and the editor uploads it and fills in the fields. Pins are placed per item, with Place on map.', {
     title: 'Leonida map', image: '', width: 4096, height: 4096, home: true,
-  }, m => h('div', null, mapDropZone(m), h('div', { class: 'card grid' },
+  }, m => h('div', null, mapDropZone(m), bulkPins(m), h('div', { class: 'card grid' },
     text(m, 'title', 'Title', { placeholder: 'Leonida map' }),
     text(m, 'image', 'Image link', { wide: true, type: 'url', required: true, placeholder: 'https://ayham-em48.github.io/vice-tracker-data/map/…/map.webp', hint: 'The whole map as one image. Also the Home banner picture.' }),
     num(m, 'width', 'Width (px)', { min: 256, required: true }),
@@ -1044,6 +1044,70 @@ function mapDropZone(m) {
   zone.addEventListener('drop', e => { e.preventDefault(); zone.classList.remove('over'); handle(e.dataTransfer.files[0]); });
   return h('div', { class: 'card' }, zone, input, rights,
     h('p', { class: 'hint' }, 'The editor cuts the image into tiles for sharp zoom and uploads them to map/ in this repo, then fills in the fields below. Pins are kept, as positions on the image.'));
+}
+
+// ---------- bulk pins ----------
+// Paste one pin per line: item, x, y, optional label. The item is its id or its exact name.
+// x and y are pixels on the map image, or fractions from 0 to 1. Commas, tabs or semicolons all work,
+// so a copy from a spreadsheet pastes straight in.
+function parsePins(textIn, m) {
+  const items = new Map();
+  for (const c of state.data.categories) for (const it of c.items) { items.set(it.id, it); items.set(it.name.trim().toLowerCase(), it); }
+  const ok = [], bad = [];
+  textIn.split(/\r?\n/).forEach((raw, i) => {
+    const line = raw.trim();
+    if (!line || line.startsWith('#')) return;
+    const parts = line.split(/\t|;|,/).map(p => p.trim());
+    if (i === 0 && /^(id|item|name)$/i.test(parts[0])) return; // header row
+    const [key, xs, ys, ...rest] = parts;
+    const item = items.get(key) || items.get((key || '').toLowerCase());
+    const x0 = Number(xs), y0 = Number(ys);
+    if (!item) return bad.push(`Line ${i + 1}: no item "${key}"`);
+    if (!Number.isFinite(x0) || !Number.isFinite(y0) || xs === '' || ys === '') return bad.push(`Line ${i + 1}: x and y must be numbers`);
+    // Both 1 or less: fractions. Otherwise pixels on the full-size image.
+    const frac = x0 <= 1 && y0 <= 1;
+    const x = frac ? x0 : x0 / m.width, y = frac ? y0 : y0 / m.height;
+    if (x < 0 || x > 1 || y < 0 || y > 1) return bad.push(`Line ${i + 1}: (${xs}, ${ys}) is outside the ${m.width}×${m.height} map`);
+    const r4 = v => Math.round(v * 10000) / 10000;
+    const label = rest.join(', ').trim();
+    ok.push({ item, pin: label ? { x: r4(x), y: r4(y), label } : { x: r4(x), y: r4(y) } });
+  });
+  return { ok, bad };
+}
+
+function bulkPins(m) {
+  const area = h('textarea', { rows: 6, placeholder: 'g6-col-001, 2310, 1480, Motel roof\ng6-col-001, 2402, 1530\nGet Shirley\'s Rum, 0.61, 0.19', style: 'width:100%;font-family:ui-monospace,Consolas,monospace;font-size:12px' });
+  const replace = { on: false };
+  const mode = h('label', { class: 'check' }, (() => { const c = h('input', { type: 'checkbox' }); c.addEventListener('change', () => replace.on = c.checked); return c; })(), 'Replace the pins these items already have (otherwise add to them)');
+  const out = h('div', { class: 'hint' });
+  const preview = () => {
+    if (!m.width || !m.height) return out.replaceChildren('Set the map image and its size first.');
+    const { ok, bad } = parsePins(area.value, m);
+    const n = new Set(ok.map(p => p.item.id)).size;
+    out.replaceChildren(
+      h('div', null, ok.length ? `${ok.length} pin${ok.length > 1 ? 's' : ''} for ${n} item${n > 1 ? 's' : ''} ready.` : 'Nothing to add yet.'),
+      bad.length ? h('ul', { class: 'errors' }, bad.slice(0, 10).map(b => h('li', null, b)), bad.length > 10 && h('li', null, `…and ${bad.length - 10} more`)) : null);
+    return { ok, bad };
+  };
+  area.addEventListener('input', preview);
+  const apply = () => {
+    const r = preview();
+    if (!r?.ok.length) return toast('No valid lines to add.');
+    if (r.bad.length && !confirm(`${r.bad.length} line${r.bad.length > 1 ? 's have' : ' has'} problems and will be skipped. Add the rest?`)) return;
+    const cleared = new Set();
+    for (const { item, pin } of r.ok) {
+      if (replace.on && !cleared.has(item.id)) { item.pins = []; cleared.add(item.id); }
+      (item.pins ||= []).push(pin);
+    }
+    changed(); refreshNav();
+    toast(`Added ${r.ok.length} pins. Press Submit to publish.`);
+    area.value = ''; preview();
+  };
+  return h('div', { class: 'card' },
+    h('b', null, 'Bulk add pins'),
+    h('p', { class: 'hint' }, 'One pin per line: item id or exact name, x, y, then an optional label. x and y are pixels on the full-size map (', h('b', null, `${m.width || '?'}×${m.height || '?'}`), ') or fractions from 0 to 1. Paste from a spreadsheet works too. Lines starting with # are skipped.'),
+    area, mode, out,
+    h('div', { class: 'btns', style: 'display:flex;gap:8px;margin-top:8px' }, h('button', { class: 'btn primary', type: 'button', onclick: apply }, 'Add pins')));
 }
 
 // Pins on the in-app map: click the map image to add one, click a pin to remove it.
