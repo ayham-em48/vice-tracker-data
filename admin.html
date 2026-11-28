@@ -1059,7 +1059,8 @@ function parsePins(textIn, m) {
     if (!line || line.startsWith('#')) return;
     const parts = line.split(/\t|;|,/).map(p => p.trim());
     if (i === 0 && /^(id|item|name)$/i.test(parts[0])) return; // header row
-    const [key, xs, ys, ...rest] = parts;
+    const [key, xs, ys, label = ''] = parts; // columns after the label are notes, ignored
+    if (xs === '' && ys === '') return; // not placed yet (e.g. a template row)
     const item = items.get(key) || items.get((key || '').toLowerCase());
     const x0 = Number(xs), y0 = Number(ys);
     if (!item) return bad.push(`Line ${i + 1}: no item "${key}"`);
@@ -1069,7 +1070,6 @@ function parsePins(textIn, m) {
     const x = frac ? x0 : x0 / m.width, y = frac ? y0 : y0 / m.height;
     if (x < 0 || x > 1 || y < 0 || y > 1) return bad.push(`Line ${i + 1}: (${xs}, ${ys}) is outside the ${m.width}×${m.height} map`);
     const r4 = v => Math.round(v * 10000) / 10000;
-    const label = rest.join(', ').trim();
     ok.push({ item, pin: label ? { x: r4(x), y: r4(y), label } : { x: r4(x), y: r4(y) } });
   });
   return { ok, bad };
@@ -1105,7 +1105,7 @@ function bulkPins(m) {
   };
   return h('div', { class: 'card' },
     h('b', null, 'Bulk add pins'),
-    h('p', { class: 'hint' }, 'One pin per line: item id or exact name, x, y, then an optional label. x and y are pixels on the full-size map (', h('b', null, `${m.width || '?'}×${m.height || '?'}`), ') or fractions from 0 to 1. Paste from a spreadsheet works too. Lines starting with # are skipped.'),
+    h('p', { class: 'hint' }, 'One pin per line: item id or exact name, x, y, then an optional label. x and y are pixels on the full-size map (', h('b', null, `${m.width || '?'}×${m.height || '?'}`), ') or fractions from 0 to 1. Paste from a spreadsheet works too. Lines starting with #, rows without x and y, and columns after the label are skipped.'),
     area, mode, out,
     h('div', { class: 'btns', style: 'display:flex;gap:8px;margin-top:8px' }, h('button', { class: 'btn primary', type: 'button', onclick: apply }, 'Add pins')));
 }
