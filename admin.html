@@ -943,48 +943,55 @@ function itemsSection(cat) {
 // ---------- map image upload ----------
 // Drop a map image: the browser cuts it into 1024px tiles (plus a 2048px preview), pushes them to the repo
 // in one commit under map/<name>/, and fills in the image link, tiles link and size.
-const TILE = 1024, MAX_SIDE = 8192;
+const TILE = 1024, MAX_SIDE = 32768;
 const pagesBase = () => { const [owner, name] = state.repo.split('/'); return `https://${owner.toLowerCase()}.github.io/${name}/`; };
 const mapSlug = name => (name.replace(/\.[^.]+$/, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'map').slice(0, 30);
 const toBlob = (canvas, type) => new Promise(r => canvas.toBlob(r, type, 0.8));
 const blobB64 = blob => new Promise((res, rej) => { const fr = new FileReader(); fr.onload = () => res(String(fr.result).split(',')[1]); fr.onerror = rej; fr.readAsDataURL(blob); });
 
+// Keeps the image's real size and shape. Zoom level z shows the image at 1/2^(zmax-z) of full size,
+// cut into 1024px tiles; edge tiles are padded with transparency so every tile is 1024×1024.
+// Each smaller level is decoded straight from the file at its own size, so no canvas is ever
+// bigger than one level below full size. Images a browser can't decode go through scripts/tile-map.py.
 async function cutTiles(file, report) {
-  const bmp = await createImageBitmap(file);
-  const side = Math.max(bmp.width, bmp.height);
-  // Square, power-of-two canvas so every zoom level splits evenly; bigger images are scaled down to 8192.
-  const size = Math.min(MAX_SIDE, Math.max(TILE, 2 ** Math.ceil(Math.log2(side))));
-  const scale = Math.min(1, size / side);
-  const base = document.createElement('canvas');
-  base.width = base.height = size;
-  const ctx = base.getContext('2d');
-  ctx.drawImage(bmp, 0, 0, 1, 1, 0, 0, size, size); // fill spare space with the image's corner colour
-  ctx.imageSmoothingQuality = 'high';
-  ctx.drawImage(bmp, 0, 0, bmp.width * scale, bmp.height * scale);
+  let full;
+  try { full = await createImageBitmap(file); }
+  catch { throw new Error('This browser can\'t open an image this big. Cut it with scripts/tile-map.py instead (see the hint below)'); }
+  const W = full.width, H = full.height;
+  if (Math.max(W, H) > MAX_SIDE) throw new Error(`The image is ${W}×${H}. The longest side can be ${MAX_SIDE} px at most`);
+  const zmax = Math.max(0, Math.ceil(Math.log2(Math.max(W, H) / TILE)));
   // WebP where the browser can write it (Chrome, Edge, Firefox), PNG otherwise (Safari).
   const probe = await toBlob(Object.assign(document.createElement('canvas'), { width: 2, height: 2 }), 'image/webp');
   const [type, ext] = probe?.type === 'image/webp' ? ['image/webp', 'webp'] : ['image/png', 'png'];
-  const zmax = Math.log2(size / TILE);
+  const levelOf = async z => {
+    if (z === zmax) return full;
+    const f = 2 ** (zmax - z);
+    return createImageBitmap(file, { resizeWidth: Math.max(1, Math.round(W / f)), resizeHeight: Math.max(1, Math.round(H / f)), resizeQuality: 'high' });
+  };
   const files = [];
-  const level = document.createElement('canvas'), tile = document.createElement('canvas');
+  const tile = document.createElement('canvas');
   tile.width = tile.height = TILE;
+  const tc = tile.getContext('2d');
   for (let z = 0; z <= zmax; z++) {
-    const n = 2 ** z;
-    level.width = level.height = TILE * n;
-    const lc = level.getContext('2d');
-    lc.imageSmoothingQuality = 'high';
-    lc.drawImage(base, 0, 0, level.width, level.height);
-    for (let x = 0; x < n; x++) for (let y = 0; y < n; y++) {
-      tile.getContext('2d').drawImage(level, x * TILE, y * TILE, TILE, TILE, 0, 0, TILE, TILE);
+    const level = await levelOf(z);
+    const nx = Math.ceil(level.width / TILE), ny = Math.ceil(level.height / TILE);
+    for (let x = 0; x < nx; x++) for (let y = 0; y < ny; y++) {
+      tc.clearRect(0, 0, TILE, TILE);
+      const sw = Math.min(TILE, level.width - x * TILE), sh = Math.min(TILE, level.height - y * TILE);
+      tc.drawImage(level, x * TILE, y * TILE, sw, sh, 0, 0, sw, sh);
       files.push({ path: `${z}/${x}/${y}.${ext}`, blob: await toBlob(tile, type) });
       report(`Cutting tiles… ${files.length}`);
     }
+    if (level !== full) level.close();
   }
-  const prev = document.createElement('canvas');
-  prev.width = prev.height = 2048;
-  const pc = prev.getContext('2d'); pc.imageSmoothingQuality = 'high'; pc.drawImage(base, 0, 0, 2048, 2048);
+  // Preview: the whole map, longest side 2048 px, same shape.
+  const ps = Math.min(1, 2048 / Math.max(W, H));
+  const prevBmp = await createImageBitmap(file, { resizeWidth: Math.max(1, Math.round(W * ps)), resizeHeight: Math.max(1, Math.round(H * ps)), resizeQuality: 'high' });
+  const prev = Object.assign(document.createElement('canvas'), { width: prevBmp.width, height: prevBmp.height });
+  prev.getContext('2d').drawImage(prevBmp, 0, 0);
   files.push({ path: `preview.${ext}`, blob: await toBlob(prev, type) });
-  return { files, size, ext, original: [bmp.width, bmp.height] };
+  full.close();
+  return { files, width: W, height: H, ext, zmax };
 }
 
 // One commit with every file, through the Git Data API (the contents API would make one commit per tile).
@@ -1011,7 +1018,7 @@ async function pushFiles(dir, files, message, report) {
 
 function mapDropZone(m) {
   const own = { ok: false };
-  const status = h('div', { class: 'hint' }, 'Drop a map image here, or click to choose one. PNG, JPG or WebP, any size up to 8192 px.');
+  const status = h('div', { class: 'hint' }, 'Drop a map image here, or click to choose one. PNG, JPG or WebP, any shape. It keeps its real size.');
   const input = h('input', { type: 'file', accept: 'image/png,image/jpeg,image/webp', style: 'display:none' });
   const zone = h('div', { class: 'dropzone', tabIndex: 0, role: 'button', 'aria-label': 'Upload a map image' },
     h('div', { style: 'font-size:28px' }, '🗺️'), h('b', null, 'Drop your map image'), status);
@@ -1029,8 +1036,8 @@ function mapDropZone(m) {
       const cut = await cutTiles(file, say);
       const dir = `map/${mapSlug(file.name)}-${Date.now().toString(36)}`;
       say(`Uploading ${cut.files.length} files…`);
-      await pushFiles(dir, cut.files, `Map image: ${file.name} (${cut.size}px, ${cut.files.length - 1} tiles)`, say);
-      Object.assign(m, { image: `${pagesBase()}${dir}/preview.${cut.ext}`, width: cut.size, height: cut.size, tiles: `${pagesBase()}${dir}/{z}/{x}/{y}.${cut.ext}`, tileSize: TILE });
+      await pushFiles(dir, cut.files, `Map image: ${file.name} (${cut.width}×${cut.height}px, ${cut.files.length - 1} tiles)`, say);
+      Object.assign(m, { image: `${pagesBase()}${dir}/preview.${cut.ext}`, width: cut.width, height: cut.height, tiles: `${pagesBase()}${dir}/{z}/{x}/{y}.${cut.ext}`, tileSize: TILE });
       changed(); render();
       toast(`Uploaded to ${dir}. It goes live with the next publish (a minute or two). Publish data.json to switch the app to it.`);
     } catch (e) {
@@ -1044,7 +1051,7 @@ function mapDropZone(m) {
   zone.addEventListener('dragleave', () => zone.classList.remove('over'));
   zone.addEventListener('drop', e => { e.preventDefault(); zone.classList.remove('over'); handle(e.dataTransfer.files[0]); });
   return h('div', { class: 'card' }, zone, input, rights,
-    h('p', { class: 'hint' }, 'The editor cuts the image into tiles for sharp zoom and uploads them to map/ in this repo, then fills in the fields below. Pins are kept, as positions on the image.'));
+    h('p', { class: 'hint' }, 'The editor cuts the image into tiles for sharp zoom and uploads them to map/ in this repo, then fills in the fields below. Pins are kept, as positions on the image. Very large images (over about 100 megapixels) may be too big for a browser: cut them with python3 scripts/tile-map.py, upload the folder to map/, and fill in the fields it prints.'));
 }
 
 // ---------- bulk pins ----------
