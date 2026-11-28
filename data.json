@@ -1,7 +1,7 @@
 {
   "$schema": "./data.schema.json",
-  "version": 3.7,
-  "updatedAt": "2026-11-22",
+  "version": 3.9,
+  "updatedAt": "2026-11-28",
   "update": {
     "latestVersion": "1.1.0",
     "minVersion": "1.0.0",
@@ -98,10 +98,20 @@
     "outNowLabel": "Out now",
     "outNowDays": 7
   },
+  "mapImage": {
+    "title": "Leonida map",
+    "image": "https://ayham-em48.github.io/vice-tracker-data/map/leonida/preview.webp",
+    "width": 8192,
+    "height": 8192,
+    "tiles": "https://ayham-em48.github.io/vice-tracker-data/map/leonida/{z}/{x}/{y}.webp",
+    "tileSize": 1024,
+    "home": true
+  },
   "categories": [
     {
       "id": "story",
       "name": "Story missions",
+      "map": "https://mapgenie.io/grand-theft-auto-6/maps/leonida",
       "items": [
         {
           "id": "g6-story-001",
@@ -760,6 +770,7 @@
     {
       "id": "side",
       "name": "Side quests",
+      "map": "https://mapgenie.io/grand-theft-auto-6/maps/leonida",
       "items": [
         {
           "id": "g6-side-001",
@@ -1039,6 +1050,7 @@
     {
       "id": "collectibles",
       "name": "Collectibles",
+      "map": "https://mapgenie.io/grand-theft-auto-6/maps/leonida",
       "items": [
         {
           "id": "g6-col-001",

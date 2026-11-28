@@ -71,6 +71,22 @@
         "message": { "type": "string", "maxLength": 200 }
       }
     },
+    "mapImage": {
+      "type": "object",
+      "description": "The in-app map. Any image works: put it online (https) and give its full size in pixels. For big images add tiles cut with scripts/tile-map.py so zooming stays sharp.",
+      "required": ["image", "width", "height"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 40, "description": "Top of the map page. Default \"Leonida map\"." },
+        "image": { "type": "string", "pattern": "^https://", "description": "The whole map as one image (webp, png or jpg). Also used as the Home banner picture." },
+        "width": { "type": "integer", "minimum": 256, "description": "Full map width in pixels." },
+        "height": { "type": "integer", "minimum": 256, "description": "Full map height in pixels." },
+        "tiles": { "type": "string", "pattern": "^https://.*\\{z\\}.*\\{x\\}.*\\{y\\}", "description": "Optional tiles, like https://…/{z}/{x}/{y}.webp, for sharp zoom on big images." },
+        "tileSize": { "type": "integer", "minimum": 128, "default": 1024 },
+        "home": { "type": "boolean", "default": true, "description": "false hides the map banner on Home." },
+        "credit": { "type": "string", "maxLength": 80, "description": "Optional credit line shown on the map." }
+      }
+    },
     "categories": {
       "type": "array",
       "minItems": 1,
@@ -81,6 +97,7 @@
         "properties": {
           "id": { "$ref": "#/$defs/id" },
           "name": { "type": "string", "minLength": 1 },
+          "map": { "type": "string", "pattern": "^https://", "description": "Default \"Show on map\" link for this category's items. Opens in the app's map sheet." },
           "items": {
             "type": "array",
             "items": {
@@ -94,7 +111,23 @@
                 "spoiler": { "type": "boolean", "description": "true hides the name until completed, when the player has spoilers hidden." },
                 "character": { "type": "string", "minLength": 1, "description": "Playable character(s) for this item, e.g. \"Michael, Franklin\"." },
                 "giver": { "type": "string", "minLength": 1, "description": "Who gives this side quest." },
-                "count": { "type": "integer", "minimum": 1, "description": "How many of this collectible there are to find." }
+                "count": { "type": "integer", "minimum": 1, "description": "How many of this collectible there are to find." },
+                "map": { "type": "string", "pattern": "^https://", "description": "\"Show on map\" link for this item. Overrides the category's map link." },
+                "pins": {
+                  "type": "array",
+                  "maxItems": 200,
+                  "description": "Where this item is on the in-app map (mapImage). x and y go from 0 (left / top) to 1 (right / bottom) of the image, so pins stay put at any image size.",
+                  "items": {
+                    "type": "object",
+                    "required": ["x", "y"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "x": { "type": "number", "minimum": 0, "maximum": 1 },
+                      "y": { "type": "number", "minimum": 0, "maximum": 1 },
+                      "label": { "type": "string", "minLength": 1, "description": "Optional, e.g. \"#3\" or \"Motel roof\"." }
+                    }
+                  }
+                }
               }
             }
           }
@@ -111,6 +144,7 @@
         "properties": {
           "id": { "$ref": "#/$defs/id" },
           "name": { "type": "string", "minLength": 1 },
+          "map": { "type": "string", "pattern": "^https://", "description": "Default \"Show on map\" link for this category's items. Opens in the app's map sheet." },
           "items": {
             "type": "array",
             "items": {
