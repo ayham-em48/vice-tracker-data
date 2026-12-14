@@ -138,6 +138,53 @@ export function check(data, prev) {
     }
   }
 
+  // The game's 100% checklist: weighted lines, plus counters (activities) for lines tracked nowhere else.
+  if (data.completion !== undefined) {
+    const c = data.completion;
+    if (typeof c !== 'object' || c === null || Array.isArray(c)) fail('"completion" must be an object');
+    else {
+      if (c.partial !== undefined && typeof c.partial !== 'boolean') fail('completion: "partial" must be true or false');
+      const counted = new Set((data.categories ?? []).filter(cat => cat?.id?.includes('collect')).flatMap(cat => cat.items ?? []).map(i => i?.id));
+      if (c.activities !== undefined && !Array.isArray(c.activities)) fail('completion: "activities" must be a list');
+      for (const [ai, item] of (Array.isArray(c.activities) ? c.activities : []).entries()) {
+        const at = `completion > activities[${ai}] (${item?.name ?? '?'})`;
+        checkId(item?.id, at);
+        text(item?.name, at, 'name');
+        if (item?.description !== undefined && typeof item.description !== 'string') fail(`${at}: "description" must be text`);
+        if (!(Number.isInteger(item?.count) && item.count >= 1)) fail(`${at}: "count" must be a whole number, 1 or higher`);
+        counted.add(item?.id);
+      }
+      const categoryIds = new Set((data.categories ?? []).map(cat => cat?.id));
+      const challengeIds = new Set((Array.isArray(data.challenges) ? data.challenges : []).flatMap(g => g?.items ?? []).map(i => i?.id));
+      if (!Array.isArray(c.lines) || !c.lines.length) fail('completion: "lines" must be a non-empty list');
+      let total = 0;
+      for (const [li, line] of (Array.isArray(c.lines) ? c.lines : []).entries()) {
+        const at = `completion > lines[${li}] (${line?.name ?? '?'})`;
+        checkId(line?.id, at);
+        text(line?.name, at, 'name');
+        text(line?.group, at, 'group');
+        if (!(typeof line?.weight === 'number' && line.weight > 0)) fail(`${at}: "weight" must be a number above 0`);
+        else total += line.weight;
+        if (!(Number.isInteger(line?.need) && line.need >= 1)) fail(`${at}: "need" must be a whole number, 1 or higher`);
+        const src = line?.source ?? {};
+        const kinds = ['category', 'item', 'completeOf', 'challenges'].filter(k => src[k] !== undefined);
+        if (kinds.length !== 1) { fail(`${at}: "source" needs exactly one of category, item, completeOf, challenges`); continue; }
+        if (src.category !== undefined && !categoryIds.has(src.category)) fail(`${at}: source category "${src.category}" doesn't match any categories[].id`);
+        if (src.item !== undefined && !counted.has(src.item)) fail(`${at}: source item "${src.item}" isn't a collectible or a completion activity`);
+        if (src.completeOf !== undefined) {
+          if (!Array.isArray(src.completeOf) || !src.completeOf.length) fail(`${at}: "completeOf" must be a non-empty list of item ids`);
+          else for (const id of src.completeOf) if (!counted.has(id)) fail(`${at}: completeOf "${id}" isn't a collectible or a completion activity`);
+          if (Array.isArray(src.completeOf) && Number.isInteger(line?.need) && line.need > src.completeOf.length) fail(`${at}: "need" is more than the ${src.completeOf.length} items in completeOf`);
+        }
+        if (src.challenges !== undefined) {
+          if (src.challenges !== true) fail(`${at}: "challenges" must be true`);
+          else if (Number.isInteger(line?.need) && line.need > challengeIds.size) fail(`${at}: "need" is more than the ${challengeIds.size} challenges`);
+        }
+      }
+      if (total && Math.abs(total - 100) > 1e-9) fail(`completion: line weights add up to ${total}, not 100`);
+    }
+  }
+
   // The in-app map: one image (plus optional tiles) and its size in pixels.
   if (data.mapImage !== undefined) {
     const m = data.mapImage;
@@ -169,6 +216,7 @@ export function check(data, prev) {
       ...p.categories.flatMap(c => [c.id, ...c.items.map(i => i.id)]),
       ...[...(Array.isArray(p.challenges) ? p.challenges : []), ...(Array.isArray(p.milestones) ? p.milestones : [])].flatMap(g => [g.id, ...g.items.map(i => i.id)]),
       ...p.cheats.map(c => c.id),
+      ...(Array.isArray(p.completion?.activities) ? p.completion.activities.map(i => i.id) : []),
     ];
     const now = new Set(ids(data));
     const gone = ids(prev).filter(id => !now.has(id));

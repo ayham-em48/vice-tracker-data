@@ -1,7 +1,7 @@
 {
   "$schema": "./data.schema.json",
-  "version": 4.3,
-  "updatedAt": "2026-11-28",
+  "version": 4.4,
+  "updatedAt": "2026-12-14",
   "update": {
     "latestVersion": "1.1.0",
     "minVersion": "1.0.0",
@@ -106,6 +106,538 @@
     "tiles": "https://ayham-em48.github.io/vice-tracker-data/map/leonida-yanis-v18-neon-clean-1-mx0lxgtn/{z}/{x}/{y}.webp",
     "tileSize": 1024,
     "home": true
+  },
+  "completion": {
+    "partial": true,
+    "lines": [
+      {
+        "id": "c100-story",
+        "group": "Story & Tasks",
+        "name": "Story completion",
+        "weight": 50,
+        "need": 94,
+        "source": {
+          "category": "story"
+        }
+      },
+      {
+        "id": "c100-optional",
+        "group": "Story & Tasks",
+        "name": "Optional tasks completed",
+        "weight": 6,
+        "need": 100,
+        "source": {
+          "item": "g6-act-001"
+        }
+      },
+      {
+        "id": "c100-gang",
+        "group": "Story & Tasks",
+        "name": "Gang operations cleared",
+        "weight": 3,
+        "need": 39,
+        "source": {
+          "item": "g6-act-002"
+        }
+      },
+      {
+        "id": "c100-bank",
+        "group": "Story & Tasks",
+        "name": "Bank jobs fully completed",
+        "weight": 2,
+        "need": 22,
+        "source": {
+          "item": "g6-act-003"
+        }
+      },
+      {
+        "id": "c100-payday",
+        "group": "Story & Tasks",
+        "name": "Payday loan jobs fully completed",
+        "weight": 2,
+        "need": 7,
+        "source": {
+          "item": "g6-act-004"
+        }
+      },
+      {
+        "id": "c100-smash",
+        "group": "Story & Tasks",
+        "name": "Smash 'N' Grabs fully completed",
+        "weight": 2,
+        "need": 34,
+        "source": {
+          "item": "g6-act-005"
+        }
+      },
+      {
+        "id": "c100-stickups",
+        "group": "Story & Tasks",
+        "name": "Stick ups fully completed",
+        "weight": 2,
+        "need": 50,
+        "source": {
+          "item": "g6-act-006"
+        }
+      },
+      {
+        "id": "c100-narcotics",
+        "group": "Story & Tasks",
+        "name": "$100,000 narcotics fenced",
+        "weight": 2,
+        "need": 1,
+        "source": {
+          "item": "g6-act-007"
+        }
+      },
+      {
+        "id": "c100-jewelry",
+        "group": "Story & Tasks",
+        "name": "$100,000 jewelry fenced",
+        "weight": 2,
+        "need": 1,
+        "source": {
+          "item": "g6-act-008"
+        }
+      },
+      {
+        "id": "c100-bills",
+        "group": "Story & Tasks",
+        "name": "$250,000 marked bills fenced",
+        "weight": 2,
+        "need": 1,
+        "source": {
+          "item": "g6-act-009"
+        }
+      },
+      {
+        "id": "c100-vaults",
+        "group": "Story & Tasks",
+        "name": "Vaults hit",
+        "weight": 2,
+        "need": 8,
+        "source": {
+          "item": "g6-act-010"
+        }
+      },
+      {
+        "id": "c100-vehfence",
+        "group": "Story & Tasks",
+        "name": "$200,000 vehicles fenced",
+        "weight": 2,
+        "need": 1,
+        "source": {
+          "item": "g6-act-011"
+        }
+      },
+      {
+        "id": "c100-kenton",
+        "group": "Exploration & Activities",
+        "name": "Kenton sets completed",
+        "weight": 1,
+        "need": 5,
+        "source": {
+          "item": "g6-col-024"
+        }
+      },
+      {
+        "id": "c100-cards",
+        "group": "Exploration & Activities",
+        "name": "Collectible card sets found",
+        "weight": 1,
+        "need": 15,
+        "source": {
+          "completeOf": [
+            "g6-col-001",
+            "g6-col-002",
+            "g6-col-003",
+            "g6-col-004",
+            "g6-col-005",
+            "g6-col-006",
+            "g6-col-007",
+            "g6-col-008",
+            "g6-col-009",
+            "g6-col-010",
+            "g6-col-011",
+            "g6-col-012",
+            "g6-col-013",
+            "g6-col-014",
+            "g6-col-015",
+            "g6-col-016",
+            "g6-col-017",
+            "g6-col-018"
+          ]
+        }
+      },
+      {
+        "id": "c100-waink",
+        "group": "Exploration & Activities",
+        "name": "WAiNK locations scanned",
+        "weight": 1,
+        "need": 100,
+        "source": {
+          "item": "g6-col-020"
+        }
+      },
+      {
+        "id": "c100-underwater",
+        "group": "Exploration & Activities",
+        "name": "Underwater discoveries found",
+        "weight": 1,
+        "need": 33,
+        "source": {
+          "item": "g6-col-021"
+        }
+      },
+      {
+        "id": "c100-magazines",
+        "group": "Exploration & Activities",
+        "name": "Magazines, books & comics found",
+        "weight": 1,
+        "need": 30,
+        "source": {
+          "item": "g6-col-023"
+        }
+      },
+      {
+        "id": "c100-meditation",
+        "group": "Exploration & Activities",
+        "name": "Meditation spots completed",
+        "weight": 1,
+        "need": 15,
+        "source": {
+          "item": "g6-col-022"
+        }
+      },
+      {
+        "id": "c100-flamingos",
+        "group": "Exploration & Activities",
+        "name": "Cocaine Flamingos destroyed",
+        "weight": 1,
+        "need": 100,
+        "source": {
+          "item": "g6-col-019"
+        }
+      },
+      {
+        "id": "c100-playlists",
+        "group": "Exploration & Activities",
+        "name": "Unique playlists completed",
+        "weight": 1,
+        "need": 2,
+        "source": {
+          "item": "g6-act-012"
+        }
+      },
+      {
+        "id": "c100-styles",
+        "group": "Exploration & Activities",
+        "name": "Discovered styles",
+        "weight": 1,
+        "need": 70,
+        "source": {
+          "item": "g6-act-013"
+        }
+      },
+      {
+        "id": "c100-races",
+        "group": "Exploration & Activities",
+        "name": "Unique races won",
+        "weight": 1,
+        "need": 30,
+        "source": {
+          "item": "g6-act-014"
+        }
+      },
+      {
+        "id": "c100-racegold",
+        "group": "Exploration & Activities",
+        "name": "Race challenge gold medals",
+        "weight": 1,
+        "need": 10,
+        "source": {
+          "item": "g6-act-015"
+        }
+      },
+      {
+        "id": "c100-shooting",
+        "group": "Exploration & Activities",
+        "name": "Shooting range gold medals",
+        "weight": 1,
+        "need": 42,
+        "source": {
+          "item": "g6-act-016"
+        }
+      },
+      {
+        "id": "c100-videogames",
+        "group": "Exploration & Activities",
+        "name": "Video games played",
+        "weight": 1,
+        "need": 4,
+        "source": {
+          "item": "g6-act-017"
+        }
+      },
+      {
+        "id": "c100-pool",
+        "group": "Exploration & Activities",
+        "name": "Pool opponents defeated",
+        "weight": 1,
+        "need": 5,
+        "source": {
+          "item": "g6-act-018"
+        }
+      },
+      {
+        "id": "c100-minigolf",
+        "group": "Exploration & Activities",
+        "name": "Mini golf locations played",
+        "weight": 1,
+        "need": 2,
+        "source": {
+          "item": "g6-act-019"
+        }
+      },
+      {
+        "id": "c100-hoops",
+        "group": "Exploration & Activities",
+        "name": "Basketball hoops",
+        "weight": 1,
+        "need": 90,
+        "source": {
+          "item": "g6-act-020"
+        }
+      },
+      {
+        "id": "c100-drones",
+        "group": "Exploration & Activities",
+        "name": "Drone time trials completed",
+        "weight": 1,
+        "need": 42,
+        "source": {
+          "item": "g6-act-021"
+        }
+      },
+      {
+        "id": "c100-stunts",
+        "group": "Exploration & Activities",
+        "name": "Stunts completed",
+        "weight": 1,
+        "need": 300,
+        "source": {
+          "item": "g6-act-022"
+        }
+      },
+      {
+        "id": "c100-challenges",
+        "group": "Exploration & Activities",
+        "name": "Challenges completed",
+        "weight": 1,
+        "need": 70,
+        "source": {
+          "challenges": true
+        }
+      },
+      {
+        "id": "c100-bret",
+        "group": "Exploration & Activities",
+        "name": "Bret's Target Decks",
+        "weight": 1,
+        "need": 15,
+        "source": {
+          "item": "g6-act-023"
+        }
+      },
+      {
+        "id": "c100-vehicles",
+        "group": "Discovery",
+        "name": "Base model vehicles scanned",
+        "weight": 1,
+        "need": 200,
+        "source": {
+          "item": "g6-act-024"
+        }
+      },
+      {
+        "id": "c100-weapons",
+        "group": "Discovery",
+        "name": "Standard issue weapons found",
+        "weight": 1,
+        "need": 50,
+        "source": {
+          "item": "g6-act-025"
+        }
+      },
+      {
+        "id": "c100-animals",
+        "group": "Discovery",
+        "name": "Animals studied",
+        "weight": 1,
+        "need": 100,
+        "source": {
+          "item": "g6-act-026"
+        }
+      }
+    ],
+    "activities": [
+      {
+        "id": "g6-act-001",
+        "name": "Optional tasks: 100",
+        "count": 100,
+        "description": "Any side activity counts: Strangers & Freaks, Moses/Randy deliveries, meditations and more. Check Progress > Stats in game."
+      },
+      {
+        "id": "g6-act-002",
+        "name": "Gang operations: 39",
+        "count": 39,
+        "description": "All 39. About 19 come with the story; the rest respawn after a while."
+      },
+      {
+        "id": "g6-act-003",
+        "name": "Bank jobs: 22",
+        "count": 22,
+        "description": "All 22. Open after the Chapter 3 mission Credit Check."
+      },
+      {
+        "id": "g6-act-004",
+        "name": "Payday loan jobs: 7",
+        "count": 7,
+        "description": "All 7, fully completed. Yasmani's Payday Loans jobs start them."
+      },
+      {
+        "id": "g6-act-005",
+        "name": "Smash 'N' Grabs: 34",
+        "count": 34,
+        "description": "34 of 35 fully completed."
+      },
+      {
+        "id": "g6-act-006",
+        "name": "Stick ups: 50",
+        "count": 50,
+        "description": "50 of 91 fully completed."
+      },
+      {
+        "id": "g6-act-007",
+        "name": "Fence $100,000 of narcotics",
+        "count": 1,
+        "description": "Tick when the in-game stat reaches $100,000. Selling flamingo cocaine helps."
+      },
+      {
+        "id": "g6-act-008",
+        "name": "Fence $100,000 of jewelry",
+        "count": 1,
+        "description": "Tick when the in-game stat reaches $100,000."
+      },
+      {
+        "id": "g6-act-009",
+        "name": "Fence $250,000 of marked bills",
+        "count": 1,
+        "description": "Tick when the in-game stat reaches $250,000."
+      },
+      {
+        "id": "g6-act-010",
+        "name": "Vaults: 8",
+        "count": 8,
+        "description": "All 8 large-bank vaults. Open after a Chapter 4 optional mission."
+      },
+      {
+        "id": "g6-act-011",
+        "name": "Fence $200,000 of vehicles",
+        "count": 1,
+        "description": "Tick when the in-game stat reaches $200,000."
+      },
+      {
+        "id": "g6-act-012",
+        "name": "Unique playlists: 2",
+        "count": 2,
+        "description": "Both playlists."
+      },
+      {
+        "id": "g6-act-013",
+        "name": "Discovered styles: 70",
+        "count": 70,
+        "description": "70 of 79."
+      },
+      {
+        "id": "g6-act-014",
+        "name": "Unique races won: 30",
+        "count": 30,
+        "description": "30 of 40."
+      },
+      {
+        "id": "g6-act-015",
+        "name": "Race challenge golds: 10",
+        "count": 10,
+        "description": "10 of 13 gold medals."
+      },
+      {
+        "id": "g6-act-016",
+        "name": "Shooting range golds: 42",
+        "count": 42,
+        "description": "All 42 gold medals."
+      },
+      {
+        "id": "g6-act-017",
+        "name": "Video games played: 4",
+        "count": 4,
+        "description": "All 4. Starting and exiting each is enough."
+      },
+      {
+        "id": "g6-act-018",
+        "name": "Pool opponents beaten: 5",
+        "count": 5,
+        "description": "5 of 7."
+      },
+      {
+        "id": "g6-act-019",
+        "name": "Mini golf courses played: 2",
+        "count": 2,
+        "description": "2 of 3 mini golf locations. The two big golf courses don't count."
+      },
+      {
+        "id": "g6-act-020",
+        "name": "Basketball hoops: 90",
+        "count": 90,
+        "description": "90 of 100."
+      },
+      {
+        "id": "g6-act-021",
+        "name": "Drone time trials: 42",
+        "count": 42,
+        "description": "All 42. Beating the par time isn't needed."
+      },
+      {
+        "id": "g6-act-022",
+        "name": "Stunts: 300",
+        "count": 300,
+        "description": "300 of 397: stunt jumps, under-the-bridge, knife flights, base jumps."
+      },
+      {
+        "id": "g6-act-023",
+        "name": "Bret's Target Decks: 15",
+        "count": 15,
+        "description": "All 15. Jason only, from Bret Vogel's side quest."
+      },
+      {
+        "id": "g6-act-024",
+        "name": "Vehicles scanned: 200",
+        "count": 200,
+        "description": "200 of 277 base models. Standout vehicles don't count."
+      },
+      {
+        "id": "g6-act-025",
+        "name": "Weapons found: 50",
+        "count": 50,
+        "description": "50 of 66 standard issue weapons. Picking up counts, no need to buy."
+      },
+      {
+        "id": "g6-act-026",
+        "name": "Animals studied: 100",
+        "count": 100,
+        "description": "100 of 255, scanned with binoculars. No hunting needed."
+      }
+    ]
   },
   "categories": [
     {

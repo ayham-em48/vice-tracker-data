@@ -87,6 +87,60 @@
         "credit": { "type": "string", "maxLength": 80, "description": "Optional credit line shown on the map." }
       }
     },
+    "completion": {
+      "type": "object",
+      "description": "The game's own 100% Completion checklist (Progress > Stats in GTA 6). App 1.2+ computes the overall % from these weighted lines instead of counting every item equally. Older apps ignore it.",
+      "required": ["lines"],
+      "additionalProperties": false,
+      "properties": {
+        "partial": { "type": "boolean", "default": true, "description": "true: a half-done line earns that share of its weight. false: a line counts only once its need is met." },
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "description": "One per checklist line. Weights must add up to 100.",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "group", "weight", "need", "source"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "name": { "type": "string", "minLength": 1 },
+              "group": { "type": "string", "minLength": 1, "description": "Checklist section: Story & Tasks, Exploration & Activities, Discovery." },
+              "weight": { "type": "number", "exclusiveMinimum": 0, "description": "Percent of the 100% this line is worth." },
+              "need": { "type": "integer", "minimum": 1, "description": "How many the game needs for this line. A category source uses the category's size." },
+              "source": {
+                "type": "object",
+                "description": "Where the line's progress comes from: exactly one key.",
+                "minProperties": 1,
+                "maxProperties": 1,
+                "additionalProperties": false,
+                "properties": {
+                  "category": { "$ref": "#/$defs/id", "description": "Items ticked in this category." },
+                  "item": { "$ref": "#/$defs/id", "description": "A collectible's or completion activity's found count." },
+                  "completeOf": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/id" }, "description": "How many of these counted items are complete (card sets)." },
+                  "challenges": { "const": true, "description": "Challenges ticked." }
+                }
+              }
+            }
+          }
+        },
+        "activities": {
+          "type": "array",
+          "description": "Counters for checklist lines the rest of the app doesn't track, counted like collectibles. Never rename an id once shipped.",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "count"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "name": { "type": "string", "minLength": 1 },
+              "description": { "type": "string" },
+              "count": { "type": "integer", "minimum": 1 }
+            }
+          }
+        }
+      }
+    },
     "categories": {
       "type": "array",
       "minItems": 1,
