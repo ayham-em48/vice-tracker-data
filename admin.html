@@ -197,7 +197,7 @@ const repoUrl = () => `https://github.com/${state.repo}`;
 const ORDER = {
   root: ['$schema', 'version', 'updatedAt', 'update', 'cards', 'ads', 'countdown', 'mapImage', 'completion', 'categories', 'challenges', 'milestones', 'cheats'],
   update: ['latestVersion', 'minVersion', 'androidUrl', 'iosUrl', 'title', 'message'],
-  card: ['id', 'type', 'categoryId', 'order', 'status', 'title', 'notice', 'comingSoonText', 'badge'],
+  card: ['id', 'type', 'categoryId', 'order', 'status', 'title', 'icon', 'section', 'lines', 'notice', 'comingSoonText', 'badge'],
   badge: ['label', 'style', 'expiresAt'],
   ads: ['enabled', 'nativeEvery', 'listBanner', 'detailBanner'],
   countdown: ['enabled', 'launchDate', 'game', 'outNowLabel', 'outNowDays'],
@@ -1390,11 +1390,12 @@ function cardsSection() {
           ' ', h('span', { class: 'tag' }, card.status || 'live'), !locked && h('span', { class: 'tag new' }, 'new')),
         h('div', { class: 'grid' },
           text(card, 'id', 'Card id', { required: true, readOnly: locked, hint: locked ? 'Locked once published.' : 'Can match its category id.' }),
-          select(card, 'type', 'Type', ['favorites', 'category', 'cheats', 'challenges', 'milestones'], { onChange: () => { if (card.type !== 'category') delete card.categoryId; else card.categoryId ??= d.categories[0]?.id; re(); } }),
+          select(card, 'type', 'Type', ['favorites', 'category', 'cheats', 'challenges', 'milestones', 'checklist'], { onChange: () => { if (card.type !== 'category') delete card.categoryId; else card.categoryId ??= d.categories[0]?.id; re(); } }),
           card.type === 'category' && select(card, 'categoryId', 'Category', catOptions),
           num(card, 'order', 'Order', { required: true }),
           select(card, 'status', 'Status', [['live', 'Live'], ['partial', 'Partial (open, with a notice)'], ['coming_soon', 'Coming soon (locked)'], ['hidden', 'Hidden']], { onChange: re }),
           text(card, 'title', 'Title override', { placeholder: 'Optional' }),
+          text(card, 'section', 'Section heading', { placeholder: 'Optional · e.g. Story & Tasks', hint: 'Cards in a row with the same heading are grouped under it on Home.' }),
           card.status === 'partial' && text(card, 'notice', 'Notice banner', { max: 80, wide: true }),
           card.status === 'coming_soon' && text(card, 'comingSoonText', 'Coming soon text', { max: 60, wide: true, placeholder: 'Coming soon' }),
           card.badge

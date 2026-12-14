@@ -105,7 +105,8 @@ export function check(data, prev) {
   }
 
   // Home screen cards. Card ids are their own namespace, so they may match category ids.
-  const CARD_TYPES = ['favorites', 'category', 'cheats', 'challenges', 'milestones'];
+  const CARD_TYPES = ['favorites', 'category', 'cheats', 'challenges', 'milestones', 'checklist'];
+  const lineIds = new Set(Array.isArray(data.completion?.lines) ? data.completion.lines.map(l => l?.id) : []);
   const STATUSES = ['live', 'partial', 'coming_soon', 'hidden'];
   const BADGE_STYLES = ['new', 'hot', 'info'];
   const categoryIds = new Set((data.categories ?? []).map(c => c?.id));
@@ -129,6 +130,14 @@ export function check(data, prev) {
       maxLen(card?.notice, 80, at, 'notice');
       maxLen(card?.comingSoonText, 60, at, 'comingSoonText');
       if (card?.title !== undefined) text(card.title, at, 'title');
+      maxLen(card?.section, 40, at, 'section');
+      if (card?.icon !== undefined && (typeof card.icon !== 'string' || !/^[a-z0-9-]+$/.test(card.icon))) fail(`${at}: "icon" must be an Ionicons name like "cash" or "flag-outline"`);
+      if (card?.lines !== undefined) {
+        if (!Array.isArray(card.lines)) fail(`${at}: "lines" must be a list of completion line ids`);
+        else for (const id of card.lines) if (!lineIds.has(id)) fail(`${at}: line "${id}" doesn't match any completion.lines[].id`);
+      }
+      if (card?.type === 'checklist' && !(Array.isArray(card.lines) && card.lines.length)) fail(`${at}: a checklist card needs "lines"`);
+      if (card?.type === 'checklist' && card.title === undefined) fail(`${at}: a checklist card needs a "title"`);
       const b = card?.badge;
       if (b !== undefined) {
         maxLen(b?.label, 12, at, 'badge.label');
@@ -154,6 +163,27 @@ export function check(data, prev) {
         if (!(Number.isInteger(item?.count) && item.count >= 1)) fail(`${at}: "count" must be a whole number, 1 or higher`);
         counted.add(item?.id);
       }
+      const listIds = new Set();
+      if (c.lists !== undefined && !Array.isArray(c.lists)) fail('completion: "lists" must be a list');
+      for (const [li, list] of (Array.isArray(c.lists) ? c.lists : []).entries()) {
+        const at = `completion > lists[${li}] (${list?.id ?? '?'})`;
+        if (typeof list?.id !== 'string' || !ID.test(list.id)) fail(`${at}: id must be lowercase letters, numbers and dashes`);
+        else listIds.add(list.id);
+        if (list?.unit !== undefined) text(list.unit, at, 'unit');
+        if (!Array.isArray(list?.groups) || !list.groups.length) { fail(`${at}: "groups" must be a non-empty list`); continue; }
+        for (const [gi, g] of list.groups.entries()) {
+          const gat = `${at} > groups[${gi}] (${g?.name ?? '?'})`;
+          checkId(g?.id, gat);
+          text(g?.name, gat, 'name');
+          if (!Array.isArray(g?.items) || !g.items.length) { fail(`${gat}: "items" must be a non-empty list`); continue; }
+          for (const [ii, item] of g.items.entries()) {
+            const iat = `${gat} > items[${ii}] (${item?.name ?? '?'})`;
+            checkId(item?.id, iat);
+            text(item?.name, iat, 'name');
+            if (item?.description !== undefined && typeof item.description !== 'string') fail(`${iat}: "description" must be text`);
+          }
+        }
+      }
       const categoryIds = new Set((data.categories ?? []).map(cat => cat?.id));
       const challengeIds = new Set((Array.isArray(data.challenges) ? data.challenges : []).flatMap(g => g?.items ?? []).map(i => i?.id));
       if (!Array.isArray(c.lines) || !c.lines.length) fail('completion: "lines" must be a non-empty list');
@@ -166,9 +196,20 @@ export function check(data, prev) {
         if (!(typeof line?.weight === 'number' && line.weight > 0)) fail(`${at}: "weight" must be a number above 0`);
         else total += line.weight;
         if (!(Number.isInteger(line?.need) && line.need >= 1)) fail(`${at}: "need" must be a whole number, 1 or higher`);
-        const src = line?.source ?? {};
-        const kinds = ['category', 'item', 'completeOf', 'challenges'].filter(k => src[k] !== undefined);
-        if (kinds.length !== 1) { fail(`${at}: "source" needs exactly one of category, item, completeOf, challenges`); continue; }
+        if (line?.description !== undefined && typeof line.description !== 'string') fail(`${at}: "description" must be text`);
+        checkSource(line?.source ?? {}, at, line?.need, true);
+      }
+      function checkSource(src, at, need, top) {
+        const kinds = ['category', 'item', 'completeOf', 'challenges', 'list', 'sum'].filter(k => src[k] !== undefined);
+        if (kinds.length !== 1) return fail(`${at}: "source" needs exactly one of category, item, completeOf, challenges, list, sum`);
+        if (src.name !== undefined) text(src.name, at, 'source name');
+        if (src.list !== undefined && !listIds.has(src.list)) fail(`${at}: source list "${src.list}" doesn't match any completion.lists[].id`);
+        if (src.sum !== undefined) {
+          if (!top) fail(`${at}: a "sum" can't be inside another sum`);
+          else if (!Array.isArray(src.sum) || !src.sum.length) fail(`${at}: "sum" must be a non-empty list of sources`);
+          else src.sum.forEach((part, pi) => checkSource(part ?? {}, `${at} > sum[${pi}]`, undefined, false));
+        }
+        const line = { need };
         if (src.category !== undefined && !categoryIds.has(src.category)) fail(`${at}: source category "${src.category}" doesn't match any categories[].id`);
         if (src.item !== undefined && !counted.has(src.item)) fail(`${at}: source item "${src.item}" isn't a collectible or a completion activity`);
         if (src.completeOf !== undefined) {
@@ -217,6 +258,7 @@ export function check(data, prev) {
       ...[...(Array.isArray(p.challenges) ? p.challenges : []), ...(Array.isArray(p.milestones) ? p.milestones : [])].flatMap(g => [g.id, ...g.items.map(i => i.id)]),
       ...p.cheats.map(c => c.id),
       ...(Array.isArray(p.completion?.activities) ? p.completion.activities.map(i => i.id) : []),
+      ...(Array.isArray(p.completion?.lists) ? p.completion.lists.flatMap(l => (l.groups ?? []).flatMap(g => [g.id, ...(g.items ?? []).map(i => i.id)])) : []),
     ];
     const now = new Set(ids(data));
     const gone = ids(prev).filter(id => !now.has(id));
