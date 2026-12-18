@@ -167,7 +167,7 @@ Cards are the stacked cards on the home screen. Without `cards`, the app shows F
 
 ### Challenges and locked cheats
 
-`challenges` lists the in-game challenges by group (Combat, Criminal, ...), each `{ "id", "name", "items": [{ "id", "name", "description" }] }`. Players tick them on the Challenges page, and they count towards the overall %.
+`challenges` lists the in-game challenges by group (Combat, Criminal, ...), each `{ "id", "name", "items": [{ "id", "name", "description" }] }`. Players tick them on the Challenges page. They count towards the overall % (with `completion`, as one line: 70 of 80).
 
 A cheat with an `unlock` rule shows locked (code hidden) until the rule is met:
 
@@ -178,6 +178,20 @@ A cheat with an `unlock` rule shows locked (code hidden) until the rule is met:
 `milestones` has the same shape as `challenges`: groups of goals that each unlock one cheat (Complete 100 workouts, Find 10 watches, ...). Cheats are never ticked on themselves.
 
 A cheat with an `unlock` rule may have empty `codes` (`{}`) until the code is known; the app shows "Code not confirmed yet". App builds before 1.1 ignore `challenges`, `milestones` and `unlock`, and show every cheat unlocked, so cheats without codes show "Not on this console" there. Publish those only once the build with Challenges is live.
+
+### 100% checklist (overall %)
+
+`completion` copies the game's own 100% Completion list (Progress > Stats > 100% Completion), so the app's overall % matches the game's:
+
+- `lines`: one per checklist line, `{ "id", "name", "group", "weight", "need", "source" }`. `weight` is the percent the line is worth; all weights add up to 100 (story 50). `source` is exactly one of `{ "category": "story" }` (missions ticked), `{ "item": "<id>" }` (a collectible's or activity's count), `{ "completeOf": [ids] }` (how many of those are complete, e.g. 15 of 18 card sets) or `{ "challenges": true }`.
+- `partial`: `true` (default) gives a half-done line half its weight; `false` counts a line only once it's met.
+- `activities`: counters for lines the rest of the app doesn't track (vaults, stunts, animals...), `{ "id", "name", "count", "description" }`. Players count them like collectibles.
+- `lists`: tickable lists, `{ "id", "unit", "groups": [{ "id", "name", "items" }] }`, used by a `{ "list": "gangs" }` source (the 39 gang hideouts by gang).
+- Two more sources: `{ "list": "<id>" }` (items ticked in a list) and `{ "sum": [sources] }` (several added up, each with an optional `name`; optional tasks by type). A line can have a `description`, shown on its page.
+
+Home (app 1.2+) follows the game's sections through the `cards` block: a card's `section` puts it under that heading (cards in a row with the same section are grouped, and the heading shows their share), `lines` lists the completion lines it covers (its % pill), and a `checklist` card (`title`, `icon`, `lines`) opens a page with those lines. Cheat codes go first with the lowest `order` after Favorites. Older builds skip checklist cards and ignore the new fields.
+
+App builds before 1.2 ignore `completion` and keep counting every mission, side quest, collectible, challenge and milestone equally. The admin editor keeps the block when saving and can set a card's section, but doesn't edit lines, lists or activities yet; edit those by hand.
 
 ### Ads
 

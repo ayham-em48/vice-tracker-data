@@ -1,6 +1,6 @@
 {
   "$schema": "./data.schema.json",
-  "version": 4.4,
+  "version": 4.5,
   "updatedAt": "2026-12-18",
   "update": {
     "latestVersion": "1.1.0",
@@ -18,31 +18,9 @@
       "status": "live"
     },
     {
-      "id": "challenges",
-      "type": "challenges",
-      "order": 3,
-      "status": "live",
-      "badge": {
-        "label": "New",
-        "style": "new",
-        "expiresAt": "2026-11-30"
-      }
-    },
-    {
-      "id": "milestones",
-      "type": "milestones",
-      "order": 4,
-      "status": "live",
-      "badge": {
-        "label": "New",
-        "style": "new",
-        "expiresAt": "2026-11-30"
-      }
-    },
-    {
       "id": "cheats",
       "type": "cheats",
-      "order": 2,
+      "order": 1,
       "status": "live",
       "badge": {
         "label": "New",
@@ -54,22 +32,57 @@
       "id": "story",
       "type": "category",
       "categoryId": "story",
-      "order": 1,
+      "order": 2,
       "status": "partial",
-      "notice": "Verifying missions daily 🚀"
+      "notice": "Verifying missions daily 🚀",
+      "section": "Story & Tasks",
+      "lines": [
+        "c100-story"
+      ]
     },
     {
-      "id": "side",
-      "type": "category",
-      "categoryId": "side",
+      "id": "optional",
+      "type": "checklist",
+      "order": 3,
+      "status": "live",
+      "title": "Optional tasks",
+      "icon": "list",
+      "section": "Story & Tasks",
+      "lines": [
+        "c100-optional"
+      ]
+    },
+    {
+      "id": "gangs",
+      "type": "checklist",
+      "order": 4,
+      "status": "live",
+      "title": "Gang operations",
+      "icon": "skull",
+      "section": "Story & Tasks",
+      "lines": [
+        "c100-gang"
+      ]
+    },
+    {
+      "id": "robberies",
+      "type": "checklist",
       "order": 5,
-      "status": "partial",
-      "notice": "Unofficial, from launch-week guides. Verifying daily 🚀",
-      "badge": {
-        "label": "New",
-        "style": "new",
-        "expiresAt": "2026-11-30"
-      }
+      "status": "live",
+      "title": "Robberies",
+      "icon": "cash",
+      "section": "Story & Tasks",
+      "lines": [
+        "c100-bank",
+        "c100-vaults",
+        "c100-payday",
+        "c100-smash",
+        "c100-stickups",
+        "c100-narcotics",
+        "c100-jewelry",
+        "c100-bills",
+        "c100-vehfence"
+      ]
     },
     {
       "id": "collectibles",
@@ -82,7 +95,106 @@
         "label": "New",
         "style": "new",
         "expiresAt": "2026-11-30"
-      }
+      },
+      "section": "Exploration & Activities",
+      "lines": [
+        "c100-kenton",
+        "c100-cards",
+        "c100-waink",
+        "c100-underwater",
+        "c100-magazines",
+        "c100-meditation",
+        "c100-flamingos"
+      ]
+    },
+    {
+      "id": "challenges",
+      "type": "challenges",
+      "order": 7,
+      "status": "live",
+      "badge": {
+        "label": "New",
+        "style": "new",
+        "expiresAt": "2026-11-30"
+      },
+      "section": "Exploration & Activities",
+      "lines": [
+        "c100-challenges"
+      ]
+    },
+    {
+      "id": "races-sports",
+      "type": "checklist",
+      "order": 8,
+      "status": "live",
+      "title": "Races & sports",
+      "icon": "flag-outline",
+      "section": "Exploration & Activities",
+      "lines": [
+        "c100-races",
+        "c100-racegold",
+        "c100-shooting",
+        "c100-pool",
+        "c100-minigolf",
+        "c100-hoops",
+        "c100-drones",
+        "c100-stunts"
+      ]
+    },
+    {
+      "id": "free-roam",
+      "type": "checklist",
+      "order": 9,
+      "status": "live",
+      "title": "Free roam",
+      "icon": "compass",
+      "section": "Exploration & Activities",
+      "lines": [
+        "c100-playlists",
+        "c100-styles",
+        "c100-videogames",
+        "c100-bret"
+      ]
+    },
+    {
+      "id": "scans",
+      "type": "checklist",
+      "order": 10,
+      "status": "live",
+      "title": "Scans",
+      "icon": "scan",
+      "section": "Discovery",
+      "lines": [
+        "c100-vehicles",
+        "c100-weapons",
+        "c100-animals"
+      ]
+    },
+    {
+      "id": "side",
+      "type": "category",
+      "categoryId": "side",
+      "order": 11,
+      "status": "partial",
+      "notice": "Unofficial, from launch-week guides. Verifying daily 🚀",
+      "badge": {
+        "label": "New",
+        "style": "new",
+        "expiresAt": "2026-11-30"
+      },
+      "section": "Not in the game's 100%"
+    },
+    {
+      "id": "milestones",
+      "type": "milestones",
+      "order": 12,
+      "status": "live",
+      "badge": {
+        "label": "New",
+        "style": "new",
+        "expiresAt": "2026-11-30"
+      },
+      "section": "Not in the game's 100%"
     }
   ],
   "ads": {
@@ -109,6 +221,800 @@
   },
   "auth": {
     "allowGuest": true
+  },
+  "completion": {
+    "partial": true,
+    "lines": [
+      {
+        "id": "c100-story",
+        "group": "Story & Tasks",
+        "name": "Story completion",
+        "weight": 50,
+        "need": 94,
+        "source": {
+          "category": "story"
+        }
+      },
+      {
+        "id": "c100-optional",
+        "group": "Story & Tasks",
+        "name": "Optional tasks completed",
+        "description": "Side activities: purple map icons and black icons with a pink letter. The game has 200+; any 100 count.",
+        "weight": 6,
+        "need": 100,
+        "source": {
+          "sum": [
+            {
+              "name": "Strangers & Freaks",
+              "category": "side"
+            },
+            {
+              "name": "Meditation spots",
+              "item": "g6-col-022"
+            },
+            {
+              "item": "g6-act-027"
+            },
+            {
+              "item": "g6-act-028"
+            },
+            {
+              "item": "g6-act-029"
+            },
+            {
+              "item": "g6-act-030"
+            },
+            {
+              "item": "g6-act-031"
+            }
+          ]
+        }
+      },
+      {
+        "id": "c100-gang",
+        "group": "Story & Tasks",
+        "name": "Gang operations cleared",
+        "description": "Map › Robberies › Illegal Operations (yellow icons). Loot every valuable and the safe, then fence the goods. About 19 come with the story; they respawn slowly. Clear one of each gang for the Pest Control trophy.",
+        "weight": 3,
+        "need": 39,
+        "source": {
+          "list": "gangs"
+        }
+      },
+      {
+        "id": "c100-bank",
+        "group": "Story & Tasks",
+        "name": "Bank jobs fully completed",
+        "weight": 2,
+        "need": 22,
+        "source": {
+          "item": "g6-act-003"
+        }
+      },
+      {
+        "id": "c100-vaults",
+        "group": "Story & Tasks",
+        "name": "Vaults hit",
+        "weight": 2,
+        "need": 8,
+        "source": {
+          "item": "g6-act-010"
+        }
+      },
+      {
+        "id": "c100-payday",
+        "group": "Story & Tasks",
+        "name": "Payday loan jobs fully completed",
+        "weight": 2,
+        "need": 7,
+        "source": {
+          "item": "g6-act-004"
+        }
+      },
+      {
+        "id": "c100-smash",
+        "group": "Story & Tasks",
+        "name": "Smash 'N' Grabs fully completed",
+        "weight": 2,
+        "need": 34,
+        "source": {
+          "item": "g6-act-005"
+        }
+      },
+      {
+        "id": "c100-stickups",
+        "group": "Story & Tasks",
+        "name": "Stick ups fully completed",
+        "weight": 2,
+        "need": 50,
+        "source": {
+          "item": "g6-act-006"
+        }
+      },
+      {
+        "id": "c100-narcotics",
+        "group": "Story & Tasks",
+        "name": "$100,000 narcotics fenced",
+        "weight": 2,
+        "need": 1,
+        "source": {
+          "item": "g6-act-007"
+        }
+      },
+      {
+        "id": "c100-jewelry",
+        "group": "Story & Tasks",
+        "name": "$100,000 jewelry fenced",
+        "weight": 2,
+        "need": 1,
+        "source": {
+          "item": "g6-act-008"
+        }
+      },
+      {
+        "id": "c100-bills",
+        "group": "Story & Tasks",
+        "name": "$250,000 marked bills fenced",
+        "weight": 2,
+        "need": 1,
+        "source": {
+          "item": "g6-act-009"
+        }
+      },
+      {
+        "id": "c100-vehfence",
+        "group": "Story & Tasks",
+        "name": "$200,000 vehicles fenced",
+        "weight": 2,
+        "need": 1,
+        "source": {
+          "item": "g6-act-011"
+        }
+      },
+      {
+        "id": "c100-kenton",
+        "group": "Exploration & Activities",
+        "name": "Kenton sets completed",
+        "weight": 1,
+        "need": 5,
+        "source": {
+          "item": "g6-col-024"
+        }
+      },
+      {
+        "id": "c100-cards",
+        "group": "Exploration & Activities",
+        "name": "Collectible card sets found",
+        "weight": 1,
+        "need": 15,
+        "source": {
+          "completeOf": [
+            "g6-col-001",
+            "g6-col-002",
+            "g6-col-003",
+            "g6-col-004",
+            "g6-col-005",
+            "g6-col-006",
+            "g6-col-007",
+            "g6-col-008",
+            "g6-col-009",
+            "g6-col-010",
+            "g6-col-011",
+            "g6-col-012",
+            "g6-col-013",
+            "g6-col-014",
+            "g6-col-015",
+            "g6-col-016",
+            "g6-col-017",
+            "g6-col-018"
+          ]
+        }
+      },
+      {
+        "id": "c100-waink",
+        "group": "Exploration & Activities",
+        "name": "WAiNK locations scanned",
+        "weight": 1,
+        "need": 100,
+        "source": {
+          "item": "g6-col-020"
+        }
+      },
+      {
+        "id": "c100-underwater",
+        "group": "Exploration & Activities",
+        "name": "Underwater discoveries found",
+        "weight": 1,
+        "need": 33,
+        "source": {
+          "item": "g6-col-021"
+        }
+      },
+      {
+        "id": "c100-magazines",
+        "group": "Exploration & Activities",
+        "name": "Magazines, books & comics found",
+        "weight": 1,
+        "need": 30,
+        "source": {
+          "item": "g6-col-023"
+        }
+      },
+      {
+        "id": "c100-meditation",
+        "group": "Exploration & Activities",
+        "name": "Meditation spots completed",
+        "weight": 1,
+        "need": 15,
+        "source": {
+          "item": "g6-col-022"
+        }
+      },
+      {
+        "id": "c100-flamingos",
+        "group": "Exploration & Activities",
+        "name": "Cocaine Flamingos destroyed",
+        "weight": 1,
+        "need": 100,
+        "source": {
+          "item": "g6-col-019"
+        }
+      },
+      {
+        "id": "c100-playlists",
+        "group": "Exploration & Activities",
+        "name": "Unique playlists completed",
+        "weight": 1,
+        "need": 2,
+        "source": {
+          "item": "g6-act-012"
+        }
+      },
+      {
+        "id": "c100-styles",
+        "group": "Exploration & Activities",
+        "name": "Discovered styles",
+        "weight": 1,
+        "need": 70,
+        "source": {
+          "item": "g6-act-013"
+        }
+      },
+      {
+        "id": "c100-races",
+        "group": "Exploration & Activities",
+        "name": "Unique races won",
+        "weight": 1,
+        "need": 30,
+        "source": {
+          "item": "g6-act-014"
+        }
+      },
+      {
+        "id": "c100-racegold",
+        "group": "Exploration & Activities",
+        "name": "Race challenge gold medals",
+        "weight": 1,
+        "need": 10,
+        "source": {
+          "item": "g6-act-015"
+        }
+      },
+      {
+        "id": "c100-shooting",
+        "group": "Exploration & Activities",
+        "name": "Shooting range gold medals",
+        "weight": 1,
+        "need": 42,
+        "source": {
+          "item": "g6-act-016"
+        }
+      },
+      {
+        "id": "c100-videogames",
+        "group": "Exploration & Activities",
+        "name": "Video games played",
+        "weight": 1,
+        "need": 4,
+        "source": {
+          "item": "g6-act-017"
+        }
+      },
+      {
+        "id": "c100-pool",
+        "group": "Exploration & Activities",
+        "name": "Pool opponents defeated",
+        "weight": 1,
+        "need": 5,
+        "source": {
+          "item": "g6-act-018"
+        }
+      },
+      {
+        "id": "c100-minigolf",
+        "group": "Exploration & Activities",
+        "name": "Mini golf locations played",
+        "weight": 1,
+        "need": 2,
+        "source": {
+          "item": "g6-act-019"
+        }
+      },
+      {
+        "id": "c100-hoops",
+        "group": "Exploration & Activities",
+        "name": "Basketball hoops",
+        "weight": 1,
+        "need": 90,
+        "source": {
+          "item": "g6-act-020"
+        }
+      },
+      {
+        "id": "c100-drones",
+        "group": "Exploration & Activities",
+        "name": "Drone time trials completed",
+        "weight": 1,
+        "need": 42,
+        "source": {
+          "item": "g6-act-021"
+        }
+      },
+      {
+        "id": "c100-stunts",
+        "group": "Exploration & Activities",
+        "name": "Stunts completed",
+        "weight": 1,
+        "need": 300,
+        "source": {
+          "item": "g6-act-022"
+        }
+      },
+      {
+        "id": "c100-challenges",
+        "group": "Exploration & Activities",
+        "name": "Challenges completed",
+        "weight": 1,
+        "need": 70,
+        "source": {
+          "challenges": true
+        }
+      },
+      {
+        "id": "c100-bret",
+        "group": "Exploration & Activities",
+        "name": "Bret's Target Decks",
+        "weight": 1,
+        "need": 15,
+        "source": {
+          "item": "g6-act-023"
+        }
+      },
+      {
+        "id": "c100-vehicles",
+        "group": "Discovery",
+        "name": "Base model vehicles scanned",
+        "weight": 1,
+        "need": 200,
+        "source": {
+          "item": "g6-act-024"
+        }
+      },
+      {
+        "id": "c100-weapons",
+        "group": "Discovery",
+        "name": "Standard issue weapons found",
+        "weight": 1,
+        "need": 50,
+        "source": {
+          "item": "g6-act-025"
+        }
+      },
+      {
+        "id": "c100-animals",
+        "group": "Discovery",
+        "name": "Animals studied",
+        "weight": 1,
+        "need": 100,
+        "source": {
+          "item": "g6-act-026"
+        }
+      }
+    ],
+    "activities": [
+      {
+        "id": "g6-act-003",
+        "name": "Bank jobs: 22",
+        "count": 22,
+        "description": "Unlocks in Chapter 3 after Credit Check. Green bank icons: 14 small banks and 8 large ones. Counts when you loot the cash drawer and the safe."
+      },
+      {
+        "id": "g6-act-004",
+        "name": "Payday loan jobs: 7",
+        "count": 7,
+        "description": "Unlocks in Chapter 3 after Credit Check. Green hand icons. Counts when you take the counter cash and the backroom safe."
+      },
+      {
+        "id": "g6-act-005",
+        "name": "Smash 'N' Grabs: 34",
+        "count": 34,
+        "description": "Pawn shops (Chapter 2, after Coffee Break) and jewelry stores (Chapter 3, after Yasmani's Jewelry Jobs). Counts when you rob the backroom safe too. 34 of 35 needed."
+      },
+      {
+        "id": "g6-act-006",
+        "name": "Stick ups: 50",
+        "count": 50,
+        "description": "Convenience stores, fast food and liquor stores, shown once the map is uncovered. Aim at the staff, take the register cash. 50 of 91 needed."
+      },
+      {
+        "id": "g6-act-007",
+        "name": "Fence $100,000 of narcotics",
+        "count": 1,
+        "description": "Tick when the in-game stat reaches $100,000. Sell drugs from gang operations and flamingo cocaine at a fence."
+      },
+      {
+        "id": "g6-act-008",
+        "name": "Fence $100,000 of jewelry",
+        "count": 1,
+        "description": "Tick when the in-game stat reaches $100,000. Jewelry from Smash 'N' Grabs goes to a jewelry fence."
+      },
+      {
+        "id": "g6-act-009",
+        "name": "Fence $250,000 of marked bills",
+        "count": 1,
+        "description": "Tick when the in-game stat reaches $250,000. Needs the Dye Pack Jammer from Credit Check."
+      },
+      {
+        "id": "g6-act-010",
+        "name": "Vaults: 8",
+        "count": 8,
+        "description": "Unlocks at the end of Chapter 4 with the optional mission That's Where The Money Is. Follow an armored truck to a large bank and get into the vault while it's open. 4-star wanted level."
+      },
+      {
+        "id": "g6-act-011",
+        "name": "Fence $200,000 of vehicles",
+        "count": 1,
+        "description": "Tick when the in-game stat reaches $200,000."
+      },
+      {
+        "id": "g6-act-012",
+        "name": "Unique playlists: 2",
+        "count": 2,
+        "description": "Both playlists."
+      },
+      {
+        "id": "g6-act-013",
+        "name": "Discovered styles: 70",
+        "count": 70,
+        "description": "70 of 79."
+      },
+      {
+        "id": "g6-act-014",
+        "name": "Unique races won: 30",
+        "count": 30,
+        "description": "30 of 40."
+      },
+      {
+        "id": "g6-act-015",
+        "name": "Race challenge golds: 10",
+        "count": 10,
+        "description": "10 of 13 gold medals."
+      },
+      {
+        "id": "g6-act-016",
+        "name": "Shooting range golds: 42",
+        "count": 42,
+        "description": "All 42 gold medals."
+      },
+      {
+        "id": "g6-act-017",
+        "name": "Video games played: 4",
+        "count": 4,
+        "description": "All 4. Starting and exiting each is enough."
+      },
+      {
+        "id": "g6-act-018",
+        "name": "Pool opponents beaten: 5",
+        "count": 5,
+        "description": "5 of 7."
+      },
+      {
+        "id": "g6-act-019",
+        "name": "Mini golf courses played: 2",
+        "count": 2,
+        "description": "2 of 3 mini golf locations. The two big golf courses don't count."
+      },
+      {
+        "id": "g6-act-020",
+        "name": "Basketball hoops: 90",
+        "count": 90,
+        "description": "90 of 100."
+      },
+      {
+        "id": "g6-act-021",
+        "name": "Drone time trials: 42",
+        "count": 42,
+        "description": "All 42. Beating the par time isn't needed."
+      },
+      {
+        "id": "g6-act-022",
+        "name": "Stunts: 300",
+        "count": 300,
+        "description": "300 of 397: stunt jumps, under-the-bridge, knife flights, base jumps."
+      },
+      {
+        "id": "g6-act-023",
+        "name": "Bret's Target Decks: 15",
+        "count": 15,
+        "description": "All 15. Jason only, from Bret Vogel's side quest."
+      },
+      {
+        "id": "g6-act-024",
+        "name": "Vehicles scanned: 200",
+        "count": 200,
+        "description": "200 of 277 base models. Standout vehicles don't count."
+      },
+      {
+        "id": "g6-act-025",
+        "name": "Weapons found: 50",
+        "count": 50,
+        "description": "50 of 66 standard issue weapons. Picking up counts, no need to buy."
+      },
+      {
+        "id": "g6-act-026",
+        "name": "Animals studied: 100",
+        "count": 100,
+        "description": "100 of 255, scanned with binoculars. No hunting needed."
+      },
+      {
+        "id": "g6-act-027",
+        "name": "Moses & Randy car deliveries",
+        "count": 100,
+        "description": "Steal the car they ask for and drop it at their garage. Each delivery is one optional task."
+      },
+      {
+        "id": "g6-act-028",
+        "name": "Kitty Litter labs: 14",
+        "count": 14,
+        "description": "Tyrone's synthetic labs, from Chapter 3 after Here, Kitty Kitty. Tyrone or Dook give the locations. Each lab is one."
+      },
+      {
+        "id": "g6-act-029",
+        "name": "Cal's fishing challenges",
+        "count": 100,
+        "description": "Fishing challenges from Cal. Each one is one optional task."
+      },
+      {
+        "id": "g6-act-030",
+        "name": "Optional story missions",
+        "count": 100,
+        "description": "Story missions you don't need for the ending: black map icons with a pink letter. Missed ones don't matter."
+      },
+      {
+        "id": "g6-act-031",
+        "name": "Other optional tasks",
+        "count": 100,
+        "description": "Anything else the game counts. Meditating a spot with both Jason and Lucia counts twice: add the extra here."
+      }
+    ],
+    "lists": [
+      {
+        "id": "gangs",
+        "unit": "gang",
+        "groups": [
+          {
+            "id": "g6-gang-kingfishers",
+            "name": "Kingfishers",
+            "items": [
+              {
+                "id": "g6-gang-kingfishers-fishing-shacks",
+                "name": "Fishing Shacks"
+              },
+              {
+                "id": "g6-gang-kingfishers-manatee-motel",
+                "name": "Manatee Motel"
+              },
+              {
+                "id": "g6-gang-kingfishers-sunrise-rv-park",
+                "name": "Sunrise RV Park"
+              }
+            ]
+          },
+          {
+            "id": "g6-gang-kolts-associates",
+            "name": "Kolts & Associates",
+            "items": [
+              {
+                "id": "g6-gang-kolts-associates-brooks-boatworks",
+                "name": "Brooks Boatworks"
+              },
+              {
+                "id": "g6-gang-kolts-associates-june-warehouse",
+                "name": "June Warehouse"
+              },
+              {
+                "id": "g6-gang-kolts-associates-kingpin-bowling",
+                "name": "Kingpin Bowling"
+              },
+              {
+                "id": "g6-gang-kolts-associates-la-cascara-motel",
+                "name": "La Cascara Motel"
+              },
+              {
+                "id": "g6-gang-kolts-associates-stash-house",
+                "name": "Stash House"
+              }
+            ]
+          },
+          {
+            "id": "g6-gang-m7",
+            "name": "M7",
+            "items": [
+              {
+                "id": "g6-gang-m7-m7-compound",
+                "name": "M7 Compound"
+              },
+              {
+                "id": "g6-gang-m7-weed-grow",
+                "name": "Weed Grow"
+              }
+            ]
+          },
+          {
+            "id": "g6-gang-la-polilla-negra",
+            "name": "La Polilla Negra",
+            "items": [
+              {
+                "id": "g6-gang-la-polilla-negra-palmer-fishing-warehouse",
+                "name": "Palmer Fishing Warehouse"
+              },
+              {
+                "id": "g6-gang-la-polilla-negra-watson-bay-safehouse",
+                "name": "Watson Bay Safehouse"
+              }
+            ]
+          },
+          {
+            "id": "g6-gang-final-chapter",
+            "name": "Final Chapter",
+            "items": [
+              {
+                "id": "g6-gang-final-chapter-biker-hideout",
+                "name": "Biker Hideout"
+              },
+              {
+                "id": "g6-gang-final-chapter-farm-fix-meth-lab",
+                "name": "Farm Fix Meth Lab"
+              },
+              {
+                "id": "g6-gang-final-chapter-hog-stars-garage",
+                "name": "Hog Stars Garage"
+              },
+              {
+                "id": "g6-gang-final-chapter-irons-building-supply",
+                "name": "Irons Building Supply"
+              }
+            ]
+          },
+          {
+            "id": "g6-gang-san4san",
+            "name": "San4San",
+            "items": [
+              {
+                "id": "g6-gang-san4san-illegal-sneaker-trade",
+                "name": "Illegal Sneaker Trade"
+              },
+              {
+                "id": "g6-gang-san4san-janjaks-garage",
+                "name": "JanJak's Garage"
+              },
+              {
+                "id": "g6-gang-san4san-la-perle-trap-house",
+                "name": "La Perle Trap House"
+              },
+              {
+                "id": "g6-gang-san4san-parlor-apartments",
+                "name": "Parlor Apartments"
+              },
+              {
+                "id": "g6-gang-san4san-sound4sond-studio",
+                "name": "Sound4Sond Studio"
+              }
+            ]
+          },
+          {
+            "id": "g6-gang-ptt-youngins",
+            "name": "PTT Youngin$",
+            "items": [
+              {
+                "id": "g6-gang-ptt-youngins-kamar-devon-community-center",
+                "name": "Kamar Devon Community Center"
+              },
+              {
+                "id": "g6-gang-ptt-youngins-southside-trap-house",
+                "name": "Southside Trap House"
+              }
+            ]
+          },
+          {
+            "id": "g6-gang-the-guardia-brothers",
+            "name": "The Guardia Brothers",
+            "items": [
+              {
+                "id": "g6-gang-the-guardia-brothers-casa-guardia",
+                "name": "Casa Guardia"
+              },
+              {
+                "id": "g6-gang-the-guardia-brothers-saber-shipping-facility",
+                "name": "Saber Shipping Facility"
+              },
+              {
+                "id": "g6-gang-the-guardia-brothers-saber-shipping-yard",
+                "name": "Saber Shipping Yard"
+              }
+            ]
+          },
+          {
+            "id": "g6-gang-other-criminals",
+            "name": "Other criminals",
+            "items": [
+              {
+                "id": "g6-gang-other-criminals-backroom-weed-front",
+                "name": "Backroom Weed Front"
+              },
+              {
+                "id": "g6-gang-other-criminals-carter-mining-boathouse",
+                "name": "Carter Mining Boathouse"
+              },
+              {
+                "id": "g6-gang-other-criminals-chatfield-storage-logistics",
+                "name": "Chatfield Storage & Logistics"
+              },
+              {
+                "id": "g6-gang-other-criminals-cigar-import-front",
+                "name": "Cigar Import Front"
+              },
+              {
+                "id": "g6-gang-other-criminals-exotic-animals-front",
+                "name": "Exotic Animals Front"
+              },
+              {
+                "id": "g6-gang-other-criminals-gas-station-meth-front",
+                "name": "Gas Station Meth Front"
+              },
+              {
+                "id": "g6-gang-other-criminals-industrial-weed-grow",
+                "name": "Industrial Weed Grow"
+              },
+              {
+                "id": "g6-gang-other-criminals-leonida-carrier-warehouse",
+                "name": "Leonida Carrier Warehouse"
+              },
+              {
+                "id": "g6-gang-other-criminals-mill-station-radar-base",
+                "name": "Mill Station Radar Base"
+              },
+              {
+                "id": "g6-gang-other-criminals-ocean-beach-lab",
+                "name": "Ocean Beach Lab"
+              },
+              {
+                "id": "g6-gang-other-criminals-slator-towing-inc",
+                "name": "Slator Towing Inc"
+              },
+              {
+                "id": "g6-gang-other-criminals-vespucci-mansion",
+                "name": "Vespucci Mansion"
+              },
+              {
+                "id": "g6-gang-other-criminals-walker-farm",
+                "name": "Walker Farm"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   },
   "categories": [
     {

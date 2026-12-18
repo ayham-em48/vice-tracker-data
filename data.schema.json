@@ -25,7 +25,10 @@
         "additionalProperties": false,
         "properties": {
           "id": { "$ref": "#/$defs/id", "description": "Stable card id; never rename once shipped." },
-          "type": { "enum": ["favorites", "category", "cheats", "challenges", "milestones"], "description": "challenges / milestones: a card that opens that page." },
+          "type": { "enum": ["favorites", "category", "cheats", "challenges", "milestones", "checklist"], "description": "challenges / milestones: a card that opens that page. checklist: a card for 100% checklist lines (completion.lines) that opens their page; app 1.2+ only." },
+          "section": { "type": "string", "maxLength": 40, "description": "Heading the card sits under on Home (app 1.2+), e.g. Story & Tasks. Cards in a row with the same section are grouped; the heading shows their share of the 100%." },
+          "lines": { "type": "array", "items": { "$ref": "#/$defs/id" }, "description": "completion.lines ids this card covers: its weight pill, and what a checklist card shows." },
+          "icon": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "Checklist cards: an Ionicons name (cash, skull, scan...)." },
           "categoryId": { "$ref": "#/$defs/id", "description": "Required for category cards. Must match a categories[].id." },
           "order": { "type": "integer", "description": "Lower shows higher. Favorites is always first." },
           "status": { "enum": ["live", "partial", "coming_soon", "hidden"], "default": "live" },
@@ -93,6 +96,89 @@
         "tileSize": { "type": "integer", "minimum": 128, "default": 1024 },
         "home": { "type": "boolean", "default": true, "description": "false hides the map banner on Home." },
         "credit": { "type": "string", "maxLength": 80, "description": "Optional credit line shown on the map." }
+      }
+    },
+    "completion": {
+      "type": "object",
+      "description": "The game's own 100% Completion checklist (Progress > Stats in GTA 6). App 1.2+ computes the overall % from these weighted lines instead of counting every item equally. Older apps ignore it.",
+      "required": ["lines"],
+      "additionalProperties": false,
+      "properties": {
+        "partial": { "type": "boolean", "default": true, "description": "true: a half-done line earns that share of its weight. false: a line counts only once its need is met." },
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "description": "One per checklist line. Weights must add up to 100.",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "group", "weight", "need", "source"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "name": { "type": "string", "minLength": 1 },
+              "group": { "type": "string", "minLength": 1, "description": "Checklist section: Story & Tasks, Exploration & Activities, Discovery." },
+              "description": { "type": "string", "description": "How the line works in game, shown on its page." },
+              "weight": { "type": "number", "exclusiveMinimum": 0, "description": "Percent of the 100% this line is worth." },
+              "need": { "type": "integer", "minimum": 1, "description": "How many the game needs for this line. A category source uses the category's size." },
+              "source": {
+                "type": "object",
+                "description": "Where the line's progress comes from: exactly one key.",
+                "minProperties": 1,
+                "additionalProperties": false,
+                "properties": {
+                  "category": { "$ref": "#/$defs/id", "description": "Items ticked in this category." },
+                  "item": { "$ref": "#/$defs/id", "description": "A collectible's or completion activity's found count." },
+                  "completeOf": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/id" }, "description": "How many of these counted items are complete (card sets)." },
+                  "challenges": { "const": true, "description": "Challenges ticked." },
+                  "list": { "$ref": "#/$defs/id", "description": "Items ticked in that completion.lists entry (gang hideouts)." },
+                  "sum": { "type": "array", "minItems": 1, "items": { "type": "object" }, "description": "Several sources added up, each with an optional name (optional tasks by type)." },
+                  "name": { "type": "string", "description": "Display name of a part inside a sum." }
+                }
+              }
+            }
+          }
+        },
+        "lists": {
+          "type": "array",
+          "description": "Tickable lists for lines with a list source, e.g. the 39 gang hideouts grouped by gang. Never rename an id once shipped.",
+          "items": {
+            "type": "object",
+            "required": ["id", "groups"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "unit": { "type": "string", "description": "What a group is called on Home: \"3 gangs cleared\"." },
+              "groups": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["id", "name", "items"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": { "$ref": "#/$defs/id" },
+                    "name": { "type": "string", "minLength": 1 },
+                    "items": { "type": "array", "items": { "type": "object", "required": ["id", "name"], "additionalProperties": false, "properties": { "id": { "$ref": "#/$defs/id" }, "name": { "type": "string", "minLength": 1 }, "description": { "type": "string" } } } }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "activities": {
+          "type": "array",
+          "description": "Counters for checklist lines the rest of the app doesn't track, counted like collectibles. Never rename an id once shipped.",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "count"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "name": { "type": "string", "minLength": 1 },
+              "description": { "type": "string" },
+              "count": { "type": "integer", "minimum": 1 }
+            }
+          }
+        }
       }
     },
     "categories": {
