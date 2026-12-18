@@ -157,6 +157,7 @@
                   "properties": {
                     "id": { "$ref": "#/$defs/id" },
                     "name": { "type": "string", "minLength": 1 },
+                    "quest": { "type": "string", "description": "Optional side quest item id this group belongs to (Randy's Wish List); the app shows it on the group." },
                     "items": { "type": "array", "items": { "type": "object", "required": ["id", "name"], "additionalProperties": false, "properties": { "id": { "$ref": "#/$defs/id" }, "name": { "type": "string", "minLength": 1 }, "description": { "type": "string" } } } }
                   }
                 }

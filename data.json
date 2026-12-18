@@ -1,6 +1,6 @@
 {
   "$schema": "./data.schema.json",
-  "version": 4.5,
+  "version": 4.6,
   "updatedAt": "2026-12-18",
   "update": {
     "latestVersion": "1.1.0",
@@ -253,7 +253,8 @@
               "item": "g6-col-022"
             },
             {
-              "item": "g6-act-027"
+              "name": "Moses & Randy car deliveries",
+              "list": "car-deliveries"
             },
             {
               "item": "g6-act-028"
@@ -768,9 +769,9 @@
       },
       {
         "id": "g6-act-027",
-        "name": "Moses & Randy car deliveries",
+        "name": "Car deliveries (old counter)",
         "count": 100,
-        "description": "Steal the car they ask for and drop it at their garage. Each delivery is one optional task."
+        "description": "No longer used: car deliveries are ticked one by one in the Moses and Randy lists. Kept so saved progress keeps its id."
       },
       {
         "id": "g6-act-028",
@@ -1009,6 +1010,178 @@
               {
                 "id": "g6-gang-other-criminals-walker-farm",
                 "name": "Walker Farm"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "car-deliveries",
+        "unit": "car list",
+        "groups": [
+          {
+            "id": "g6-cars-moses",
+            "name": "Moses",
+            "quest": "g6-side-009",
+            "items": [
+              {
+                "id": "g6-car-moses-crawler",
+                "name": "'82 Canis Crawler",
+                "description": "Story delivery (Daily Driver, Chapter 2). Trader's Union lot on Gellhorn Ave, Port Gellhorn. Use the Slim Jim."
+              },
+              {
+                "id": "g6-car-moses-yosemite",
+                "name": "Declasse Yosemite 1500",
+                "description": "Bastion St, Port Gellhorn. A tow truck has it: free it from the back of the truck. About $1,850."
+              },
+              {
+                "id": "g6-car-moses-futo",
+                "name": "Karin Futo",
+                "description": "Draper Island docks, Port Gellhorn. Inside the warehouse garage; open it with the door button by the exit. About $1,500."
+              },
+              {
+                "id": "g6-car-moses-hellion",
+                "name": "Annis Hellion",
+                "description": "Orchard Ave, Port Gellhorn. Bungalow driveway; deal with the dog first. About $1,400."
+              },
+              {
+                "id": "g6-car-moses-bandito",
+                "name": "BF Bandito",
+                "description": "Buckskin Swamp. A silver off-roader in a moving group; get the driver out. Go alone. About $3,350."
+              },
+              {
+                "id": "g6-car-moses-vamos",
+                "name": "Declasse Vamos",
+                "description": "Rockledge Rd, northeast of Grayson. Shed beside the house, door code 2727. About $4,200."
+              },
+              {
+                "id": "g6-car-moses-nightblade",
+                "name": "Western Nightblade",
+                "description": "Biker compound in Ambrosia. Climb in from the north side; the orange bike is in the central garage. About $6,310. Moses then gives you his Sultan."
+              }
+            ]
+          },
+          {
+            "id": "g6-cars-randy",
+            "name": "Randy's Wish List",
+            "quest": "g6-side-030",
+            "items": [
+              {
+                "id": "g6-car-randy-zorrusso",
+                "name": "Granforma Zorrusso",
+                "description": "Story delivery. Hathaway Apartments car park, Ocean Beach."
+              },
+              {
+                "id": "g6-car-randy-vitello",
+                "name": "Pegassi Vitello",
+                "description": "Randy's tip: villa garage on Flamingo Pkwy, Waning Sands, east of Belville."
+              },
+              {
+                "id": "g6-car-randy-infernus",
+                "name": "'96 Pegassi Infernus",
+                "description": "Randy's tip: undercover car on level 7 of the Crosstown police station garage."
+              },
+              {
+                "id": "g6-car-randy-hellfire",
+                "name": "Bravado Gauntlet Hellfire",
+                "description": "Randy's tip: junkyard in Hamlet, east of Boone Speedway. Also seen under the pit canopy at the Gellhorn raceway."
+              },
+              {
+                "id": "g6-car-randy-banshee",
+                "name": "Bravado Banshee",
+                "description": "Randy's tip: Sunrise Premium Autos showroom, Southside (daytime)."
+              },
+              {
+                "id": "g6-car-randy-paragon",
+                "name": "Ascot Paragon",
+                "description": "Randy's tip: compound garage at Chateau Cellerica, north of Belville."
+              },
+              {
+                "id": "g6-car-randy-furia",
+                "name": "Piccia Furia",
+                "description": "Randy's tip: guarded mansion garage on Palladia Ln, Peacock Estates."
+              },
+              {
+                "id": "g6-car-randy-tempesta",
+                "name": "Pegassi Tempesta",
+                "description": "Randy's tip: cabin by the tennis courts at Tallaloko Resort."
+              },
+              {
+                "id": "g6-car-randy-windsor-drop",
+                "name": "Buckingham Windsor Drop",
+                "description": "Free roam. Often outside Status Auto Imports, Bayside."
+              },
+              {
+                "id": "g6-car-randy-toros",
+                "name": "Pegassi Toros",
+                "description": "Free roam. Often on Bayside Dr, and around Vice Beach and Capri."
+              },
+              {
+                "id": "g6-car-randy-jugular",
+                "name": "Ocelot Jugular",
+                "description": "Free roam. Often in a Belville house garage; also in traffic and at car meets."
+              },
+              {
+                "id": "g6-car-randy-jubilee",
+                "name": "Buckingham Jubilee",
+                "description": "Free roam. Belville driveways and Status Auto Imports."
+              },
+              {
+                "id": "g6-car-randy-itali-rsx",
+                "name": "Grotti Itali RSX",
+                "description": "Free roam. Northern Capri; sometimes at Status Auto Imports."
+              },
+              {
+                "id": "g6-car-randy-growler",
+                "name": "Pfister Growler",
+                "description": "Free roam. Southside showrooms and northern Capri."
+              },
+              {
+                "id": "g6-car-randy-dubsta",
+                "name": "Benefactor Dubsta",
+                "description": "Free roam. Outside Status Auto Imports, and on Rialto and Starfish Islands."
+              },
+              {
+                "id": "g6-car-randy-baller-st-d",
+                "name": "Gallivanter Baller ST-D",
+                "description": "Free roam. Outside the Gallivanter showroom on El Joven Blvd; also island driveways."
+              }
+            ]
+          },
+          {
+            "id": "g6-cars-randy-later",
+            "name": "Randy: later requests",
+            "quest": "g6-side-030",
+            "items": [
+              {
+                "id": "g6-car-randy-neon",
+                "name": "Pfister Neon",
+                "description": "Free roam. Peacock Estates mansions and around Ocean Beach."
+              },
+              {
+                "id": "g6-car-randy-coquette-d10",
+                "name": "Invetero Coquette D10",
+                "description": "Guarded compound on the Waxman Island docks. Expect armed guards."
+              },
+              {
+                "id": "g6-car-randy-carbonizzare",
+                "name": "Grotti Carbonizzare",
+                "description": "Free roam. Public parking in Capri. Reported by one guide so far."
+              },
+              {
+                "id": "g6-car-randy-cypher",
+                "name": "Ubermacht Cypher",
+                "description": "Ubermacht dealership, Southside. Reported by one guide so far."
+              },
+              {
+                "id": "g6-car-randy-mamba-gt",
+                "name": "'64 Declasse Mamba GT",
+                "description": "Mission ¡Dale Mamba!: guarded mansion in Leaf Links. The key is in the bowl behind the sofa."
+              },
+              {
+                "id": "g6-car-randy-thrax",
+                "name": "Truffade Thrax",
+                "description": "Final car (Mansion Thrax): Dalton Island Club. Opens after the others; Delivery Day then gives the Supply & Demand trophy."
               }
             ]
           }
@@ -1754,7 +1927,7 @@
         {
           "id": "g6-side-009",
           "name": "Steal Vehicles for Moses",
-          "description": "Moses · Chapter 2. Opens after the Moses story mission.",
+          "description": "Moses · Chapter 2. Opens after the Moses story mission. Tick each car under Optional tasks.",
           "character": "Jason or Lucia",
           "giver": "Moses"
         },
@@ -1922,7 +2095,7 @@
         {
           "id": "g6-side-030",
           "name": "Randy's Wish List",
-          "description": "Randy · Chapter 3. Steal 16 cars for the Supply & Demand trophy.",
+          "description": "Randy · Chapter 3. Steal 16 cars for the Supply & Demand trophy. Tick each car under Optional tasks.",
           "character": "Jason or Lucia",
           "giver": "Randy"
         },
