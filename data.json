@@ -1,7 +1,7 @@
 {
   "$schema": "./data.schema.json",
-  "version": 4.4,
-  "updatedAt": "2026-12-14",
+  "version": 4.5,
+  "updatedAt": "2026-12-18",
   "update": {
     "latestVersion": "1.1.0",
     "minVersion": "1.0.0",
@@ -218,6 +218,9 @@
     "tiles": "https://ayham-em48.github.io/vice-tracker-data/map/leonida-yanis-v18-neon-clean-1-mx0lxgtn/{z}/{x}/{y}.webp",
     "tileSize": 1024,
     "home": true
+  },
+  "auth": {
+    "allowGuest": true
   },
   "completion": {
     "partial": true,

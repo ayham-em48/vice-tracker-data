@@ -74,6 +74,14 @@
         "message": { "type": "string", "maxLength": 200 }
       }
     },
+    "auth": {
+      "type": "object",
+      "description": "Sign-in screen (app 1.2.0+).",
+      "additionalProperties": false,
+      "properties": {
+        "allowGuest": { "type": "boolean", "description": "true shows \"Continue without account\" under the Apple and Google buttons. Guests keep progress on the phone only." }
+      }
+    },
     "mapImage": {
       "type": "object",
       "description": "The in-app map. Any image works: put it online (https) and give its full size in pixels. For big images add tiles cut with scripts/tile-map.py so zooming stays sharp.",
