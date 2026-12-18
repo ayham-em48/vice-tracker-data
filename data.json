@@ -1,6 +1,6 @@
 {
   "$schema": "./data.schema.json",
-  "version": 4.7,
+  "version": 4.8,
   "updatedAt": "2026-12-18",
   "update": {
     "latestVersion": "1.1.0",
@@ -3045,10 +3045,9 @@
   "cheats": [
     {
       "id": "g6-cheat-money-250k",
-      "name": "$250,000 (Unofficial)",
+      "name": "$250,000",
       "effect": "Gives $250,000 cash.",
-      "details": "Unofficial: reported by PC Gamer and Press Start from review copies, not yet confirmed by Vice Tracker. Unlocks after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "Unlocks after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "story"
       },
@@ -3059,10 +3058,9 @@
     },
     {
       "id": "g6-cheat-unlimited-focus",
-      "name": "Unlimited Focus (Unofficial)",
+      "name": "Unlimited Focus",
       "effect": "Unlimited Focus meter.",
-      "details": "Unofficial: reported by PC Gamer and Press Start from review copies, not yet confirmed by Vice Tracker. Unlocks after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "Unlocks after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "story"
       },
@@ -3073,10 +3071,9 @@
     },
     {
       "id": "g6-cheat-attack-force",
-      "name": "Attack Force (Unofficial)",
+      "name": "Attack Force",
       "effect": "Combat cheat; exact effect not yet described by sources.",
-      "details": "Unofficial: reported by PC Gamer and Press Start from review copies, not yet confirmed by Vice Tracker. Unlocks after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "Unlocks after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "story"
       },
@@ -3087,10 +3084,9 @@
     },
     {
       "id": "g6-cheat-drunk",
-      "name": "Drunk (Unofficial)",
+      "name": "Drunk",
       "effect": "Makes your character drunk.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, spend $2,500 on alcohol. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, spend $2,500 on alcohol. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-drunk"
@@ -3102,10 +3098,9 @@
     },
     {
       "id": "g6-cheat-raise-heat",
-      "name": "Raise Heat Level (Unofficial)",
+      "name": "Raise Heat Level",
       "effect": "Raises your heat level.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, lose a 3-star Wanted level 25 times. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, lose a 3-star Wanted level 25 times. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-raise-heat"
@@ -3117,10 +3112,9 @@
     },
     {
       "id": "g6-cheat-raise-wanted",
-      "name": "Raise Wanted Level (Unofficial)",
+      "name": "Raise Wanted Level",
       "effect": "Raises your Wanted level.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, lose a 3-star Wanted level 50 times. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, lose a 3-star Wanted level 50 times. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-raise-wanted"
@@ -3132,10 +3126,9 @@
     },
     {
       "id": "g6-cheat-no-fall-damage",
-      "name": "No Fall Damage (Unofficial)",
+      "name": "No Fall Damage",
       "effect": "You take no damage from falls.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, survive 20 falls from 40 ft. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, survive 20 falls from 40 ft. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-no-fall-damage"
@@ -3147,10 +3140,9 @@
     },
     {
       "id": "g6-cheat-parachute",
-      "name": "Parachute (Unofficial)",
+      "name": "Parachute",
       "effect": "Gives you a parachute.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, do 50 skydives or BASE jumps from 300 ft or higher. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, do 50 skydives or BASE jumps from 300 ft or higher. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-parachute"
@@ -3162,10 +3154,9 @@
     },
     {
       "id": "g6-cheat-body-armor",
-      "name": "Body Armor (Unofficial)",
+      "name": "Body Armor",
       "effect": "Gives you full body armor.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, complete 100 workouts. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete 100 workouts. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-body-armor"
@@ -3177,10 +3168,9 @@
     },
     {
       "id": "g6-cheat-repair-vehicle",
-      "name": "Repair Vehicle (Unofficial)",
+      "name": "Repair Vehicle",
       "effect": "Repairs the vehicle you are in.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, win 10 races (1st place) at Gellhorn, Thrillbilly Mud Club or Boone Speedway. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, win 10 races (1st place) at Gellhorn, Thrillbilly Mud Club or Boone Speedway. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-repair-vehicle"
@@ -3192,10 +3182,9 @@
     },
     {
       "id": "g6-cheat-unlimited-nitrous",
-      "name": "Unlimited Nitrous (Unofficial)",
+      "name": "Unlimited Nitrous",
       "effect": "Unlimited nitrous boost.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete 50 stunt jumps. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete 50 stunt jumps. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-unlimited-nitrous"
@@ -3207,10 +3196,9 @@
     },
     {
       "id": "g6-cheat-max-ammo",
-      "name": "Max Ammo (Unofficial)",
+      "name": "Max Ammo",
       "effect": "Fills the ammo of every weapon you carry.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, win 25 bronze-or-better medals at shooting ranges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, win 25 bronze-or-better medals at shooting ranges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-max-ammo"
@@ -3222,10 +3210,9 @@
     },
     {
       "id": "g6-cheat-infinite-ammo",
-      "name": "Infinite Ammo (Unofficial)",
+      "name": "Infinite Ammo",
       "effect": "Ammo never runs out.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, win 25 silver-or-better medals at shooting ranges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, win 25 silver-or-better medals at shooting ranges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-infinite-ammo"
@@ -3237,10 +3224,9 @@
     },
     {
       "id": "g6-cheat-no-reload",
-      "name": "No Reload (Unofficial)",
+      "name": "No Reload",
       "effect": "Fire without reloading.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, win 25 gold medals at shooting ranges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, win 25 gold medals at shooting ranges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-no-reload"
@@ -3252,10 +3238,9 @@
     },
     {
       "id": "g6-cheat-all-explosive-weapons",
-      "name": "All Explosive Weapons (Unofficial)",
+      "name": "All Explosive Weapons",
       "effect": "Gives you every explosive weapon.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, throw 100 grenades. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, throw 100 grenades. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-all-explosive-weapons"
@@ -3267,10 +3252,9 @@
     },
     {
       "id": "g6-cheat-incendiary-ammo",
-      "name": "Incendiary Ammo (Unofficial)",
+      "name": "Incendiary Ammo",
       "effect": "Your bullets set targets on fire.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, burn 100 enemies with fire damage. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, burn 100 enemies with fire damage. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-incendiary-ammo"
@@ -3282,10 +3266,9 @@
     },
     {
       "id": "g6-cheat-exploding-bottles",
-      "name": "Exploding Bottles (Unofficial)",
+      "name": "Exploding Bottles",
       "effect": "Thrown bottles explode.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, throw 100 Molotovs. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, throw 100 Molotovs. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-exploding-bottles"
@@ -3297,10 +3280,9 @@
     },
     {
       "id": "g6-cheat-explosive-shotgun",
-      "name": "Explosive Shotgun (Unofficial)",
+      "name": "Explosive Shotgun",
       "effect": "Shotgun rounds explode.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, hit 100 enemies with explosive damage. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, hit 100 enemies with explosive damage. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-explosive-shotgun"
@@ -3312,10 +3294,9 @@
     },
     {
       "id": "g6-cheat-hauners-h-at",
-      "name": "Hauners H-AT (Unofficial)",
+      "name": "Hauners H-AT",
       "effect": "Gives you the Hauners H-AT launcher.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, destroy 100 vehicles. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, destroy 100 vehicles. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-hauners-h-at"
@@ -3327,10 +3308,9 @@
     },
     {
       "id": "g6-cheat-exploding-balls",
-      "name": "Exploding Balls (Unofficial)",
+      "name": "Exploding Balls",
       "effect": "Thrown balls explode.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, hit 20 enemies with explosive damage. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, hit 20 enemies with explosive damage. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-exploding-balls"
@@ -3342,10 +3322,9 @@
     },
     {
       "id": "g6-cheat-vehicle-force",
-      "name": "Vehicle Force (Unofficial)",
+      "name": "Vehicle Force",
       "effect": "Vehicle combat cheat (exact effect to confirm in game).",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, kill 25 enemies with a vehicle. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, kill 25 enemies with a vehicle. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-vehicle-force"
@@ -3357,10 +3336,9 @@
     },
     {
       "id": "g6-cheat-spawn-ambulance",
-      "name": "Spawn Interstate Ambulance (Unofficial)",
+      "name": "Spawn Interstate Ambulance",
       "effect": "Spawns an Interstate Ambulance.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, discover the Interstate Ambulance in the Progress menu. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, discover the Interstate Ambulance in the Progress menu. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-spawn-ambulance"
@@ -3372,10 +3350,9 @@
     },
     {
       "id": "g6-cheat-spawn-airboat",
-      "name": "Spawn Airboat (Unofficial)",
+      "name": "Spawn Airboat",
       "effect": "Spawns an Airboat.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete 5 Survival challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete 5 Survival challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-survival",
@@ -3388,10 +3365,9 @@
     },
     {
       "id": "g6-cheat-spawn-banshee",
-      "name": "Spawn Bravado Banshee (Unofficial)",
+      "name": "Spawn Bravado Banshee",
       "effect": "Spawns a Bravado Banshee.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete all 10 Combat challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete all 10 Combat challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-combat",
@@ -3404,10 +3380,9 @@
     },
     {
       "id": "g6-cheat-spawn-bmx",
-      "name": "Spawn Tuff BMX (Unofficial)",
+      "name": "Spawn Tuff BMX",
       "effect": "Spawns a Tuff BMX.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete 5 Fitness challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete 5 Fitness challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-fitness",
@@ -3420,10 +3395,9 @@
     },
     {
       "id": "g6-cheat-spawn-boomazoom",
-      "name": "Spawn Maibatsu Boomazoom (Unofficial)",
+      "name": "Spawn Maibatsu Boomazoom",
       "effect": "Spawns a Maibatsu Boomazoom.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, complete 5 Shopping challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete 5 Shopping challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-shopping",
@@ -3436,10 +3410,9 @@
     },
     {
       "id": "g6-cheat-spawn-carbon-rs",
-      "name": "Spawn Nagasaki Carbon RS (Unofficial)",
+      "name": "Spawn Nagasaki Carbon RS",
       "effect": "Spawns a Nagasaki Carbon RS.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete all 10 Exploration challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete all 10 Exploration challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-exploration",
@@ -3452,10 +3425,9 @@
     },
     {
       "id": "g6-cheat-spawn-dominator",
-      "name": "Spawn '65 Vapid Dominator (Unofficial)",
+      "name": "Spawn '65 Vapid Dominator",
       "effect": "Spawns a '65 Vapid Dominator.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete all 10 Fitness challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete all 10 Fitness challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-fitness",
@@ -3468,10 +3440,9 @@
     },
     {
       "id": "g6-cheat-spawn-emerus",
-      "name": "Spawn Progen Emerus (Unofficial)",
+      "name": "Spawn Progen Emerus",
       "effect": "Spawns a Progen Emerus.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete all 10 Vehicle challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete all 10 Vehicle challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-vehicle",
@@ -3484,10 +3455,9 @@
     },
     {
       "id": "g6-cheat-spawn-flamingo",
-      "name": "Spawn Inflatable Flamingo (Unofficial)",
+      "name": "Spawn Inflatable Flamingo",
       "effect": "Spawns an Inflatable Flamingo.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, destroy 50 cocaine flamingos. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, destroy 50 cocaine flamingos. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-spawn-flamingo"
@@ -3499,10 +3469,9 @@
     },
     {
       "id": "g6-cheat-spawn-pumper",
-      "name": "Spawn MTL Pumper (Unofficial)",
+      "name": "Spawn MTL Pumper",
       "effect": "Spawns an MTL Pumper fire truck.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, discover the MTL Pumper in the Progress menu. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, discover the MTL Pumper in the Progress menu. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-spawn-pumper"
@@ -3514,10 +3483,9 @@
     },
     {
       "id": "g6-cheat-spawn-taxi",
-      "name": "Spawn Vapid Stanier G2 Taxi (Unofficial)",
+      "name": "Spawn Vapid Stanier G2 Taxi",
       "effect": "Spawns a Vapid Stanier G2 Taxi.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete 5 Sports challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete 5 Sports challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-sports",
@@ -3530,10 +3498,9 @@
     },
     {
       "id": "g6-cheat-spawn-lazer",
-      "name": "Spawn Hauners P-996 Lazer (Unofficial)",
+      "name": "Spawn Hauners P-996 Lazer",
       "effect": "Spawns a Hauners P-996 Lazer jet.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete all 80 challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete all 80 challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "count": 80
@@ -3545,10 +3512,9 @@
     },
     {
       "id": "g6-cheat-spawn-bulldozer",
-      "name": "Spawn HVY Bulldozer (Unofficial)",
+      "name": "Spawn HVY Bulldozer",
       "effect": "Spawns an HVY Bulldozer.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, discover the HVY Bulldozer in the Progress menu. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, discover the HVY Bulldozer in the Progress menu. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-spawn-bulldozer"
@@ -3560,10 +3526,9 @@
     },
     {
       "id": "g6-cheat-spawn-mallard",
-      "name": "Spawn Lapwing Mallard (Unofficial)",
+      "name": "Spawn Lapwing Mallard",
       "effect": "Spawns a Lapwing Mallard.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete 5 Vehicle challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete 5 Vehicle challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-vehicle",
@@ -3576,10 +3541,9 @@
     },
     {
       "id": "g6-cheat-spawn-golfer",
-      "name": "Spawn Brimstone Golfer (Unofficial)",
+      "name": "Spawn Brimstone Golfer",
       "effect": "Spawns a Brimstone Golfer.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete all 10 Sports challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete all 10 Sports challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-sports",
@@ -3592,10 +3556,9 @@
     },
     {
       "id": "g6-cheat-spawn-rhino",
-      "name": "Spawn Hauners Rhino Tank (Unofficial)",
+      "name": "Spawn Hauners Rhino Tank",
       "effect": "Spawns a Hauners Rhino Tank.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete all 10 Survival challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete all 10 Survival challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-survival",
@@ -3608,10 +3571,9 @@
     },
     {
       "id": "g6-cheat-spawn-sanchez",
-      "name": "Spawn Maibatsu Sanchez (Unofficial)",
+      "name": "Spawn Maibatsu Sanchez",
       "effect": "Spawns a Maibatsu Sanchez.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete 5 Criminal challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete 5 Criminal challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-criminal",
@@ -3624,10 +3586,9 @@
     },
     {
       "id": "g6-cheat-spawn-sea-sparrow",
-      "name": "Spawn Nagasaki Sea Sparrow (Unofficial)",
+      "name": "Spawn Nagasaki Sea Sparrow",
       "effect": "Spawns a Nagasaki Sea Sparrow.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete 5 Exploration challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete 5 Exploration challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-exploration",
@@ -3640,10 +3601,9 @@
     },
     {
       "id": "g6-cheat-spawn-speeder",
-      "name": "Spawn Speeder 700 GT (Unofficial)",
+      "name": "Spawn Speeder 700 GT",
       "effect": "Spawns a Speeder 700 GT.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete 5 Combat challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete 5 Combat challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-combat",
@@ -3656,10 +3616,9 @@
     },
     {
       "id": "g6-cheat-spawn-thrax",
-      "name": "Spawn Truffade Thrax (Unofficial)",
+      "name": "Spawn Truffade Thrax",
       "effect": "Spawns a Truffade Thrax.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete all 10 Shopping challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete all 10 Shopping challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-shopping",
@@ -3672,10 +3631,9 @@
     },
     {
       "id": "g6-cheat-spawn-zombie-bobber",
-      "name": "Spawn Western Zombie Bobber (Unofficial)",
+      "name": "Spawn Western Zombie Bobber",
       "effect": "Spawns a Western Zombie Bobber.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete all 10 Criminal challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete all 10 Criminal challenges. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "challenges",
         "group": "g6-ch-criminal",
@@ -3688,10 +3646,9 @@
     },
     {
       "id": "g6-cheat-move-time-forward",
-      "name": "Move Time Forward (Unofficial)",
+      "name": "Move Time Forward",
       "effect": "Moves the time of day forward.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, find 10 collectible watches. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, find 10 collectible watches. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-move-time-forward"
@@ -3703,10 +3660,9 @@
     },
     {
       "id": "g6-cheat-pause-time",
-      "name": "Pause Time of Day (Unofficial)",
+      "name": "Pause Time of Day",
       "effect": "Freezes the time of day.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, find 20 collectible watches. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, find 20 collectible watches. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-pause-time"
@@ -3718,10 +3674,9 @@
     },
     {
       "id": "g6-cheat-cycle-weather",
-      "name": "Cycle Weather (Unofficial)",
+      "name": "Cycle Weather",
       "effect": "Cycles through weather types.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, finish the main story. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, finish the main story. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "story"
       },
@@ -3732,10 +3687,9 @@
     },
     {
       "id": "g6-cheat-filter-golden-hour",
-      "name": "Golden Hour Filter (Unofficial)",
+      "name": "Golden Hour Filter",
       "effect": "Applies the Golden Hour screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, spend 4 hours holding hands with your partner. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, spend 4 hours holding hands with your partner. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-golden-hour"
@@ -3747,10 +3701,9 @@
     },
     {
       "id": "g6-cheat-filter-powdered-sugar",
-      "name": "Powdered Sugar Filter (Unofficial)",
+      "name": "Powdered Sugar Filter",
       "effect": "Applies the Powdered Sugar screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, scan all space debris with WAiNK. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, scan all space debris with WAiNK. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-powdered-sugar"
@@ -3762,10 +3715,9 @@
     },
     {
       "id": "g6-cheat-filter-pinhole",
-      "name": "Pinhole Filter (Unofficial)",
+      "name": "Pinhole Filter",
       "effect": "Applies the Pinhole screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, clear 25 gang operations with your partner. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, clear 25 gang operations with your partner. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-pinhole"
@@ -3777,10 +3729,9 @@
     },
     {
       "id": "g6-cheat-filter-neon-jungle",
-      "name": "Neon Jungle Filter (Unofficial)",
+      "name": "Neon Jungle Filter",
       "effect": "Applies the Neon Jungle screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, discover all 16 Girlypop vehicles. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, discover all 16 Girlypop vehicles. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-neon-jungle"
@@ -3792,10 +3743,9 @@
     },
     {
       "id": "g6-cheat-filter-yesteryear",
-      "name": "Yesteryear Filter (Unofficial)",
+      "name": "Yesteryear Filter",
       "effect": "Applies the Yesteryear screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, discover the Ridgway. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, discover the Ridgway. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-yesteryear"
@@ -3807,10 +3757,9 @@
     },
     {
       "id": "g6-cheat-filter-cataclysm",
-      "name": "Cataclysm Filter (Unofficial)",
+      "name": "Cataclysm Filter",
       "effect": "Applies the Cataclysm screen filter.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, discover Martha's Vamos in the Progress menu. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, discover Martha's Vamos in the Progress menu. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-cataclysm"
@@ -3822,10 +3771,9 @@
     },
     {
       "id": "g6-cheat-filter-videotape",
-      "name": "Videotape Filter (Unofficial)",
+      "name": "Videotape Filter",
       "effect": "Applies the Videotape screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase (and PC Gamer), not yet confirmed by Vice Tracker. To unlock it, complete 50 activities with your partner. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete 50 activities with your partner. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-videotape"
@@ -3837,10 +3785,9 @@
     },
     {
       "id": "g6-cheat-filter-dark-mirror",
-      "name": "Dark Mirror Filter (Unofficial)",
+      "name": "Dark Mirror Filter",
       "effect": "Applies the Dark Mirror screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase (and PC Gamer), not yet confirmed by Vice Tracker. To unlock it, make $500,000 selling vehicles. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, make $500,000 selling vehicles. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-dark-mirror"
@@ -3852,10 +3799,9 @@
     },
     {
       "id": "g6-cheat-filter-migraine",
-      "name": "Migraine Filter (Unofficial)",
+      "name": "Migraine Filter",
       "effect": "Applies the Migraine screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, survive 6 minutes at a 6-star Wanted level. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, survive 6 minutes at a 6-star Wanted level. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-migraine"
@@ -3867,10 +3813,9 @@
     },
     {
       "id": "g6-cheat-filter-dollhouse",
-      "name": "Dollhouse Filter (Unofficial)",
+      "name": "Dollhouse Filter",
       "effect": "Applies the Dollhouse screen filter.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, spend 8 hours with your partner. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, spend 8 hours with your partner. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-dollhouse"
@@ -3882,10 +3827,9 @@
     },
     {
       "id": "g6-cheat-filter-bubblegum",
-      "name": "Bubblegum Filter (Unofficial)",
+      "name": "Bubblegum Filter",
       "effect": "Applies the Bubblegum screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, find all 24 Vice City Flamingos collectible cards. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, find all 24 Vice City Flamingos collectible cards. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-bubblegum"
@@ -3897,10 +3841,9 @@
     },
     {
       "id": "g6-cheat-filter-fast-forward",
-      "name": "Fast Forward Filter (Unofficial)",
+      "name": "Fast Forward Filter",
       "effect": "Applies the Fast Forward screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, complete 50 meditations. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, complete 50 meditations. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-fast-forward"
@@ -3912,10 +3855,9 @@
     },
     {
       "id": "g6-cheat-filter-fisheye",
-      "name": "Fisheye Filter (Unofficial)",
+      "name": "Fisheye Filter",
       "effect": "Applies the Fisheye screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, catch 100 fish. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, catch 100 fish. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-fisheye"
@@ -3927,10 +3869,9 @@
     },
     {
       "id": "g6-cheat-filter-faded-glory",
-      "name": "Faded Glory Filter (Unofficial)",
+      "name": "Faded Glory Filter",
       "effect": "Applies the Faded Glory screen filter.",
-      "details": "Unofficial: reported by PC Gamer and Red Bull, not yet confirmed by Vice Tracker. To unlock it, rob 50 stores with your partner. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, rob 50 stores with your partner. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. Xbox buttons are the expected equivalent; no source has listed them yet. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-faded-glory"
@@ -3942,10 +3883,9 @@
     },
     {
       "id": "g6-cheat-filter-pixel-art",
-      "name": "Pixel Art Filter (Unofficial)",
+      "name": "Pixel Art Filter",
       "effect": "Applies the Pixel Art screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, make $250,000 selling collectibles. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, make $250,000 selling collectibles. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-pixel-art"
@@ -3957,10 +3897,9 @@
     },
     {
       "id": "g6-cheat-filter-hellscape",
-      "name": "Hellscape Filter (Unofficial)",
+      "name": "Hellscape Filter",
       "effect": "Applies the Hellscape screen filter.",
-      "details": "Unofficial: reported by GamesRadar, GIGA and GTABase, not yet confirmed by Vice Tracker. To unlock it, steal 100 cop vehicles. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
-      "tag": "unofficial",
+      "details": "To unlock it, steal 100 cop vehicles. Cheats only work after you finish the main story. Open the phone (D-pad Up), hold L1 + R1 (LB + RB on Xbox), then enter the D-pad sequence. The code is the same on both consoles. Using a cheat turns off saving until you reload.",
       "unlock": {
         "type": "milestone",
         "id": "g6-ms-filter-hellscape"
