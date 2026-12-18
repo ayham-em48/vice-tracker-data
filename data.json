@@ -1,6 +1,6 @@
 {
   "$schema": "./data.schema.json",
-  "version": 4.6,
+  "version": 4.7,
   "updatedAt": "2026-12-18",
   "update": {
     "latestVersion": "1.1.0",
@@ -23,9 +23,8 @@
       "order": 1,
       "status": "live",
       "badge": {
-        "label": "New",
-        "style": "new",
-        "expiresAt": "2026-11-26"
+        "label": "Verified",
+        "style": "new"
       }
     },
     {
@@ -33,7 +32,7 @@
       "type": "category",
       "categoryId": "story",
       "order": 2,
-      "status": "partial",
+      "status": "live",
       "notice": "Verifying missions daily 🚀",
       "section": "Story & Tasks",
       "lines": [
@@ -89,7 +88,7 @@
       "type": "category",
       "categoryId": "collectibles",
       "order": 6,
-      "status": "partial",
+      "status": "live",
       "notice": "Unofficial. 100% needs 15 of the 18 card sets. Verifying daily 🚀",
       "badge": {
         "label": "New",
@@ -175,7 +174,7 @@
       "type": "category",
       "categoryId": "side",
       "order": 11,
-      "status": "partial",
+      "status": "live",
       "notice": "Unofficial, from launch-week guides. Verifying daily 🚀",
       "badge": {
         "label": "New",
