@@ -175,6 +175,7 @@ export function check(data, prev) {
           const gat = `${at} > groups[${gi}] (${g?.name ?? '?'})`;
           checkId(g?.id, gat);
           text(g?.name, gat, 'name');
+          if (g?.quest !== undefined && !(data.categories ?? []).some(cat => (cat?.items ?? []).some(i => i?.id === g.quest))) fail(`${gat}: "quest" "${g.quest}" doesn't match any item id`);
           if (!Array.isArray(g?.items) || !g.items.length) { fail(`${gat}: "items" must be a non-empty list`); continue; }
           for (const [ii, item] of g.items.entries()) {
             const iat = `${gat} > items[${ii}] (${item?.name ?? '?'})`;
