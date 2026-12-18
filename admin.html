@@ -195,7 +195,7 @@ const repoUrl = () => `https://github.com/${state.repo}`;
 
 // Key order used when saving, so diffs stay clean when optional fields are added.
 const ORDER = {
-  root: ['$schema', 'version', 'updatedAt', 'update', 'cards', 'ads', 'countdown', 'mapImage', 'categories', 'challenges', 'milestones', 'cheats'],
+  root: ['$schema', 'version', 'updatedAt', 'update', 'cards', 'ads', 'countdown', 'mapImage', 'auth', 'categories', 'challenges', 'milestones', 'cheats'],
   update: ['latestVersion', 'minVersion', 'androidUrl', 'iosUrl', 'title', 'message'],
   card: ['id', 'type', 'categoryId', 'order', 'status', 'title', 'notice', 'comingSoonText', 'badge'],
   badge: ['label', 'style', 'expiresAt'],
