@@ -15,12 +15,31 @@
 </head>
 <body>
 <h1>Vice Tracker Privacy Policy</h1>
-<p class="muted">Effective October 30, 2026 · Updated October 30, 2026</p>
+<p class="muted">Effective October 30, 2026 · Updated December 19, 2026</p>
 
 <p>Vice Tracker is an unofficial companion app for tracking game progress. It is not affiliated with Rockstar Games or Take-Two Interactive. This policy explains what information the app uses and why.</p>
 
-<h2>No account, and your progress stays on your phone</h2>
-<p>Vice Tracker has no sign-up or account. Your ticked missions, favorites and settings (such as spoiler and platform choices) are stored only on your device. We do not receive or store them, and deleting the app deletes them.</p>
+<h2>Your account</h2>
+<p>From version 1.2.0 you can sign in with Apple (on iPhone) or Google so your progress is saved to your account and restored on any phone. When you sign in we receive, through Google Firebase Authentication, a service of Google LLC:</p>
+<ul>
+  <li>Your email address. If you use Apple's "Hide My Email", we only receive Apple's private relay address.</li>
+  <li>Your name, if Apple or Google shares it (on Apple you can edit or leave it out).</li>
+  <li>A user ID created by Firebase, and the sign-in provider you used (Apple or Google).</li>
+</ul>
+<p>We use these only to sign you in and keep your progress in your account. We never pass your name, email or user ID to advertisers or to analytics, and we never sell them.</p>
+
+<h2>Your progress</h2>
+<p>When you are signed in, your ticked missions, side quests, collectibles counts, challenges, milestones, favorites and settings (spoiler, platform and cheat display choices) are stored in your account in Google Cloud Firestore, a Firebase service of Google LLC, on servers in Europe. A copy is also kept on your phone so the app works offline. Only you can read or change your progress; it is not visible to other users.</p>
+<p>If you choose <strong>Continue without account</strong> (when offered), your progress is stored only on your phone. We do not receive it, and deleting the app deletes it.</p>
+<p>Data is sent over encrypted connections (HTTPS) and stored encrypted by Google.</p>
+
+<h2>How long we keep it, and deleting your account</h2>
+<p>We keep your account and progress until you delete your account. You can delete it at any time:</p>
+<ul>
+  <li><strong>In the app:</strong> Settings → Account → Delete account. Your account, your sign-in details and all saved progress are deleted right away, and on iPhone your Sign in with Apple link to the app is revoked.</li>
+  <li><strong>Without the app:</strong> follow the steps on <a href="https://ayham-em48.github.io/delete-account.html">ayham-em48.github.io/delete-account.html</a>. We delete the account and all its data within 30 days and confirm by email.</li>
+</ul>
+<p>Advertising and analytics data held by Google is not linked to your account; it is handled under Google's own retention settings described below.</p>
 
 <h2>Mission and cheat list</h2>
 <p>To keep its mission and cheat list current, the app downloads a data file from GitHub Pages, a service run by GitHub, Inc. Like any website, GitHub may log your IP address and basic request details when the file is downloaded. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's Privacy Statement</a>.</p>
@@ -52,8 +71,11 @@
 <h2>App launch statistics</h2>
 <p>To count how many people use each version of the app, each time the app starts it sends a small launch report to Expo Insights, a service of 650 Industries, Inc. (Expo). The report contains a random ID created by the app when it was installed (not your advertising ID, and not linked to your name or account), the app version, your platform (iOS or Android) and its OS version. As with any request, Expo also receives your IP address. See <a href="https://expo.dev/privacy">Expo's Privacy Policy</a>.</p>
 <h2>Usage analytics</h2>
-<p>To learn which parts of the app are used most, the app uses Google Analytics for Firebase, a service of Google LLC. It records when you open or close a group of cards on the home screen (with the group's name) and when you tap an ad (with where the ad was shown, such as the home screen, a card group, or a mission or cheat page). Firebase also collects standard usage information such as an app-instance ID, device model, OS version, app version, approximate location derived from your IP address, and session activity. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+<p>To learn which parts of the app are used most, the app uses Google Analytics for Firebase, a service of Google LLC. It records when you open or close a group of cards on the home screen (with the group's name), when a cheat unlocks, when you sign in (only whether you used Apple, Google or no account), whether you moved your phone's progress into your account, and when you tap an ad (with where the ad was shown, such as the home screen, a card group, or a mission or cheat page). Firebase also collects standard usage information such as an app-instance ID, device model, OS version, app version, approximate location derived from your IP address, and session activity. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 <p>The app does not include any other analytics or crash-reporting tools.</p>
+
+<h2>Your rights</h2>
+<p>You can ask for a copy of your account data, ask us to correct it, or ask us to delete it by emailing the address below. Depending on where you live (for example the EEA, UK or California), you may have further rights under local law, and you can complain to your local data protection authority.</p>
 
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
