@@ -201,7 +201,7 @@ const ORDER = {
   badge: ['label', 'style', 'expiresAt'],
   ads: ['enabled', 'nativeEvery', 'listBanner', 'detailBanner'],
   countdown: ['enabled', 'launchDate', 'game', 'outNowLabel', 'outNowDays'],
-  mapImage: ['title', 'image', 'width', 'height', 'tiles', 'tileSize', 'home', 'credit'],
+  mapImage: ['enabled', 'title', 'image', 'width', 'height', 'tiles', 'tileSize', 'home', 'credit', 'creditUrl', 'landmarks'],
   category: ['id', 'name', 'map', 'items'],
   item: ['id', 'name', 'description', 'character', 'giver', 'count', 'map', 'pins', 'spoiler'],
   cheat: ['id', 'name', 'effect', 'details', 'tag', 'unlock', 'codes'],
@@ -782,8 +782,8 @@ function renderSection(main) {
     num(c, 'outNowDays', 'Show "out now" for (days)', { min: 0 }),
   )));
   if (s === 'mapImage') return main.append(...optionalSection('mapImage', 'Map', 'The in-app map. Drop your map image below and the editor uploads it and fills in the fields. Pins are placed per item, with Place on map.', {
-    title: 'Leonida map', image: '', width: 4096, height: 4096, home: true,
-  }, m => h('div', null, mapDropZone(m), bulkPins(m), h('div', { class: 'card grid' },
+    enabled: true, title: 'Leonida map', image: '', width: 4096, height: 4096, home: true,
+  }, m => h('div', null, mapSwitch(m), mapDropZone(m), bulkPins(m), h('div', { class: 'card grid' },
     text(m, 'title', 'Title', { placeholder: 'Leonida map' }),
     text(m, 'image', 'Image link', { wide: true, type: 'url', required: true, placeholder: 'https://ayham-em48.github.io/vice-tracker-data/map/…/map.webp', hint: 'The whole map as one image. Also the Home banner picture.' }),
     num(m, 'width', 'Width (px)', { min: 256, required: true }),
@@ -792,6 +792,8 @@ function renderSection(main) {
     num(m, 'tileSize', 'Tile size (px)', { min: 128, placeholder: '1024' }),
     bool(m, 'home', 'Show the map banner on Home'),
     text(m, 'credit', 'Credit line', { placeholder: 'Optional, e.g. "Map art by …"' }),
+    text(m, 'creditUrl', 'Credit link', { wide: true, type: 'url', placeholder: 'Optional: https://… (e.g. the license)' }),
+    text(m, 'landmarks', 'Landmarks file', { wide: true, type: 'url', placeholder: 'Optional: https://…/landmarks.json', hint: 'Small dots with the in-game and real-world name. Empty: no landmark dots.' }),
     m.image ? h('img', { src: m.image, alt: 'Map preview', style: 'grid-column:1/-1;width:100%;max-width:420px;border-radius:10px;border:1px solid var(--line)' }) : null,
   ))));
   if (s === 'cards') return main.append(...cardsSection());
@@ -834,6 +836,16 @@ function overview() {
         h('li', null, 'Ids of published items are locked: players\' progress is stored against them. Removing a published item is flagged by the check; use "Submit anyway" if you mean it.'),
       )),
   ];
+}
+
+// The big on/off switch for the whole map. Off: the app shows no map at all (no banner, page or Show on map).
+function mapSwitch(m) {
+  const on = m.enabled !== false;
+  const el = h('input', { type: 'checkbox', checked: on });
+  el.addEventListener('change', () => { m.enabled = el.checked; changed(); render(); });
+  return h('div', { class: 'card', style: `display:flex;align-items:center;gap:14px;border:1px solid ${on ? 'var(--line)' : '#ff5a6e'}` },
+    h('label', { class: 'check', style: 'font-weight:700;font-size:16px' }, el, on ? 'Map is ON in the app' : 'Map is OFF in the app'),
+    h('span', { class: 'muted' }, on ? 'Untick and publish to turn the map off for every player. There is no backup map.' : 'Players see no map, no Home map banner and no Show on map. Tick and publish to turn it back on.'));
 }
 
 function optionalSection(key, title, sub, defaults, body) {

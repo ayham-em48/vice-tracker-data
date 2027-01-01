@@ -1,0 +1,49 @@
+# Re-cuts gtadb's YANIS V18 tiles (maps/tiles/6/yanis,18/{z}/{z},{y},{x}.jpg, world 32768px at z5)
+# into a standard {z}/{x}/{y}.jpg pyramid of the island crop, legend panel removed.
+import os,sys,math
+from PIL import Image
+src,out=sys.argv[1],sys.argv[2]
+X0,Y0,X1,Y1=5120,5120,20224,26112
+W,H=X1-X0,Y1-Y0
+BG=(44,103,164); S=256; ZMAX=7
+cache={}
+def srct(gz,x,y):
+  p=os.path.join(src,str(gz),f'{gz},{y},{x}.jpg')
+  return Image.open(p).convert('RGB') if os.path.exists(p) else None
+count=0
+for Z in range(ZMAX,1,-1):
+  f=2**(ZMAX-Z); off=X0//f; cutx=(X1-X0)/f
+  nx=math.ceil(W/f/S); ny=math.ceil(H/f/S)
+  for tx in range(nx):
+    for ty in range(ny):
+      px,py=tx*S+off, ty*S+(Y0//f)
+      sx,sy=px//S,py//S; dx,dy=px-sx*S,py-sy*S
+      c=Image.new('RGB',(2*S,2*S),BG)
+      for i in range(2):
+        for j in range(2):
+          t=srct(Z-2,sx+i,sy+j)
+          if t: c.paste(t,(i*S,j*S))
+      tile=c.crop((dx,dy,dx+S,dy+S))
+      lim=cutx-tx*S
+      if lim<S: tile.paste(BG,(max(0,int(lim)),0,S,S))
+      d=os.path.join(out,str(Z),str(tx)); os.makedirs(d,exist_ok=True)
+      tile.save(os.path.join(d,f'{ty}.jpg'),quality=86); count+=1
+for Z in (1,0):
+  f=2**(ZMAX-Z); nx=math.ceil(W/f/S); ny=math.ceil(H/f/S)
+  for tx in range(nx):
+    for ty in range(ny):
+      c=Image.new('RGB',(2*S,2*S),BG)
+      for i in range(2):
+        for j in range(2):
+          p=os.path.join(out,str(Z+1),str(2*tx+i),f'{2*ty+j}.jpg')
+          if os.path.exists(p): c.paste(Image.open(p),(i*S,j*S))
+      d=os.path.join(out,str(Z),str(tx)); os.makedirs(d,exist_ok=True)
+      c.resize((S,S),Image.LANCZOS).save(os.path.join(d,f'{ty}.jpg'),quality=86); count+=1
+# preview from zoom 4 (1/8 size)
+Z=4; f=8; pw,ph=math.ceil(W/f),math.ceil(H/f)
+P=Image.new('RGB',(pw,ph),BG)
+for tx in range(math.ceil(pw/S)):
+  for ty in range(math.ceil(ph/S)):
+    P.paste(Image.open(os.path.join(out,str(Z),str(tx),f'{ty}.jpg')),(tx*S,ty*S))
+P.save(os.path.join(out,'preview.webp'),quality=80)
+print(count,W,H,P.size)
