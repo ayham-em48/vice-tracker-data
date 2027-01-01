@@ -1,6 +1,6 @@
 # Re-cuts gtadb's YANIS V18 tiles (maps/tiles/6/yanis,18/{z}/{z},{y},{x}.jpg, world 32768px at z5)
 # into a standard {z}/{x}/{y}.jpg pyramid of the island crop, legend panel removed.
-import os,sys,math
+import os,sys,math,shutil
 from PIL import Image
 src,out=sys.argv[1],sys.argv[2]
 X0,Y0,X1,Y1=5120,5120,20224,26112
@@ -18,16 +18,19 @@ for Z in range(ZMAX,1,-1):
     for ty in range(ny):
       px,py=tx*S+off, ty*S+(Y0//f)
       sx,sy=px//S,py//S; dx,dy=px-sx*S,py-sy*S
+      lim=cutx-tx*S
+      d=os.path.join(out,str(Z),str(tx)); os.makedirs(d,exist_ok=True)
+      srcp=os.path.join(src,str(Z-2),f'{Z-2},{sy},{sx}.jpg')
+      if dx==0 and dy==0 and lim>=S and os.path.exists(srcp):
+        shutil.copyfile(srcp,os.path.join(d,f'{ty}.jpg')); count+=1; continue  # aligned: the original file, no re-compression
       c=Image.new('RGB',(2*S,2*S),BG)
       for i in range(2):
         for j in range(2):
           t=srct(Z-2,sx+i,sy+j)
           if t: c.paste(t,(i*S,j*S))
       tile=c.crop((dx,dy,dx+S,dy+S))
-      lim=cutx-tx*S
       if lim<S: tile.paste(BG,(max(0,int(lim)),0,S,S))
-      d=os.path.join(out,str(Z),str(tx)); os.makedirs(d,exist_ok=True)
-      tile.save(os.path.join(d,f'{ty}.jpg'),quality=86); count+=1
+      tile.save(os.path.join(d,f'{ty}.jpg'),quality=95,subsampling=0); count+=1
 for Z in (1,0):
   f=2**(ZMAX-Z); nx=math.ceil(W/f/S); ny=math.ceil(H/f/S)
   for tx in range(nx):
@@ -38,7 +41,7 @@ for Z in (1,0):
           p=os.path.join(out,str(Z+1),str(2*tx+i),f'{2*ty+j}.jpg')
           if os.path.exists(p): c.paste(Image.open(p),(i*S,j*S))
       d=os.path.join(out,str(Z),str(tx)); os.makedirs(d,exist_ok=True)
-      c.resize((S,S),Image.LANCZOS).save(os.path.join(d,f'{ty}.jpg'),quality=86); count+=1
+      c.resize((S,S),Image.LANCZOS).save(os.path.join(d,f'{ty}.jpg'),quality=95,subsampling=0); count+=1
 # preview from zoom 4 (1/8 size)
 Z=4; f=8; pw,ph=math.ceil(W/f),math.ceil(H/f)
 P=Image.new('RGB',(pw,ph),BG)
