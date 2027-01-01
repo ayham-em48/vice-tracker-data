@@ -48,5 +48,6 @@ P=Image.new('RGB',(pw,ph),BG)
 for tx in range(math.ceil(pw/S)):
   for ty in range(math.ceil(ph/S)):
     P.paste(Image.open(os.path.join(out,str(Z),str(tx),f'{ty}.jpg')),(tx*S,ty*S))
-P.save(os.path.join(out,'preview.webp'),quality=80)
+P=P.resize((1200,round(1200*P.height/P.width)),Image.LANCZOS)  # small: it's the first thing the map and Home banner load
+P.save(os.path.join(out,'preview.webp'),quality=72,method=6)
 print(count,W,H,P.size)

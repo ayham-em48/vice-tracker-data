@@ -216,6 +216,7 @@
     "width": 15104,
     "height": 20992,
     "tiles": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-yanis-v18/{z}/{x}/{y}.jpg",
+    "tilesHD": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-yanis-v18/hd/{z}/{x}/{y}.jpg",
     "tileSize": 256,
     "home": true,
     "credit": "Map + landmarks: gtadb.org & contributors, YANIS V18 (CC BY 4.0), cropped",
