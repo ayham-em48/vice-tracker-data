@@ -100,7 +100,8 @@
         "credit": { "type": "string", "maxLength": 100, "description": "Optional credit line shown on the map." },
         "creditUrl": { "type": "string", "pattern": "^https://", "description": "Optional link for the credit line (e.g. the license)." },
         "landmarks": { "type": "string", "pattern": "^https://", "description": "Optional landmarks file (map/<name>/landmarks.json) drawn as small dots on the map." },
-        "spots": { "type": "string", "pattern": "^https://", "description": "Optional collectible spots file (map/<name>/spots.json): numbered spots per collectible or checklist counter id, each one the player can mark found." }
+        "spots": { "type": "string", "pattern": "^https://", "description": "Optional collectible spots file (map/<name>/spots.json): numbered spots per collectible or checklist counter id, each one the player can mark found." },
+        "accessMinutes": { "type": "integer", "minimum": 0, "maximum": 1440, "description": "How long one watched rewarded ad opens the map, in minutes. 0: no ad needed. Missing: 10." }
       }
     },
     "completion": {
