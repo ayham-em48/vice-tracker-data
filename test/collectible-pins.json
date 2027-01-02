@@ -1,0 +1,6086 @@
+{
+ "about": "Collectible spots placed on the gtadb map from written guide descriptions. precision: exact = gtadb names the object; near = at a named gtadb building/business; street = on the named street; area = only the district is known (no map pin).",
+ "items": {
+  "g6-col-020": [
+   {
+    "label": "The Wonder Whale",
+    "x": 0.5513,
+    "y": 0.8428,
+    "precision": "exact",
+    "where": "Wonder Whale Statue, Sunbelt Hwy, Key Lento",
+    "gtadb": "L1039"
+   },
+   {
+    "label": "Derelict Spy Vessel",
+    "x": 0.36751,
+    "y": 0.84555,
+    "precision": "approx",
+    "where": "south beach of south-eastern Permit Key",
+    "gtadb": "L3439"
+   },
+   {
+    "label": "Old Goliath",
+    "x": 0.47811,
+    "y": 0.34314,
+    "precision": "approx",
+    "where": "Hanging tree, Magnolia Rd & Sycamore Ave, NW Ambrosia",
+    "gtadb": "L5461"
+   },
+   {
+    "label": "Vice City Sign",
+    "x": 0.49636,
+    "y": 0.55843,
+    "precision": "exact",
+    "where": "Vice City Sign, Vice City International Airport",
+    "gtadb": "L456"
+   },
+   {
+    "label": "Fatal Incursion Plaque",
+    "x": 0.52106,
+    "y": 0.86283,
+    "precision": "exact",
+    "where": "Fatal Incursion Plaque, Key Lento",
+    "gtadb": "L3757"
+   },
+   {
+    "label": "TriAngler Sculpture",
+    "x": 0.66274,
+    "y": 0.7565,
+    "precision": "approx",
+    "where": "Leaping marlin in the shallows, south end of Corsair Key",
+    "gtadb": "L1825"
+   },
+   {
+    "label": "Grassrivers Visitor Center Statue",
+    "x": 0.56644,
+    "y": 0.76165,
+    "precision": "exact",
+    "where": "Grassrivers Visitor Center Statue, Mariana County",
+    "gtadb": "L3117"
+   },
+   {
+    "label": "Colossus",
+    "x": 0.6557,
+    "y": 0.63999,
+    "precision": "approx",
+    "where": "Bronze boulder stack, Marina Vista Circle & S Vice Ave, Peacock Bay",
+    "gtadb": "L253"
+   },
+   {
+    "label": "Pixel Fountain",
+    "x": 0.69579,
+    "y": 0.578,
+    "precision": "exact",
+    "where": "Pixel Fountain, Tequesta, Vice City",
+    "gtadb": "L5134"
+   },
+   {
+    "label": "Leonida Snow",
+    "x": 0.72453,
+    "y": 0.55283,
+    "precision": "near",
+    "where": "Crossed black beams in the park, Mariner's Hwy & Catalan Blvd (same park as Downtown Periscope)",
+    "gtadb": "L883"
+   },
+   {
+    "label": "FLAM Gummies",
+    "x": 0.74026,
+    "y": 0.50421,
+    "precision": "exact",
+    "where": "FLAM Gummies, Bayside, Vice City",
+    "gtadb": "L2944"
+   },
+   {
+    "label": "Catalan Blvd Garden",
+    "x": 0.73399,
+    "y": 0.49716,
+    "precision": "approx",
+    "where": "Bayside waterfront park, tall hand with a bird",
+    "gtadb": "L486"
+   },
+   {
+    "label": "Gimme All Your Oil",
+    "x": 0.73832,
+    "y": 0.44037,
+    "precision": "exact",
+    "where": "Gimme All Your Oil, Catalan Blvd, Decor District, Vice City",
+    "gtadb": "L3115"
+   },
+   {
+    "label": "Neptune Rises",
+    "x": 0.83131,
+    "y": 0.40609,
+    "precision": "exact",
+    "where": "Neptune Rises, Washington Beach, Vice Beach",
+    "gtadb": "L4862"
+   },
+   {
+    "label": "Princess Robot Bubblegum Statue",
+    "x": 0.87108,
+    "y": 0.4605,
+    "precision": "near",
+    "where": "Skull statue by the Y Hotel car park",
+    "gtadb": "L6255"
+   },
+   {
+    "label": "Vice Museum of Art Sculpture",
+    "x": 0.86696,
+    "y": 0.46758,
+    "precision": "exact",
+    "where": "Vice Museum of Art Sculpture, Washington Beach, Vice Beach",
+    "gtadb": "L1865"
+   },
+   {
+    "label": "Blanco Memorial",
+    "x": 0.79818,
+    "y": 0.49234,
+    "precision": "exact",
+    "where": "Blanco Memorial, Salton Memorial Island, Vice-Dale County",
+    "gtadb": "L113"
+   },
+   {
+    "label": "Large Lure",
+    "x": 0.84911,
+    "y": 0.55174,
+    "precision": "exact",
+    "where": "Large Lure, Ocean Beach, Vice Beach",
+    "gtadb": "L5135"
+   },
+   {
+    "label": "Bonanza Giant",
+    "x": 0.47277,
+    "y": 0.14855,
+    "precision": "exact",
+    "where": "Bonanza Giant, Lummox County",
+    "gtadb": "L7006"
+   },
+   {
+    "label": "Dino Golf",
+    "x": 0.44785,
+    "y": 0.35382,
+    "precision": "exact",
+    "where": "Dino Golf, Kelly County",
+    "gtadb": "L5455"
+   },
+   {
+    "label": "Howe Dairy Farm's Big Udder",
+    "x": 0.41196,
+    "y": 0.37541,
+    "precision": "exact",
+    "where": "Howe Dairy Farm's Big Udder, Kelly County",
+    "gtadb": "L5278"
+   },
+   {
+    "label": "Mother Rushwood",
+    "x": 0.68294,
+    "y": 0.21031,
+    "precision": "exact",
+    "where": "Mother Rushwood, Millport",
+    "gtadb": "L7008"
+   },
+   {
+    "label": "Junkyard T-Rex",
+    "x": 0.56979,
+    "y": 0.17742,
+    "precision": "exact",
+    "where": "Junkyard T-Rex, Lummox County",
+    "gtadb": "L7007"
+   },
+   {
+    "label": "Chariot to Valhalla",
+    "x": 0.50669,
+    "y": 0.15421,
+    "precision": "approx",
+    "where": "Rusted bike sleigh memorial on Rockledge Rd",
+    "gtadb": "L4822"
+   },
+   {
+    "label": "Monument of Leonidan Supremacy",
+    "x": 0.35716,
+    "y": 0.27272,
+    "precision": "exact",
+    "where": "The Monument of Leonidan Supremacy, Kelly County",
+    "gtadb": "L3754"
+   },
+   {
+    "label": "Thrillbilly Mascot",
+    "x": 0.4805,
+    "y": 0.31001,
+    "precision": "near",
+    "where": "Next to the Thrillbilly dirt track entrance",
+    "gtadb": "L512"
+   },
+   {
+    "label": "Monument of Leonida",
+    "x": 0.35337,
+    "y": 0.36559,
+    "precision": "exact",
+    "where": "Monument of Leonida, Gellhorn",
+    "gtadb": "L6227"
+   },
+   {
+    "label": "Buckskin Swamp Totem",
+    "x": 0.47143,
+    "y": 0.4812,
+    "precision": "exact",
+    "where": "Buckskin Swamp Totem, Buckskin Swamp",
+    "gtadb": "L7218"
+   },
+   {
+    "label": "The Grand Turkey of Capri",
+    "x": 0.30674,
+    "y": 0.51769,
+    "precision": "exact",
+    "where": "The Grand Turkey of Capri, Vela Rota Dr & Sweetbay Rd, Capri",
+    "gtadb": "L5736"
+   },
+   {
+    "label": "Hovercraft Crash",
+    "x": 0.14236,
+    "y": 0.45124,
+    "precision": "exact",
+    "where": "Abandoned Hovercraft, Sandbars",
+    "gtadb": "L1376"
+   },
+   {
+    "label": "Unidentified Animal Pen (UAP)",
+    "x": 0.42117,
+    "y": 0.67395,
+    "precision": "exact",
+    "where": "Unidentified Animal Pen (UAP), Kingston Rd, Watson Bay",
+    "gtadb": "L7511"
+   },
+   {
+    "label": "No Flusher Homestead",
+    "x": 0.42677,
+    "y": 0.73883,
+    "precision": "exact",
+    "where": "No Flusher Homestead, Mariana County",
+    "gtadb": "L7139"
+   },
+   {
+    "label": "Wetman Bay Carcass",
+    "x": 0.45569,
+    "y": 0.76384,
+    "precision": "approx",
+    "where": "South beach of the island mid-bay, north-west of the dead sharks",
+    "gtadb": "L3446"
+   },
+   {
+    "label": "Desert Island Piano",
+    "x": 0.57595,
+    "y": 0.76807,
+    "precision": "approx",
+    "where": "Tiny sandy island at the western edge of the Shoeless Keys",
+    "gtadb": "L3451"
+   },
+   {
+    "label": "Vibrant Pond",
+    "x": 0.50218,
+    "y": 0.71811,
+    "precision": "approx",
+    "where": "Warning sign at the south-west end of the pond, southernmost island of Gullet Marsh",
+    "gtadb": "L3447"
+   },
+   {
+    "label": "Christmas House",
+    "x": 0.56129,
+    "y": 0.82949,
+    "precision": "exact",
+    "where": "Christmas House, Key Lento",
+    "gtadb": "L871"
+   },
+   {
+    "label": "Plunge-Masters Deep Sea Chalet",
+    "x": 0.5526,
+    "y": 0.837,
+    "precision": "exact",
+    "where": "Plunge-Masters Deep Sea Chalet, Key Lento",
+    "gtadb": "L3170"
+   },
+   {
+    "label": "Abismo Key Carcass",
+    "x": 0.40622,
+    "y": 0.89044,
+    "precision": "approx",
+    "where": "Southern shore of Abismo Key",
+    "gtadb": "L1299"
+   },
+   {
+    "label": "Beach Party Site",
+    "x": 0.35448,
+    "y": 0.83047,
+    "precision": "exact",
+    "where": "Beach Party Site, Permit Keys",
+    "gtadb": "L5223"
+   },
+   {
+    "label": "Fingerpost",
+    "x": 0.35083,
+    "y": 0.83402,
+    "precision": "exact",
+    "where": "Fingerpost, Permit Keys",
+    "gtadb": "L4602"
+   },
+   {
+    "label": "Goose Key Carcass",
+    "x": 0.28588,
+    "y": 0.83517,
+    "precision": "approx",
+    "where": "North beach of Goose Key by Mile Zero Air Station (restricted)",
+    "gtadb": "L354"
+   },
+   {
+    "label": "Hoffman Observatory",
+    "x": 0.45274,
+    "y": 0.28139,
+    "precision": "exact",
+    "where": "Hoffman Observatory, Kelly County",
+    "gtadb": "L833"
+   },
+   {
+    "label": "Belpoint Lighthouse",
+    "x": 0.2176,
+    "y": 0.5604,
+    "precision": "exact",
+    "where": "Belpoint Lighthouse, Belpoint",
+    "gtadb": "L1067"
+   },
+   {
+    "label": "Unidentified Building",
+    "x": 0.77838,
+    "y": 0.26544,
+    "precision": "approx",
+    "where": "Round door in the hillside, southernmost Little Hardin island",
+    "gtadb": "L920"
+   },
+   {
+    "label": "St. Lucia Lighthouse",
+    "x": 0.78974,
+    "y": 0.23492,
+    "precision": "exact",
+    "where": "St. Lucia Lighthouse, Little Hardin Island",
+    "gtadb": "L3422"
+   },
+   {
+    "label": "Mermaid Display",
+    "x": 0.75072,
+    "y": 0.61382,
+    "precision": "near",
+    "where": "Back room of the Oceanarium warehouse, Catalan Key docks (guards)",
+    "gtadb": "L2211"
+   },
+   {
+    "label": "Big Entrance",
+    "x": 0.86992,
+    "y": 0.60102,
+    "precision": "exact",
+    "where": "Big Entrance Sculpture, Dalton Island",
+    "gtadb": "L2126"
+   },
+   {
+    "label": "Promotional Sand Vehicles",
+    "x": 0.87903,
+    "y": 0.52152,
+    "precision": "exact",
+    "where": "Promotional Sand Vehicles, Ocean Beach, Vice Beach",
+    "gtadb": "L3348"
+   },
+   {
+    "label": "Belville Topiary",
+    "x": 0.61043,
+    "y": 0.3917,
+    "precision": "approx",
+    "where": "Snake hedge behind a white house on Harmony Dr, southern Belville",
+    "gtadb": "L1126"
+   },
+   {
+    "label": "Intriguing Substance",
+    "x": 0.6588,
+    "y": 0.20647,
+    "precision": "exact",
+    "where": "Intriguing Substance, Lummox County",
+    "gtadb": "L7009"
+   },
+   {
+    "label": "CO-B8 Engine",
+    "x": 0.50637,
+    "y": 0.17511,
+    "precision": "approx",
+    "where": "Stuck in a hillside near MacAlister Gold Mine, western Moreau",
+    "gtadb": "L822"
+   },
+   {
+    "label": "Deserted Home",
+    "x": 0.47558,
+    "y": 0.43968,
+    "precision": "exact",
+    "where": "Deserted Home, Emerald Springs",
+    "gtadb": "L1111"
+   },
+   {
+    "label": "Selkie Hole",
+    "x": 0.44591,
+    "y": 0.40817,
+    "precision": "exact",
+    "where": "Selkie Hole, Emerald Springs",
+    "gtadb": "L2899"
+   },
+   {
+    "label": "Anti Sugar Residence",
+    "x": 0.5346,
+    "y": 0.35835,
+    "precision": "exact",
+    "where": "Anti Sugar Residence, Allied Crystal, Ambrosia",
+    "gtadb": "L1056"
+   },
+   {
+    "label": "Imperial Spanish Ruins",
+    "x": 0.44174,
+    "y": 0.24145,
+    "precision": "exact",
+    "where": "Imperial Spanish Ruins, Lummox County",
+    "gtadb": "L3814"
+   },
+   {
+    "label": "Lovers Lookout",
+    "x": 0.50864,
+    "y": 0.24311,
+    "precision": "approx",
+    "where": "Light-strung rose arch on a cliff edge, south-west Mount Kalaga",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Fairy Lane",
+    "x": 0.38546,
+    "y": 0.22287,
+    "precision": "exact",
+    "where": "Fairy Lane, SR-73, Lummox County",
+    "gtadb": "L6946"
+   },
+   {
+    "label": "Grayson Assembly",
+    "x": 0.38106,
+    "y": 0.20939,
+    "precision": "exact",
+    "where": "Grayson Assembly, SR-45, Grayson",
+    "gtadb": "L3808"
+   },
+   {
+    "label": "Fossilized Prints",
+    "x": 0.45512,
+    "y": 0.18509,
+    "precision": "exact",
+    "where": "Fossilized Prints, Lummox County",
+    "gtadb": "L6947"
+   },
+   {
+    "label": "Wreck of the Meerwunder",
+    "x": 0.39608,
+    "y": 0.14986,
+    "precision": "exact",
+    "where": "Wreck of the Meerwunder, Lummox County",
+    "gtadb": "L4452"
+   },
+   {
+    "label": "CO-B8 Fairing",
+    "x": 0.38686,
+    "y": 0.16088,
+    "precision": "exact",
+    "where": "C0-B8 Fairing, Featherstone Islands",
+    "gtadb": "L6941"
+   },
+   {
+    "label": "CO-B8 Debris",
+    "x": 0.35307,
+    "y": 0.1719,
+    "precision": "exact",
+    "where": "C0-B8 Debris, Featherstone Islands",
+    "gtadb": "L6940"
+   },
+   {
+    "label": "Outlaw's Cabin",
+    "x": 0.51033,
+    "y": 0.1483,
+    "precision": "exact",
+    "where": "Outlaw's Cabin, Lummox County",
+    "gtadb": "L4826"
+   },
+   {
+    "label": "Tallaloko Amphitheater",
+    "x": 0.5812,
+    "y": 0.20064,
+    "precision": "exact",
+    "where": "Tallaloko Amphitheater, Lummox County",
+    "gtadb": "L5863"
+   },
+   {
+    "label": "Lawton Co. Paper Mill",
+    "x": 0.47577,
+    "y": 0.18442,
+    "precision": "exact",
+    "where": "Lawton Co. Paper Mill, Lummox County",
+    "gtadb": "L3640"
+   },
+   {
+    "label": "Kalaga Lookout",
+    "x": 0.47377,
+    "y": 0.23051,
+    "precision": "exact",
+    "where": "Kalaga Lookout, Lummox County",
+    "gtadb": "L4778"
+   },
+   {
+    "label": "Grayson Cairns",
+    "x": 0.46384,
+    "y": 0.23444,
+    "precision": "exact",
+    "where": "Grayson Cairns, Lummox County",
+    "gtadb": "L6282"
+   },
+   {
+    "label": "Tucker's Citrus Farms Water Tower",
+    "x": 0.48663,
+    "y": 0.39524,
+    "precision": "exact",
+    "where": "Tucker's Citrus Farms Water Tower, Kelly County",
+    "gtadb": "L402"
+   },
+   {
+    "label": "Sky Ride",
+    "x": 0.46873,
+    "y": 0.41135,
+    "precision": "exact",
+    "where": "Sky Ride, Emerald Springs",
+    "gtadb": "L5291"
+   },
+   {
+    "label": "Gellhorn Fun Fair",
+    "x": 0.31294,
+    "y": 0.38369,
+    "precision": "exact",
+    "where": "Gellhorn Fun Fair, Port Gellhorn",
+    "gtadb": "L7214"
+   },
+   {
+    "label": "Riquezas Keys Radome",
+    "x": 0.21062,
+    "y": 0.86074,
+    "precision": "exact",
+    "where": "Abandoned Radome Station, Riquezas Key",
+    "gtadb": "L4000"
+   },
+   {
+    "label": "Wild Hog Point Radar Base",
+    "x": 0.24822,
+    "y": 0.38207,
+    "precision": "exact",
+    "where": "Wild Hog Point Radar Base, Wild Hog Point",
+    "gtadb": "L3789"
+   },
+   {
+    "label": "Farmer Scrumpy's Apple Orchard",
+    "x": 0.3597,
+    "y": 0.28559,
+    "precision": "exact",
+    "where": "Farmer Scrumpy's Red Apple Orchard, Kelly County",
+    "gtadb": "L3815"
+   },
+   {
+    "label": "Courtland Park Stadium",
+    "x": 0.72473,
+    "y": 0.62522,
+    "precision": "exact",
+    "where": "Courtland Park Tennis Complex, Catalan Key, Vice City",
+    "gtadb": "L127"
+   },
+   {
+    "label": "Aqua Stadium",
+    "x": 0.78489,
+    "y": 0.62393,
+    "precision": "exact",
+    "where": "Aqua Stadium, Gloriana Key Rd, Gloriana Key, Vice City",
+    "gtadb": "L509"
+   },
+   {
+    "label": "Downtown Periscope",
+    "x": 0.72373,
+    "y": 0.55223,
+    "precision": "exact",
+    "where": "Downtown Periscope, Shoreline, Vice City",
+    "gtadb": "L883"
+   },
+   {
+    "label": "IAA's Friends of Freedom",
+    "x": 0.72152,
+    "y": 0.54065,
+    "precision": "exact",
+    "where": "IAA's Friends of Freedom Memorial, Vice City",
+    "gtadb": "L6556"
+   },
+   {
+    "label": "Dock Ring",
+    "x": 0.74716,
+    "y": 0.53037,
+    "precision": "exact",
+    "where": "Dock Ring, Shoreline, Vice City",
+    "gtadb": "L438"
+   },
+   {
+    "label": "Sahara Arena",
+    "x": 0.72562,
+    "y": 0.51484,
+    "precision": "exact",
+    "where": "Sahara Arena, Catalan Blvd, Shoreline, Vice City",
+    "gtadb": "L187"
+   },
+   {
+    "label": "Fleeca Field",
+    "x": 0.63903,
+    "y": 0.48655,
+    "precision": "near",
+    "where": "Scan the \"Let's Go Manatees\" sign on the grass east of the stadium",
+    "gtadb": "L196"
+   },
+   {
+    "label": "Pelican Valley Observation Tower",
+    "x": 0.4976,
+    "y": 0.66586,
+    "precision": "exact",
+    "where": "Pelican Valley Observation Tower, Mariana County",
+    "gtadb": "L609"
+   },
+   {
+    "label": "Bobcat Key Experimental Home",
+    "x": 0.31248,
+    "y": 0.65054,
+    "precision": "exact",
+    "where": "Bobcat Key Experimental Home, Bobcat Key",
+    "gtadb": "L430"
+   },
+   {
+    "label": "Badger R&D Tower",
+    "x": 0.57045,
+    "y": 0.82396,
+    "precision": "exact",
+    "where": "Badger R&D Tower, Key Lento",
+    "gtadb": "L330"
+   },
+   {
+    "label": "Thicc Herbie",
+    "x": 0.45266,
+    "y": 0.8608,
+    "precision": "exact",
+    "where": "Thicc Herbie, Maroon Key",
+    "gtadb": "L274"
+   },
+   {
+    "label": "Halloween House",
+    "x": 0.30591,
+    "y": 0.53443,
+    "precision": "exact",
+    "where": "Halloween House, Fortuna St, Capri",
+    "gtadb": "L3844"
+   },
+   {
+    "label": "Camp Moonflower",
+    "x": 0.47332,
+    "y": 0.44719,
+    "precision": "exact",
+    "where": "Camp Moonflower, Emerald Springs",
+    "gtadb": "L6601"
+   },
+   {
+    "label": "Spaceship House",
+    "x": 0.36966,
+    "y": 0.20991,
+    "precision": "exact",
+    "where": "Spaceship House, Leonida",
+    "gtadb": "L631"
+   },
+   {
+    "label": "Pet Cemetery",
+    "x": 0.37341,
+    "y": 0.22208,
+    "precision": "exact",
+    "where": "Pet Cemetery, SR-73, Grayson",
+    "gtadb": "L6945"
+   },
+   {
+    "label": "Dead Sharks",
+    "x": 0.46069,
+    "y": 0.76684,
+    "precision": "approx",
+    "where": "Red-stained sand on the long thin island in Wetman Bay",
+    "gtadb": "L3446"
+   },
+   {
+    "label": "Billboard: Mariana County",
+    "x": 0.38042,
+    "y": 0.60546,
+    "precision": "near",
+    "where": "Median of US-82, east of Richardson Hunting Supplies; scan the WEST face",
+    "gtadb": "L6069"
+   },
+   {
+    "label": "Billboard: Vice-Dale",
+    "x": 0.5681,
+    "y": 0.46902,
+    "precision": "approx",
+    "where": "Above the US-10 on-ramp, western Balsero; scan the WEST face",
+    "gtadb": "L884"
+   },
+   {
+    "label": "Billboard: Leonard County",
+    "x": 0.67177,
+    "y": 0.28484,
+    "precision": "near",
+    "where": "By SR-27 near Mount Hailes Country Club; scan the NORTH face",
+    "gtadb": "L1552"
+   },
+   {
+    "label": "Billboard: Lummox County",
+    "x": 0.46414,
+    "y": 0.19502,
+    "precision": "approx",
+    "where": "Over US-628 south-east of Grayson; scan the NORTH face",
+    "gtadb": "L1917"
+   },
+   {
+    "label": "No Flusher tag: High Tide Hotel",
+    "x": 0.87491,
+    "y": 0.44755,
+    "precision": "near",
+    "where": "Side street off Shorebeach Rd, eastern Washington Beach",
+    "gtadb": "L2200"
+   },
+   {
+    "label": "No Flusher tag: Maritime Court",
+    "x": 0.83249,
+    "y": 0.48228,
+    "precision": "near",
+    "where": "Cul-de-sac off Harborside Ave, NW Ocean Beach",
+    "gtadb": "L111"
+   },
+   {
+    "label": "No Flusher tag: Portside Ln",
+    "x": 0.82819,
+    "y": 0.51029,
+    "precision": "near",
+    "where": "Blue and white apartment complex, west Ocean Beach",
+    "gtadb": "L114"
+   },
+   {
+    "label": "No Flusher tag: Banana Hole",
+    "x": 0.87316,
+    "y": 0.51313,
+    "precision": "near",
+    "where": "Shore Dr & Huevo St, east Ocean Beach",
+    "gtadb": "L43"
+   },
+   {
+    "label": "No Flusher tag: Fuji Kitchen",
+    "x": 0.86764,
+    "y": 0.48241,
+    "precision": "near",
+    "where": "D St & Atlantic Ave, north Ocean Beach",
+    "gtadb": "L4848"
+   },
+   {
+    "label": "No Flusher tag: Mariposa Ave",
+    "x": 0.82996,
+    "y": 0.42192,
+    "precision": "near",
+    "where": "Tan and teal apartments, Mariposa Ave, northern Washington Beach",
+    "gtadb": "L7391"
+   },
+   {
+    "label": "No Flusher tag: Positano Towers",
+    "x": 0.87621,
+    "y": 0.5362,
+    "precision": "near",
+    "where": "Shore Dr, south Ocean Beach",
+    "gtadb": "L59"
+   },
+   {
+    "label": "No Flusher tag: Hotel Sapphire",
+    "x": 0.85565,
+    "y": 0.44928,
+    "precision": "near",
+    "where": "Oleander Blvd & SW 4th St, Oldby Island",
+    "gtadb": "L89"
+   },
+   {
+    "label": "No Flusher tag: Luxx Artemis Heights",
+    "x": 0.84318,
+    "y": 0.53175,
+    "precision": "near",
+    "where": "Koko Blvd & Admiral Cswy, SW Ocean Beach",
+    "gtadb": "L118"
+   },
+   {
+    "label": "No Flusher tag: Hathaway Apartments",
+    "x": 0.87625,
+    "y": 0.53132,
+    "precision": "near",
+    "where": "Seaview Blvd & Shore Dr, Ocean Beach",
+    "gtadb": "L54"
+   },
+   {
+    "label": "No Flusher tag: Jollies",
+    "x": 0.86153,
+    "y": 0.50508,
+    "precision": "near",
+    "where": "Grape St, Ocean Beach",
+    "gtadb": "L4941"
+   },
+   {
+    "label": "No Flusher tag: Tootsie Katz",
+    "x": 0.85184,
+    "y": 0.47779,
+    "precision": "near",
+    "where": "Cabega St, north Ocean Beach",
+    "gtadb": "L2231"
+   },
+   {
+    "label": "No Flusher tag: Sea Scoop Cafe",
+    "x": 0.86518,
+    "y": 0.47021,
+    "precision": "near",
+    "where": "Barlow St near the shore, SE Washington Beach",
+    "gtadb": "L5131"
+   },
+   {
+    "label": "No Flusher tag: Wash Haus",
+    "x": 0.85977,
+    "y": 0.43245,
+    "precision": "near",
+    "where": "Northside Ave, Washington Beach",
+    "gtadb": "L6"
+   },
+   {
+    "label": "No Flusher tag: Bean Machine",
+    "x": 0.85385,
+    "y": 0.5142,
+    "precision": "near",
+    "where": "Huevo St, Ocean Beach",
+    "gtadb": "L2165"
+   }
+  ],
+  "g6-col-001": [
+   {
+    "label": "Angel Cienfuegos (Light Blue)",
+    "x": 0.47492,
+    "y": 0.47651,
+    "precision": "area",
+    "where": "Buckskin Swamp: Xero gas station, Omega Pkwy; staff room microwave"
+   },
+   {
+    "label": "Angel Cienfuegos (Pink)",
+    "x": 0.40622,
+    "y": 0.88475,
+    "precision": "area",
+    "where": "Abismo Key: fence post, deck behind beach toilets, south coast"
+   },
+   {
+    "label": "Angel Cienfuegos (Silver)",
+    "x": 0.66141,
+    "y": 0.4043,
+    "precision": "near",
+    "where": "Belville: filing cabinet, garage of white house with Cellerica flag, Grace Ave",
+    "gtadb": "L3807"
+   },
+   {
+    "label": "Bill Norton",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: ledge in arch, upstairs balcony above E-Z Kwik, SW 3rd Ave"
+   },
+   {
+    "label": "Charlie Spears",
+    "x": 0.66522,
+    "y": 0.52727,
+    "precision": "area",
+    "where": "Little Cuba: on fridge, blue house, Northbrook Dr"
+   },
+   {
+    "label": "Elias Delgado (Light Blue)",
+    "x": 0.45212,
+    "y": 0.44288,
+    "precision": "near",
+    "where": "Emerald Springs: railing of small hut at end of bridge over Emerald River",
+    "gtadb": "L1553"
+   },
+   {
+    "label": "Elias Delgado (Pink)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: by couch under awning, back of yellow condos, Spirea Ln"
+   },
+   {
+    "label": "Elias Delgado (Silver)",
+    "x": 0.42033,
+    "y": 0.69093,
+    "precision": "street",
+    "where": "Watson Bay: workbench, garage next to JD's Fabrication, Beaumont Ave",
+    "gtadb": "L544"
+   },
+   {
+    "label": "Harold Toye (Light Blue)",
+    "x": 0.66624,
+    "y": 0.62459,
+    "precision": "near",
+    "where": "Peacock Bay: under folding chair behind Open Door Immigration Services, SW 8th St",
+    "gtadb": "L6982"
+   },
+   {
+    "label": "Harold Toye (Pink)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: shelf in garage of big pink mansion, Flamingo Pkwy"
+   },
+   {
+    "label": "Harold Toye (Silver)",
+    "x": 0.38106,
+    "y": 0.20939,
+    "precision": "street",
+    "where": "Grayson: by rocking chair under flag, wooden house on SR-45",
+    "gtadb": "L3808"
+   },
+   {
+    "label": "Jude Flores",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: patio of apt 13, Bugners Getaways, Sunset Dr"
+   },
+   {
+    "label": "Julian Cruz (Bronze)",
+    "x": 0.29977,
+    "y": 0.34435,
+    "precision": "street",
+    "where": "Port Gellhorn: bookshelf, red-and-white mobile home off Gellhorn Ave (break in)",
+    "gtadb": "L537"
+   },
+   {
+    "label": "Julian Cruz (Gold)",
+    "x": 0.66522,
+    "y": 0.52727,
+    "precision": "area",
+    "where": "Little Cuba: corkboard, back office of Spire Theater, Northbrook Dr"
+   },
+   {
+    "label": "Julian Cruz (Silver)",
+    "x": 0.42301,
+    "y": 0.69985,
+    "precision": "street",
+    "where": "Watson Bay: top-floor left balcony behind shop building, Sweetbay Rd",
+    "gtadb": "L7195"
+   },
+   {
+    "label": "Julian Hall",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: staff-room microwave, RON gas station, Omega Pkwy"
+   },
+   {
+    "label": "Mateo Caballero (Bronze)",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "Frogswater: batting cage 2, Dino Golf Challenge"
+   },
+   {
+    "label": "Mateo Caballero (Gold)",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: bird's nest atop water tower, two ladders"
+   },
+   {
+    "label": "Mateo Caballero (Silver)",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: bedroom windowsill, green-and-white house, NW 11th Pl"
+   },
+   {
+    "label": "Sammy Woodsworth",
+    "x": 0.32269,
+    "y": 0.36353,
+    "precision": "street",
+    "where": "Port Gellhorn: garage of white house, Glenwood Ave (door)",
+    "gtadb": "L964"
+   },
+   {
+    "label": "Thunder Lee",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: dugout bench, baseball field, Grace Ave & Harmony Dr"
+   },
+   {
+    "label": "Ulysses Whitlock (Bronze)",
+    "x": 0.28809,
+    "y": 0.52582,
+    "precision": "street",
+    "where": "Capri: storeroom between Nola and Oscar's Seafood, Beacon Cir",
+    "gtadb": "L2381"
+   },
+   {
+    "label": "Ulysses Whitlock (Gold)",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: top of radio tower by Crystal Baseball Field"
+   },
+   {
+    "label": "Ulysses Whitlock (Silver)",
+    "x": 0.69482,
+    "y": 0.59606,
+    "precision": "near",
+    "where": "Tequesta: roof of Penny Haus, top of spiral stairs",
+    "gtadb": "L233"
+   }
+  ],
+  "g6-col-002": [
+   {
+    "label": "Andre Stevenson",
+    "x": 0.7446,
+    "y": 0.34543,
+    "precision": "near",
+    "where": "Waning Sands: under mannequin display outside Baller World, outdoor mall",
+    "gtadb": "L6809"
+   },
+   {
+    "label": "Antoine Bello",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: backpack by bench between two courts under I-97 bridge"
+   },
+   {
+    "label": "Beck R. Heffer (Orange)",
+    "x": 0.32421,
+    "y": 0.35378,
+    "precision": "street",
+    "where": "Port Gellhorn: corkboard, Powell's Construction & Lumber Supply, I-404",
+    "gtadb": "L2479"
+   },
+   {
+    "label": "Beck R. Heffer (Silver)",
+    "x": 0.57564,
+    "y": 0.70486,
+    "precision": "near",
+    "where": "Hamlet: ledge in tower arch above Te Invito, Palmetto Ave & Cicada Ave",
+    "gtadb": "L259"
+   },
+   {
+    "label": "Beck R. Heffer (Teal)",
+    "x": 0.69709,
+    "y": 0.54176,
+    "precision": "near",
+    "where": "Downtown: west end of bench, Courthouse train station",
+    "gtadb": "L1994"
+   },
+   {
+    "label": "Branko Roncevic",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: porch railing of red house, NW 9th Ave, opposite bus stop"
+   },
+   {
+    "label": "Bryson Powers",
+    "x": 0.39047,
+    "y": 0.37082,
+    "precision": "near",
+    "where": "Port Gellhorn: washing machine, Starlet Motel laundry",
+    "gtadb": "L304"
+   },
+   {
+    "label": "Carl Kasey",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: between bench and court, Key Lento Public Park"
+   },
+   {
+    "label": "Christoph Schulz",
+    "x": 0.72562,
+    "y": 0.51484,
+    "precision": "near",
+    "where": "Downtown: staff room behind fitting rooms of Eris, Sahara Arena",
+    "gtadb": "L187"
+   },
+   {
+    "label": "Dylan Ezequiel Mack Jr. (Bronze)",
+    "x": 0.72562,
+    "y": 0.51484,
+    "precision": "near",
+    "where": "Downtown: base of basketball hoop sculpture, Sahara Arena",
+    "gtadb": "L187"
+   },
+   {
+    "label": "Dylan Ezequiel Mack Jr. (Gold)",
+    "x": 0.87033,
+    "y": 0.45308,
+    "precision": "near",
+    "where": "Washington Beach: in a book by electrical box, top roof of Amphitrite Apartments",
+    "gtadb": "L14"
+   },
+   {
+    "label": "Dylan Ezequiel Mack Jr. (Silver)",
+    "x": 0.30658,
+    "y": 0.54309,
+    "precision": "near",
+    "where": "Capri: TV stand in fumigation house behind Capri Classic mod shop",
+    "gtadb": "L1616"
+   },
+   {
+    "label": "Kyle Lewicki (Orange)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: table between This Grace Boutique and Antheia, W Mariana Ave"
+   },
+   {
+    "label": "Kyle Lewicki (Silver)",
+    "x": 0.32323,
+    "y": 0.34139,
+    "precision": "street",
+    "where": "Port Gellhorn: top seat, southern bleachers at courts off Washburn Ave",
+    "gtadb": "L4083"
+   },
+   {
+    "label": "Kyle Lewicki (Teal)",
+    "x": 0.72172,
+    "y": 0.46496,
+    "precision": "near",
+    "where": "Bayside: purple bench by showers, Dynamix Fitness gym",
+    "gtadb": "L3322"
+   },
+   {
+    "label": "Leroy Rook (Bronze)",
+    "x": 0.44328,
+    "y": 0.69378,
+    "precision": "near",
+    "where": "Watson Bay: safe in upstairs office, Royal Bay Marina, code 0135",
+    "gtadb": "L5226"
+   },
+   {
+    "label": "Leroy Rook (Gold)",
+    "x": 0.66145,
+    "y": 0.40652,
+    "precision": "street",
+    "where": "Belville: safe in bedroom closet, big cream house, Harmony Dr",
+    "gtadb": "L7365"
+   },
+   {
+    "label": "Leroy Rook (Silver)",
+    "x": 0.64881,
+    "y": 0.54927,
+    "precision": "area",
+    "where": "South Vice-Dale County: safe on filing cabinet, Apollo Aggregates warehouse, Calderone Ave"
+   },
+   {
+    "label": "Nicky McVee (Bronze)",
+    "x": 0.66341,
+    "y": 0.62063,
+    "precision": "area",
+    "where": "Peacock Bay: under folding chair, back roof of The Ortega Rooms, SW 9th St"
+   },
+   {
+    "label": "Nicky McVee (Gold)",
+    "x": 0.83473,
+    "y": 0.49273,
+    "precision": "near",
+    "where": "Ocean Beach: by red gym bag under middle hoop, Beach Rose Apartments roof court",
+    "gtadb": "L112"
+   },
+   {
+    "label": "Nicky McVee (Silver)",
+    "x": 0.41593,
+    "y": 0.7014,
+    "precision": "street",
+    "where": "Watson Bay: side of fridge, blue house, Seabell Ave",
+    "gtadb": "L774"
+   },
+   {
+    "label": "Otis Adams (Orange)",
+    "x": 0.84572,
+    "y": 0.43876,
+    "precision": "street",
+    "where": "Washington Island: upstairs balcony railing, pink apartments, Bonita Ct",
+    "gtadb": "L5920"
+   },
+   {
+    "label": "Otis Adams (Silver)",
+    "x": 0.68884,
+    "y": 0.54158,
+    "precision": "near",
+    "where": "Downtown: Locker 13, storeroom of CBA Independent construction site",
+    "gtadb": "L1997"
+   },
+   {
+    "label": "Otis Adams (Teal)",
+    "x": 0.60362,
+    "y": 0.55908,
+    "precision": "approx",
+    "where": "VCIA: black chair against wall, central terminal, Vice City International Airport",
+    "gtadb": "L477"
+   }
+  ],
+  "g6-col-003": [
+   {
+    "label": "Ali Zeidan",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: living room wall by calendar, yellow house NW 12th St (break in)"
+   },
+   {
+    "label": "Anthony Ross (Pink)",
+    "x": 0.78311,
+    "y": 0.47839,
+    "precision": "area",
+    "where": "Vespucci Island: counter, pink garage of cream villa, Neptune Cir"
+   },
+   {
+    "label": "Anthony Ross (Green)",
+    "x": 0.4976,
+    "y": 0.66586,
+    "precision": "area",
+    "where": "Pelican Valley: roofed stilt dock (boat needed), by portable toilet behind tent"
+   },
+   {
+    "label": "Anthony Ross (Silver)",
+    "x": 0.7013,
+    "y": 0.48304,
+    "precision": "area",
+    "where": "Crosstown: side of fridge, middle upstairs flat, New Avalon Apartments, NE 10th St"
+   },
+   {
+    "label": "Delord Nathan Alford",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: storeroom shelf, Wash House; drop in through roof hole"
+   },
+   {
+    "label": "Dominic Brizzolato (Bronze)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: safe in back room of the 247, Indigo St & Atlantic Ave, code 1739"
+   },
+   {
+    "label": "Dominic Brizzolato (Gold)",
+    "x": 0.74299,
+    "y": 0.61704,
+    "precision": "near",
+    "where": "Catalan Key: under turtle sign, shark-mouth room, Vice City Oceanarium",
+    "gtadb": "L2216"
+   },
+   {
+    "label": "Dominic Brizzolato (Silver)",
+    "x": 0.44809,
+    "y": 0.65146,
+    "precision": "area",
+    "where": "North Mariana County: desk at end of hall, site cabin near Nehrling River"
+   },
+   {
+    "label": "Georgie Macklerath (Bronze)",
+    "x": 0.66274,
+    "y": 0.7525,
+    "precision": "approx",
+    "where": "Corsair Key: upper patio of house on dock mid-bay",
+    "gtadb": "L1825"
+   },
+   {
+    "label": "Georgie Macklerath (Gold)",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: plank on garage wall, light blue house west of town"
+   },
+   {
+    "label": "Georgie Macklerath (Silver)",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: side of fridge, yellow waterfront house, Surfside Dr"
+   },
+   {
+    "label": "Gouwan Marcus",
+    "x": 0.32188,
+    "y": 0.54648,
+    "precision": "near",
+    "where": "Capri: top of water tank by railing, next to Capri City Jackals stadium",
+    "gtadb": "L1064"
+   },
+   {
+    "label": "Jacob Schneeman",
+    "x": 0.65354,
+    "y": 0.48503,
+    "precision": "near",
+    "where": "Rockridge: SW corner of parking garage roof, next to Fleeca Field",
+    "gtadb": "L448"
+   },
+   {
+    "label": "John Morgan (Pink)",
+    "x": 0.80378,
+    "y": 0.47282,
+    "precision": "area",
+    "where": "Casanova Island: framed green jersey, top-left corner, cream villa, Rialto Cswy"
+   },
+   {
+    "label": "John Morgan (Green)",
+    "x": 0.80378,
+    "y": 0.47282,
+    "precision": "area",
+    "where": "Casanova Island: framed green jersey, top-right corner, cream villa, Rialto Cswy"
+   },
+   {
+    "label": "John Morgan (Silver)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: side patio by sliding door, condo on Mamey Cir"
+   },
+   {
+    "label": "Tusi Taufua (Pink)",
+    "x": 0.67559,
+    "y": 0.59899,
+    "precision": "near",
+    "where": "Tequesta: bookshelf by kitchenette opposite gym, Grand Majestic Aparthotel",
+    "gtadb": "L240"
+   },
+   {
+    "label": "Tusi Taufua (Green)",
+    "x": 0.38106,
+    "y": 0.20939,
+    "precision": "street",
+    "where": "Grayson: second shelf from bottom under overhang, old house on SR-45",
+    "gtadb": "L3808"
+   },
+   {
+    "label": "Tusi Taufua (Silver)",
+    "x": 0.53761,
+    "y": 0.19656,
+    "precision": "area",
+    "where": "East Lummox County: corkboard at entrance, Overkeel Boatyard & Marina"
+   },
+   {
+    "label": "Maleek Rivers (Bronze)",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: middle shelf, back office of white house, Reservoir St"
+   },
+   {
+    "label": "Maleek Rivers (Gold)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: safe, southernmost beach storage unit, code 02605"
+   },
+   {
+    "label": "Maleek Rivers (Silver)",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: electrical box on radio tower above Vital Lines Telecommunications"
+   },
+   {
+    "label": "Manniken Stills",
+    "x": 0.64881,
+    "y": 0.54927,
+    "precision": "area",
+    "where": "West Vice-Dale County: corkboard in site cabin, Riverbend Rd toward Pay 'N' Spray"
+   },
+   {
+    "label": "Reggie Pierce",
+    "x": 0.66427,
+    "y": 0.49822,
+    "precision": "area",
+    "where": "Rockridge: under bench on skybridge between Fleeca Field and train station"
+   }
+  ],
+  "g6-col-004": [
+   {
+    "label": "Anne Florence (Pink)",
+    "x": 0.72487,
+    "y": 0.53096,
+    "precision": "near",
+    "where": "Downtown: water taxi kiosk, Shoreline Market",
+    "gtadb": "L2865"
+   },
+   {
+    "label": "Anne Florence (Silver)",
+    "x": 0.78349,
+    "y": 0.60657,
+    "precision": "area",
+    "where": "Gloriana Key: top shelf, lifeguard boat on east beach"
+   },
+   {
+    "label": "Anne Florence (Teal)",
+    "x": 0.69172,
+    "y": 0.56366,
+    "precision": "near",
+    "where": "Downtown: bench in women's locker room, Zenith gym",
+    "gtadb": "L2860"
+   },
+   {
+    "label": "Ayokunumi Kasimu",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: top row of easternmost bleachers, scruffy field"
+   },
+   {
+    "label": "Badge (Bronze)",
+    "x": 0.70817,
+    "y": 0.5713,
+    "precision": "near",
+    "where": "Tequesta: rooftop football pitch, The Place",
+    "gtadb": "L1123"
+   },
+   {
+    "label": "Badge (Pink)",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: nightstand in bedroom, blue house NW 25th Pl & NW 26th St"
+   },
+   {
+    "label": "Badge (Gold)",
+    "x": 0.66736,
+    "y": 0.19964,
+    "precision": "area",
+    "where": "Lake Tallaloko: bottom bookcase shelf, cabin at campground west of lake"
+   },
+   {
+    "label": "Badge (Silver)",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: foot of wall, loft of open building on mountain trails",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Badge (Teal)",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: shelf in bedroom of white house"
+   },
+   {
+    "label": "Ellie Burke (Pink)",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: steps down from back patio, yellow house, Caledonia Blvd"
+   },
+   {
+    "label": "Ellie Burke (Silver)",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: bookcase, red house, Maple Ln"
+   },
+   {
+    "label": "Ellie Burke (Teal)",
+    "x": 0.66522,
+    "y": 0.52727,
+    "precision": "area",
+    "where": "Little Cuba: side of fridge, upstairs flat, red block, NW 4th Ave"
+   },
+   {
+    "label": "Emma Croydon (Pink)",
+    "x": 0.85175,
+    "y": 0.51893,
+    "precision": "near",
+    "where": "Ocean Beach: bench behind Venus Fitness, Indigo St",
+    "gtadb": "L6254"
+   },
+   {
+    "label": "Emma Croydon (Gold)",
+    "x": 0.70709,
+    "y": 0.54479,
+    "precision": "near",
+    "where": "Downtown: Badger building roof, NW 6th St, door under big white sphere",
+    "gtadb": "L7278"
+   },
+   {
+    "label": "Emma Croydon (Silver)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: on toolbox, garage of house on Mamey Cir"
+   },
+   {
+    "label": "Gerry Northgate",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: in magazine, lifeguard station, south beach"
+   },
+   {
+    "label": "Ian Harris (Pink)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: storage cupboard, 5th-floor flat, Adella Whittaker Condominium"
+   },
+   {
+    "label": "Ian Harris (Gold)",
+    "x": 0.77739,
+    "y": 0.41855,
+    "precision": "area",
+    "where": "Leaf Links: second shelf, garage of mansion, west side of Delamore Dr"
+   },
+   {
+    "label": "Ian Harris (Silver)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: top shelf, middle lifeguard post"
+   },
+   {
+    "label": "Leon Correo (Pink)",
+    "x": 0.86761,
+    "y": 0.44744,
+    "precision": "area",
+    "where": "Washington Island: shelf by TV, ground-floor corner room, Waterfront Suites"
+   },
+   {
+    "label": "Leon Correo (Gold)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: marble TV stand upstairs, mansion on Ravella Dr"
+   },
+   {
+    "label": "Leon Correo (Silver)",
+    "x": 0.66341,
+    "y": 0.62063,
+    "precision": "area",
+    "where": "Peacock Bay: corkboard outside room 017, back of suites, Emory Ave"
+   },
+   {
+    "label": "Lupin Juarez",
+    "x": 0.5962,
+    "y": 0.78764,
+    "precision": "near",
+    "where": "Key Lento: TV stand, red-and-grey mobile home opposite Rusty Anchor",
+    "gtadb": "L325"
+   },
+   {
+    "label": "Oskar Wolff (Pink)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: corkboard in upstairs office, waterfront warehouse"
+   },
+   {
+    "label": "Oskar Wolff (Silver)",
+    "x": 0.84359,
+    "y": 0.43243,
+    "precision": "street",
+    "where": "Oldby Island: steps to ground-floor patio, the Hadley, Oleander Blvd",
+    "gtadb": "L1807"
+   },
+   {
+    "label": "Oskar Wolff (Teal)",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: grate in garden beside football goal, mansion on Caravel Ct"
+   },
+   {
+    "label": "Renata Vasquez (Pink)",
+    "x": 0.72749,
+    "y": 0.42891,
+    "precision": "near",
+    "where": "Decor District: grassy roof above Vangelico, NE 19th St",
+    "gtadb": "L4696"
+   },
+   {
+    "label": "Renata Vasquez (Silver)",
+    "x": 0.56983,
+    "y": 0.6339,
+    "precision": "area",
+    "where": "Bluegrass: on Randy Strall's grave, Cicada Ave"
+   },
+   {
+    "label": "Renata Vasquez (Teal)",
+    "x": 0.44809,
+    "y": 0.65146,
+    "precision": "area",
+    "where": "North Mariana County: corner of run-down shed, farm off Pigeon Plum Rd"
+   },
+   {
+    "label": "Sue Prettyman",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: low blue wall by door, blue house SW 13th St"
+   }
+  ],
+  "g6-col-005": [
+   {
+    "label": "Blake Balls (Bronze)",
+    "x": 0.66736,
+    "y": 0.19964,
+    "precision": "area",
+    "where": "Lake Tallaloko: shoe rack at back door of grey house, east shore"
+   },
+   {
+    "label": "Blake Balls (Gold)",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: dresser by suitcase, white-and-blue house, Maple Ln"
+   },
+   {
+    "label": "Blake Balls (Silver)",
+    "x": 0.2853,
+    "y": 0.5152,
+    "precision": "street",
+    "where": "Capri: cabinet in garage, pink house, Clovis Way",
+    "gtadb": "L6380"
+   },
+   {
+    "label": "Christian Delgado",
+    "x": 0.58595,
+    "y": 0.76807,
+    "precision": "approx",
+    "where": "Shoeless Keys: stack of lockers by the docks",
+    "gtadb": "L3451"
+   },
+   {
+    "label": "Christian Freeman (Deep Red)",
+    "x": 0.68895,
+    "y": 0.53199,
+    "precision": "near",
+    "where": "Downtown: end of bench, south side of Vice Civic Center station",
+    "gtadb": "L6721"
+   },
+   {
+    "label": "Christian Freeman (Navy Blue)",
+    "x": 0.40359,
+    "y": 0.70318,
+    "precision": "street",
+    "where": "Watson Bay: ledge under privacy wall behind blue flats, Longship Dr",
+    "gtadb": "L781"
+   },
+   {
+    "label": "Christian Freeman (Silver)",
+    "x": 0.32628,
+    "y": 0.34756,
+    "precision": "near",
+    "where": "Port Gellhorn: top catwalk, Gellhorn Drive-In sign, I-404 & Gellhorn Ave",
+    "gtadb": "L7574"
+   },
+   {
+    "label": "Duke King (Deep Red)",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: counter in garage of brick biker house, Lakewood Way"
+   },
+   {
+    "label": "Duke King (Navy Blue)",
+    "x": 0.59022,
+    "y": 0.69227,
+    "precision": "near",
+    "where": "Hamlet: electrical box on roof of Pollo Diablo, Palmetto Ave",
+    "gtadb": "L2102"
+   },
+   {
+    "label": "Duke King (Silver)",
+    "x": 0.44809,
+    "y": 0.65146,
+    "precision": "area",
+    "where": "North Mariana County: filing cabinet in site cabin, middle of Breakwater Quarry"
+   },
+   {
+    "label": "Garth Buxton",
+    "x": 0.41593,
+    "y": 0.7014,
+    "precision": "street",
+    "where": "Watson Bay: under porch chair, red-and-white waterfront mobile home, Seabell Ave",
+    "gtadb": "L774"
+   },
+   {
+    "label": "Ichiro Yamada (Bronze)",
+    "x": 0.78311,
+    "y": 0.47839,
+    "precision": "area",
+    "where": "Vespucci Island: plastic drawers in messy garage, cream villa, Neptune Cir"
+   },
+   {
+    "label": "Ichiro Yamada (Gold)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: couch in garage of big house, Mamey Cir"
+   },
+   {
+    "label": "Ichiro Yamada (Silver)",
+    "x": 0.78527,
+    "y": 0.56064,
+    "precision": "area",
+    "where": "Port Vice City: middle table, baggage room, Terminal E"
+   },
+   {
+    "label": "Juan Carlos Garcia",
+    "x": 0.70042,
+    "y": 0.54128,
+    "precision": "street",
+    "where": "Downtown: next to bench at North Vice Ave bus stop",
+    "gtadb": "L7163"
+   },
+   {
+    "label": "Lalo Velasco (Bronze)",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: folder on TV dresser, red-and-white mobile home, Spruce Ln"
+   },
+   {
+    "label": "Lalo Velasco (Gold)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: back of garage, waterfront villa, Ravella Dr"
+   },
+   {
+    "label": "Lalo Velasco (Silver)",
+    "x": 0.87225,
+    "y": 0.51774,
+    "precision": "near",
+    "where": "Ocean Beach: half wall, upstairs hallway, Atlantis Hotel, Shore Dr",
+    "gtadb": "L49"
+   },
+   {
+    "label": "Mario Rugama (Deep Red)",
+    "x": 0.84745,
+    "y": 0.43723,
+    "precision": "street",
+    "where": "Oldby Island: under chair by roof door, behind Sole Bros Discount Footwear, Vineyard Dr",
+    "gtadb": "L5239"
+   },
+   {
+    "label": "Mario Rugama (Navy Blue)",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: garage counter, white villa at end of Caravel Ct"
+   },
+   {
+    "label": "Mario Rugama (Silver)",
+    "x": 0.65311,
+    "y": 0.23166,
+    "precision": "street",
+    "where": "Millport: bench, north side of Xero gas station, US-628",
+    "gtadb": "L5721"
+   },
+   {
+    "label": "Ricardo Zamudio",
+    "x": 0.56653,
+    "y": 0.49913,
+    "precision": "near",
+    "where": "Balsero: wooden table, east end of Tisha-Wocka Flea Market",
+    "gtadb": "L1006"
+   },
+   {
+    "label": "Seo-Jun Kim",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: under chair, catwalk above Hummingbird Park stands"
+   },
+   {
+    "label": "Steven Kendricks",
+    "x": 0.87109,
+    "y": 0.50896,
+    "precision": "near",
+    "where": "Ocean Beach: windowsill, top lookout tower, Wheeler Apartments, Atlantic Ave",
+    "gtadb": "L71"
+   }
+  ],
+  "g6-col-006": [
+   {
+    "label": "Alexander Avain (Bright Orange)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: under outdoor couch by apt 16, Harborside Ave & Huevo St"
+   },
+   {
+    "label": "Alexander Avain (Navy Blue)",
+    "x": 0.57391,
+    "y": 0.695,
+    "precision": "street",
+    "where": "Hamlet: staff room, back of LTD gas station, Cicada Ave",
+    "gtadb": "L1582"
+   },
+   {
+    "label": "Alexander Avain (Silver)",
+    "x": 0.70184,
+    "y": 0.4788,
+    "precision": "street",
+    "where": "Crosstown: closet, apt 204, Mirimar Dr",
+    "gtadb": "L1320"
+   },
+   {
+    "label": "Asher Rodriguez",
+    "x": 0.67817,
+    "y": 0.58501,
+    "precision": "near",
+    "where": "Tequesta: top deck of parking garage under Vice Seven Condominiums",
+    "gtadb": "L231"
+   },
+   {
+    "label": "D'Angelou Miles",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: L-shaped couch, top back balcony, tan waterfront house, Catalan Blvd"
+   },
+   {
+    "label": "Demario Richardson (Bronze)",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: middle shelf, easternmost container, off SW 7th Ave"
+   },
+   {
+    "label": "Demario Richardson (Gold)",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: back storeroom, Buck's Pawn Shop, Orchard Ave"
+   },
+   {
+    "label": "Demario Richardson (Silver)",
+    "x": 0.86221,
+    "y": 0.50173,
+    "precision": "street",
+    "where": "Ocean Beach: under folding chair by roof door, big commercial building, Thompson Ave",
+    "gtadb": "L4950"
+   },
+   {
+    "label": "Dimitri Petrov",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: bottom seat, southern bleachers by two park courts"
+   },
+   {
+    "label": "Lamont Berry",
+    "x": 0.66522,
+    "y": 0.52727,
+    "precision": "area",
+    "where": "Little Cuba: side of fridge, blue-and-white house, Northbrook Dr"
+   },
+   {
+    "label": "Lev Volkov (Bronze)",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: shelf by TV, third floor, Imperial Plaza, NW 9th Ave"
+   },
+   {
+    "label": "Lev Volkov (Gold)",
+    "x": 0.77739,
+    "y": 0.41855,
+    "precision": "area",
+    "where": "Leaf Links: under folding chair, front-lawn court, mansion on Delamore Dr"
+   },
+   {
+    "label": "Lev Volkov (Silver)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: counter in home-gym garage, villa NW of Capri"
+   },
+   {
+    "label": "Noah Marcus (Bronze)",
+    "x": 0.78311,
+    "y": 0.47839,
+    "precision": "area",
+    "where": "Vespucci Island: folder on pool table, garage of yellow mansion, east coast"
+   },
+   {
+    "label": "Noah Marcus (Gold)",
+    "x": 0.21064,
+    "y": 0.79472,
+    "precision": "approx",
+    "where": "Riquezas Keys: under blue chair atop lone tower, south island west coast",
+    "gtadb": "L2033"
+   },
+   {
+    "label": "Noah Marcus (Silver)",
+    "x": 0.72959,
+    "y": 0.57472,
+    "precision": "near",
+    "where": "Tequesta Retreat: table under gazebo by roundabout into Lotus Two, Bayside Dr",
+    "gtadb": "L385"
+   },
+   {
+    "label": "Remy Herbert (Bright Orange)",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: small court behind Crastenburg Key Lento Resort"
+   },
+   {
+    "label": "Remy Herbert (Navy Blue)",
+    "x": 0.2853,
+    "y": 0.5152,
+    "precision": "street",
+    "where": "Capri: counter in home-gym garage, tan villa on Clovis Way",
+    "gtadb": "L6380"
+   },
+   {
+    "label": "Remy Herbert (Silver)",
+    "x": 0.67,
+    "y": 0.52638,
+    "precision": "near",
+    "where": "Little Cuba: table by gaming setup, El Lado Soleado Condominiums",
+    "gtadb": "L2325"
+   },
+   {
+    "label": "Rion Yapa (Bright Orange)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: stone ledge by ladder and gazebo, south tip of eastern island"
+   },
+   {
+    "label": "Rion Yapa (Navy Blue)",
+    "x": 0.8144,
+    "y": 0.43628,
+    "precision": "near",
+    "where": "Penmarch Isle: under blue chair, back of Hawthorne Wing, St. Vitus Medical Center",
+    "gtadb": "L96"
+   },
+   {
+    "label": "Rion Yapa (Silver)",
+    "x": 0.7013,
+    "y": 0.48304,
+    "precision": "area",
+    "where": "Crosstown: unit 10 of Lock 'N' Store under I-97 bridge"
+   },
+   {
+    "label": "Taylor Blanc",
+    "x": 0.6331,
+    "y": 0.63996,
+    "precision": "near",
+    "where": "Southside: desk in back office of Xero gas station, SW 3rd Ave",
+    "gtadb": "L6211"
+   },
+   {
+    "label": "Wenyen Deng",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: electrical box on platform over water, between Yellow Jack Sports Bar and a shed"
+   }
+  ],
+  "g6-col-007": [
+   {
+    "label": "Alvin Orlowski",
+    "x": 0.70184,
+    "y": 0.4788,
+    "precision": "street",
+    "where": "La Perle: bookshelf at door of apt 16, yellow block off Mirimar Dr",
+    "gtadb": "L172"
+   },
+   {
+    "label": "Anthony Poke II (Deep Red)",
+    "x": 0.83925,
+    "y": 0.45247,
+    "precision": "near",
+    "where": "Oldby Island: corkboard, staff corridor, third floor of Ajax Gym",
+    "gtadb": "L1869"
+   },
+   {
+    "label": "Anthony Poke II (Navy Blue)",
+    "x": 0.66341,
+    "y": 0.62063,
+    "precision": "area",
+    "where": "Peacock Bay: front steps of villa on U-shaped drive off Emory Ave"
+   },
+   {
+    "label": "Anthony Poke II (Silver)",
+    "x": 0.86761,
+    "y": 0.44744,
+    "precision": "area",
+    "where": "Washington Beach: counter of lifeguard building, north-east beach"
+   },
+   {
+    "label": "Armando Ibarra Jr.",
+    "x": 0.78349,
+    "y": 0.60657,
+    "precision": "area",
+    "where": "Gloriana Key: desk beside laptop, lifeguard station, south beach"
+   },
+   {
+    "label": "Atonga Alaalatoa",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: top seat, north bleachers, Priscilla Kenedy Field"
+   },
+   {
+    "label": "Bruce Goosen",
+    "x": 0.78527,
+    "y": 0.56064,
+    "precision": "area",
+    "where": "Port Vice City: uniform shelves, Fire Rescue Station No. 35"
+   },
+   {
+    "label": "B'ryan Barnett (Bronze)",
+    "x": 0.7013,
+    "y": 0.48304,
+    "precision": "area",
+    "where": "Crosstown: under chair by roof door, Cappa Appliance building"
+   },
+   {
+    "label": "B'ryan Barnett (Gold)",
+    "x": 0.66427,
+    "y": 0.49822,
+    "precision": "area",
+    "where": "Rockridge: billboard catwalk, NW 9th St & NW 5th St"
+   },
+   {
+    "label": "B'ryan Barnett (Silver)",
+    "x": 0.38769,
+    "y": 0.68402,
+    "precision": "area",
+    "where": "Bobcat Key: window ledge of Perry's Famous Wide Burgers truck, beach car park"
+   },
+   {
+    "label": "Christian Yee (Deep Red)",
+    "x": 0.56953,
+    "y": 0.69292,
+    "precision": "area",
+    "where": "Hamlet: corkboard, back storeroom of the 247, Emory Ave & US-82"
+   },
+   {
+    "label": "Christian Yee (Navy Blue)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: under stairs, back of red-and-white flats, Spirea Ln"
+   },
+   {
+    "label": "Christian Yee (Silver)",
+    "x": 0.32188,
+    "y": 0.54648,
+    "precision": "near",
+    "where": "Capri: top row, east bleachers, Jackals football field",
+    "gtadb": "L1064"
+   },
+   {
+    "label": "Dartanyon Pearson",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: shelf under TV, white waterfront house, Sunset Dr"
+   },
+   {
+    "label": "James Bowery (Deep Red)",
+    "x": 0.63599,
+    "y": 0.63403,
+    "precision": "street",
+    "where": "Southside: under park bench, north-west side of pond off El Joven Blvd",
+    "gtadb": "L2360"
+   },
+   {
+    "label": "James Bowery (Navy Blue)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: on closed hot tub behind white-and-grey house, Mamey Cir"
+   },
+   {
+    "label": "James Bowery (Silver)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: under chair, ground-level back balcony, Greenwood Tower South"
+   },
+   {
+    "label": "Robbie Stine (Bronze)",
+    "x": 0.72862,
+    "y": 0.62691,
+    "precision": "area",
+    "where": "Catalan Key: workbench in garage of white modern mansion, Ocean Sound Rd"
+   },
+   {
+    "label": "Robbie Stine (Gold)",
+    "x": 0.7013,
+    "y": 0.48304,
+    "precision": "area",
+    "where": "Crosstown: safe in bedroom of brown camper under I-97 bridge"
+   },
+   {
+    "label": "Robbie Stine (Silver)",
+    "x": 0.481,
+    "y": 0.21006,
+    "precision": "near",
+    "where": "Mount Kalaga: desk in office up ladder above Stone Hills Sawmill",
+    "gtadb": "L4793"
+   },
+   {
+    "label": "Tayson Briggs",
+    "x": 0.6559,
+    "y": 0.56912,
+    "precision": "near",
+    "where": "Salton: Partytown USA upstairs patio, stone wall at edge",
+    "gtadb": "L2351"
+   },
+   {
+    "label": "Thien Trinh (Bronze)",
+    "x": 0.38106,
+    "y": 0.20939,
+    "precision": "near",
+    "where": "Grayson: against nameless gravestone in front of run-down church, Grayson Assembly",
+    "gtadb": "L3808"
+   },
+   {
+    "label": "Thien Trinh (Gold)",
+    "x": 0.39765,
+    "y": 0.69775,
+    "precision": "near",
+    "where": "Watson Bay: glass ledge atop tallest tower of Bitehouse restaurant",
+    "gtadb": "L393"
+   },
+   {
+    "label": "Thien Trinh (Silver)",
+    "x": 0.31579,
+    "y": 0.42782,
+    "precision": "area",
+    "where": "Gellhorn: porch railing of big blue farmhouse near US-183"
+   }
+  ],
+  "g6-col-008": [
+   {
+    "label": "Anthony Herndon (Bronze)",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "Frogswater: workbench in barn-shaped garage beside farmhouse, US-70"
+   },
+   {
+    "label": "Anthony Herndon (Gold)",
+    "x": 0.68651,
+    "y": 0.58847,
+    "precision": "area",
+    "where": "Tequesta: safe in south garage of Sunrise Motel, Bayside Dr"
+   },
+   {
+    "label": "Anthony Herndon (Silver)",
+    "x": 0.60362,
+    "y": 0.55908,
+    "precision": "approx",
+    "where": "VCIA: under folder, room behind Lost & Found, Vice City International Airport",
+    "gtadb": "L477"
+   },
+   {
+    "label": "Aoi Watanabe",
+    "x": 0.65824,
+    "y": 0.61378,
+    "precision": "near",
+    "where": "Peacock Bay: railing of top tower, Aurora Theaters, over mall",
+    "gtadb": "L6886"
+   },
+   {
+    "label": "Carlos Larios (Bronze)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: next to gym bag, dugout of ball field in big park"
+   },
+   {
+    "label": "Carlos Larios (Gold)",
+    "x": 0.66427,
+    "y": 0.49822,
+    "precision": "area",
+    "where": "Rockridge: under lawn chair, roof of yellow block, NW 9th St"
+   },
+   {
+    "label": "Carlos Larios (Silver)",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: desk at entrance, U.S. National Mail warehouse, NW 17th St"
+   },
+   {
+    "label": "Franklin Turner (Bronze)",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: side counter, garage of white house, Grace Ave"
+   },
+   {
+    "label": "Franklin Turner (Gold)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: dresser by stairs, mansion, Coconut Cove Ct"
+   },
+   {
+    "label": "Franklin Turner (Silver)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: counter in garage of mansion, Catalan Blvd"
+   },
+   {
+    "label": "Jesus De Fuente",
+    "x": 0.57423,
+    "y": 0.69333,
+    "precision": "street",
+    "where": "Hamlet: end of upstairs balcony railing, big yellow block, Galerina St",
+    "gtadb": "L1582"
+   },
+   {
+    "label": "Jonah Clemmons (Deep Red)",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: chess table under blue shelter, SW 4th St"
+   },
+   {
+    "label": "Jonah Clemmons (Navy Blue)",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: roof of Sloppy Joe's Steakhouse, by roof door"
+   },
+   {
+    "label": "Jonah Clemmons (Silver)",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: table in bedroom, riverfront house, north island"
+   },
+   {
+    "label": "Miguel Ayala",
+    "x": 0.55774,
+    "y": 0.15278,
+    "precision": "near",
+    "where": "Moreau: stone railing, patio of Moreau Pass State Park ranger station",
+    "gtadb": "L4086"
+   },
+   {
+    "label": "Samuel Buono (Deep Red)",
+    "x": 0.68651,
+    "y": 0.58847,
+    "precision": "area",
+    "where": "Tequesta: north bench, west side of train station"
+   },
+   {
+    "label": "Samuel Buono (Navy Blue)",
+    "x": 0.41593,
+    "y": 0.7014,
+    "precision": "street",
+    "where": "Watson Bay: porch bench beside gnome, wooden house, Seabell Ave",
+    "gtadb": "L774"
+   },
+   {
+    "label": "Samuel Buono (Silver)",
+    "x": 0.48221,
+    "y": 0.65287,
+    "precision": "near",
+    "where": "Grassrivers: electrical box atop radio tower by Sheriff's Office, US-82",
+    "gtadb": "L4488"
+   },
+   {
+    "label": "Si-Woo Choo",
+    "x": 0.86761,
+    "y": 0.44744,
+    "precision": "area",
+    "where": "Washington Beach: ledge around closed Sandy Snacks kiosk"
+   },
+   {
+    "label": "Terrence Jackson (Deep Red)",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: poolside between two loungers, behind pink house east of town"
+   },
+   {
+    "label": "Terrence Jackson (Navy Blue)",
+    "x": 0.45083,
+    "y": 0.71511,
+    "precision": "area",
+    "where": "Grassrivers: between red gym bag and bench, station toward North Mariana County"
+   },
+   {
+    "label": "Terrence Jackson (Silver)",
+    "x": 0.53761,
+    "y": 0.19656,
+    "precision": "area",
+    "where": "East Lummox County: woodpile in container, front yard of ranch, Tallaloko Lake Rd"
+   },
+   {
+    "label": "Victor Maravilla",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: end of dugout bench, west-side ball field"
+   },
+   {
+    "label": "Xavier Gomez",
+    "x": 0.56953,
+    "y": 0.69292,
+    "precision": "area",
+    "where": "Hamlet: side of fridge, staff room of Hamlet Car Wash, Vine St"
+   }
+  ],
+  "g6-col-009": [
+   {
+    "label": "Carl Camp",
+    "x": 0.54833,
+    "y": 0.33012,
+    "precision": "near",
+    "where": "Ambrosia: top seat, north bleachers behind Colonel Crystal Recreation Center",
+    "gtadb": "L4289"
+   },
+   {
+    "label": "Chibuike Bello (Bronze)",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: side of fridge, blue mobile home, Meadowlark Rd"
+   },
+   {
+    "label": "Chibuike Bello (Gold)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: counter in garage of beige waterfront villa, Flamingo Pkwy"
+   },
+   {
+    "label": "Chibuike Bello (Silver)",
+    "x": 0.66522,
+    "y": 0.52727,
+    "precision": "area",
+    "where": "Little Cuba: roof edge by ladder above Little Cuba Payday Loans, NW 4th Ave"
+   },
+   {
+    "label": "Damarion Carter (Purple)",
+    "x": 0.86563,
+    "y": 0.50669,
+    "precision": "street",
+    "where": "Ocean Beach: upstairs balcony railing, yellow-and-teal block, Grape St",
+    "gtadb": "L6347"
+   },
+   {
+    "label": "Damarion Carter (Silver)",
+    "x": 0.86761,
+    "y": 0.44744,
+    "precision": "area",
+    "where": "Washington Beach: folder on cabinet, roof courtyard of Avast Apartments"
+   },
+   {
+    "label": "Damarion Carter (Yellow)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: catwalk of billboard over I-97"
+   },
+   {
+    "label": "Jackson Belton",
+    "x": 0.66522,
+    "y": 0.52727,
+    "precision": "area",
+    "where": "Little Cuba: upstairs balcony railing, white brick house, NW 3rd Ave"
+   },
+   {
+    "label": "Jakob Markic (Purple)",
+    "x": 0.68651,
+    "y": 0.58847,
+    "precision": "area",
+    "where": "Tequesta: end of north bench, Tequesta train station"
+   },
+   {
+    "label": "Jakob Markic (Silver)",
+    "x": 0.66522,
+    "y": 0.52727,
+    "precision": "area",
+    "where": "Little Cuba: dirty washing machine under stairs, red-and-white block, Northbrook Dr"
+   },
+   {
+    "label": "Jakob Markic (Yellow)",
+    "x": 0.66736,
+    "y": 0.19964,
+    "precision": "area",
+    "where": "Lake Tallaloko: base of hoop, front yard of grey house on east shore"
+   },
+   {
+    "label": "Lloyd Robinson",
+    "x": 0.70271,
+    "y": 0.59828,
+    "precision": "street",
+    "where": "Tequesta: desk in bridge control tower, Catalan Blvd bridge",
+    "gtadb": "L236"
+   },
+   {
+    "label": "Marquise Bernard",
+    "x": 0.61296,
+    "y": 0.80859,
+    "precision": "near",
+    "where": "Key Lento: on barrel by Island Dreams Boat Charters, end of dock",
+    "gtadb": "L4394"
+   },
+   {
+    "label": "Nikkander Orlov (Purple)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: garage counter by magazine, white villa, Mamey Cir"
+   },
+   {
+    "label": "Nikkander Orlov (Silver)",
+    "x": 0.41593,
+    "y": 0.7014,
+    "precision": "street",
+    "where": "Watson Bay: second shelf from bottom under overhang, green house, Seabell Ave",
+    "gtadb": "L774"
+   },
+   {
+    "label": "Nikkander Orlov (Yellow)",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: back patio railing, pink house, SW 12th St"
+   },
+   {
+    "label": "Oluwa Mohammed",
+    "x": 0.66427,
+    "y": 0.49822,
+    "precision": "area",
+    "where": "Rockridge: desk in small room, middle ground-floor flat, yellow block NW 5th St"
+   },
+   {
+    "label": "Quinton Allen (Bronze)",
+    "x": 0.53761,
+    "y": 0.19656,
+    "precision": "area",
+    "where": "East Lummox County: safe on minifridge, red-and-beige camper on river off I-297"
+   },
+   {
+    "label": "Quinton Allen (Gold)",
+    "x": 0.47365,
+    "y": 0.4162,
+    "precision": "area",
+    "where": "Emerald Springs: safe in swamp house off Emerald Springs Dr, code 23554"
+   },
+   {
+    "label": "Quinton Allen (Silver)",
+    "x": 0.56157,
+    "y": 0.32096,
+    "precision": "near",
+    "where": "Ambrosia: safe at back of room 115, Big Day Motel, US-35, code 4242",
+    "gtadb": "L1199"
+   },
+   {
+    "label": "Santiago Lopez",
+    "x": 0.59357,
+    "y": 0.79988,
+    "precision": "street",
+    "where": "Key Lento: bedside table, yellow-and-white mobile home, Peach Palm Dr",
+    "gtadb": "L3044"
+   },
+   {
+    "label": "Terrance Ericks (Bronze)",
+    "x": 0.67895,
+    "y": 0.47237,
+    "precision": "near",
+    "where": "La Perle: back shelf of lock-up behind Tropical Thrift, Del Rio Blvd",
+    "gtadb": "L3779"
+   },
+   {
+    "label": "Terrance Ericks (Gold)",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: ledge on high roof, east tower of Aguilar Apartments"
+   },
+   {
+    "label": "Terrance Ericks (Silver)",
+    "x": 0.72947,
+    "y": 0.43129,
+    "precision": "area",
+    "where": "Decor District: on clipboard, staff room of Brock's Antiques"
+   }
+  ],
+  "g6-col-010": [
+   {
+    "label": "Benjamin Quintana",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: windowsill of pavilion by Copperheads field, Reservoir St"
+   },
+   {
+    "label": "Bingo Johnson",
+    "x": 0.29977,
+    "y": 0.34435,
+    "precision": "street",
+    "where": "Port Gellhorn: side of fridge, green-and-white mobile home, off Gellhorn Ave",
+    "gtadb": "L537"
+   },
+   {
+    "label": "Dravy Mease (Deep Red)",
+    "x": 0.57422,
+    "y": 0.7212,
+    "precision": "near",
+    "where": "Hamlet: front patio railing of Skeeter's bar, Aminita Rd",
+    "gtadb": "L4719"
+   },
+   {
+    "label": "Dravy Mease (Silver)",
+    "x": 0.86761,
+    "y": 0.44744,
+    "precision": "area",
+    "where": "Washington Beach: upstairs back balcony, yellow-and-teal waterfront block, Cubera Ln"
+   },
+   {
+    "label": "Dravy Mease (Yellow)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: top of a locker in container next to beach gym"
+   },
+   {
+    "label": "Granian Beach",
+    "x": 0.42117,
+    "y": 0.67395,
+    "precision": "street",
+    "where": "Watson Bay: bedroom floor, white hoarder house, Kingston Rd",
+    "gtadb": "L7511"
+   },
+   {
+    "label": "Laki Maivia (Bronze)",
+    "x": 0.45083,
+    "y": 0.71511,
+    "precision": "area",
+    "where": "Grassrivers: safe in camper, SW shore of Cottonmouth Lake, code 44017"
+   },
+   {
+    "label": "Laki Maivia (Gold)",
+    "x": 0.80378,
+    "y": 0.47282,
+    "precision": "area",
+    "where": "Casanova Island: TV stand, upstairs gym of white modern mansion, Rialto Cswy"
+   },
+   {
+    "label": "Laki Maivia (Silver)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: next to gym bag, roof courtyard of light blue block, Atlantic Ave & Viola St"
+   },
+   {
+    "label": "Lionel Taber",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: toilet lid in party house, Dolphin Dr"
+   },
+   {
+    "label": "Maximus Goldbart (Deep Red)",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: chess table outside Vice City Parking Dept garage"
+   },
+   {
+    "label": "Maximus Goldbart (Silver)",
+    "x": 0.32465,
+    "y": 0.84144,
+    "precision": "area",
+    "where": "Southwind: TV stand under yellow stilt house, Cangrejo St"
+   },
+   {
+    "label": "Maximus Goldbart (Yellow)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: north-east garage of waterfront mansion, Flamingo Pkwy"
+   },
+   {
+    "label": "Randolph Topolski (Bronze)",
+    "x": 0.56983,
+    "y": 0.6339,
+    "precision": "area",
+    "where": "Bluegrass: under folding chair, maintenance shed by farm, Farmers Walk"
+   },
+   {
+    "label": "Randolph Topolski (Gold)",
+    "x": 0.70427,
+    "y": 0.58073,
+    "precision": "near",
+    "where": "Tequesta: in magazine by roof door of Fenestra Plaza, under helipad",
+    "gtadb": "L526"
+   },
+   {
+    "label": "Randolph Topolski (Silver)",
+    "x": 0.3597,
+    "y": 0.28559,
+    "precision": "near",
+    "where": "Manifest Canyon: crate next to old TV, back room of Farmer Scrumpy's Red Apple Orchard",
+    "gtadb": "L3815"
+   },
+   {
+    "label": "Rider Butler (Bronze)",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: bookcase, red mobile home, NW 22nd Pl"
+   },
+   {
+    "label": "Rider Butler (Gold)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: concrete base of palm by Hummingbird Park pool"
+   },
+   {
+    "label": "Rider Butler (Silver)",
+    "x": 0.67611,
+    "y": 0.23005,
+    "precision": "area",
+    "where": "Millport: between bench and payphone, Millport station"
+   },
+   {
+    "label": "Sione Apa (Deep Red)",
+    "x": 0.67851,
+    "y": 0.58421,
+    "precision": "near",
+    "where": "Tequesta: locker room bench, Vice Seven Condominiums gym",
+    "gtadb": "L2859"
+   },
+   {
+    "label": "Sione Apa (Silver)",
+    "x": 0.66695,
+    "y": 0.49033,
+    "precision": "street",
+    "where": "Rockridge: back room of apt 23, top floor, Rialto Cswy",
+    "gtadb": "L2949"
+   },
+   {
+    "label": "Sione Apa (Yellow)",
+    "x": 0.37028,
+    "y": 0.21152,
+    "precision": "near",
+    "where": "Grayson: in magazine by side door, deck of Stick's Bar, SR-45",
+    "gtadb": "L3810"
+   },
+   {
+    "label": "Tyson Brooks",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: white counter in garage gym beside farmhouse SE of Millport (pry garage door)"
+   },
+   {
+    "label": "Zander Paton",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: stone railing behind pavilion, north coast of eastern island"
+   }
+  ],
+  "g6-col-011": [
+   {
+    "label": "Axel Hughes",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: black couch, backyard of green-and-white mobile home"
+   },
+   {
+    "label": "Blood Smith",
+    "x": 0.41537,
+    "y": 0.29236,
+    "precision": "area",
+    "where": "Manifest Canyon: treehouse with red tarp",
+    "gtadb": "L1341"
+   },
+   {
+    "label": "Cherry O'Glade",
+    "x": 0.44809,
+    "y": 0.65146,
+    "precision": "area",
+    "where": "North Mariana County: abandoned train car, south corner of Breakwater Quarry"
+   },
+   {
+    "label": "Chico Bonez",
+    "x": 0.56511,
+    "y": 0.71054,
+    "precision": "street",
+    "where": "Hamlet: backyard wrestling ring behind white-and-green house, Grisette Ave",
+    "gtadb": "L3895"
+   },
+   {
+    "label": "Chrissy Deangelo",
+    "x": 0.55923,
+    "y": 0.24331,
+    "precision": "near",
+    "where": "Mount Kalaga: porch of Boulder Cabin",
+    "gtadb": "L3905"
+   },
+   {
+    "label": "Danny McLean",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: under punch bag in gym corner, red house, north island"
+   },
+   {
+    "label": "J.D. Wild",
+    "x": 0.4976,
+    "y": 0.66586,
+    "precision": "area",
+    "where": "Pelican Valley: inside severed alligator head in broken shack off Aminita Rd"
+   },
+   {
+    "label": "Judas Sterling",
+    "x": 0.78349,
+    "y": 0.60657,
+    "precision": "area",
+    "where": "Gloriana Key: ledge on stone awning by gnome, above bleachers over bay"
+   },
+   {
+    "label": "Katie K",
+    "x": 0.64701,
+    "y": 0.49427,
+    "precision": "near",
+    "where": "Rockridge: roof ledge over entrance of Harper Simmons Legal Services",
+    "gtadb": "L577"
+   },
+   {
+    "label": "L.Heavy",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: ledge under crane, by ladder over water"
+   },
+   {
+    "label": "Luke X",
+    "x": 0.53761,
+    "y": 0.19656,
+    "precision": "area",
+    "where": "South West Lummox County: dresser by bed, red-and-grey mobile home near SR-73"
+   },
+   {
+    "label": "Shovel",
+    "x": 0.24986,
+    "y": 0.38165,
+    "precision": "area",
+    "where": "Wild Hog Point: side table, beach mobile home at end of point"
+   }
+  ],
+  "g6-col-012": [
+   {
+    "label": "Angel (Bronze)",
+    "x": 0.13294,
+    "y": 0.38353,
+    "precision": "approx",
+    "where": "Sandbars: ledge in front of Blue Shell Oyster Farms kiosk, northern island",
+    "gtadb": "L1817"
+   },
+   {
+    "label": "Angel (Gold)",
+    "x": 0.72862,
+    "y": 0.62691,
+    "precision": "area",
+    "where": "Catalan Key: roof railing of big mansion, middle of island"
+   },
+   {
+    "label": "Angel (Silver)",
+    "x": 0.39269,
+    "y": 0.61756,
+    "precision": "area",
+    "where": "Big Pine: under chair in walled electrical yard behind Dome Depot",
+    "gtadb": "L3441"
+   },
+   {
+    "label": "Bambi",
+    "x": 0.83736,
+    "y": 0.50864,
+    "precision": "near",
+    "where": "Ocean Beach: top of stairs in alley behind Ciao Mangione!, Harborside Ave",
+    "gtadb": "L6003"
+   },
+   {
+    "label": "Beverly (Bronze)",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: top of cell tower by fallen chair, above burning fields"
+   },
+   {
+    "label": "Beverly (Gold)",
+    "x": 0.21064,
+    "y": 0.79472,
+    "precision": "approx",
+    "where": "Riquezas Keys: in sand by lone chair, small northern island",
+    "gtadb": "L2033"
+   },
+   {
+    "label": "Beverly (Silver)",
+    "x": 0.56983,
+    "y": 0.6339,
+    "precision": "area",
+    "where": "Bluegrass: barn-shaped garage behind abandoned house, Farmers Walk"
+   },
+   {
+    "label": "Boris (Bronze)",
+    "x": 0.86725,
+    "y": 0.45339,
+    "precision": "street",
+    "where": "Washington Beach: dirty mattress, staff room of the 247 and Xero, Atlantic Ave",
+    "gtadb": "L1923"
+   },
+   {
+    "label": "Boris (Gold)",
+    "x": 0.44809,
+    "y": 0.65146,
+    "precision": "area",
+    "where": "North Mariana County: entrance ledge of small building, abandoned lot off NW 3rd Ave"
+   },
+   {
+    "label": "Boris (Silver)",
+    "x": 0.67611,
+    "y": 0.23005,
+    "precision": "area",
+    "where": "Millport: metal latch inside big empty tank, Chestnut Dr"
+   },
+   {
+    "label": "Chastity",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: under mannequin hand on red bin outside Lusting Sensations"
+   },
+   {
+    "label": "Crystal",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "North Kelly County: bathroom floor, big red barn near SR-27"
+   },
+   {
+    "label": "Diego",
+    "x": 0.68602,
+    "y": 0.59568,
+    "precision": "street",
+    "where": "Tequesta: magazine, ground floor of bridge control tower, South Vice Ave",
+    "gtadb": "L982"
+   },
+   {
+    "label": "Drake (Bronze)",
+    "x": 0.43107,
+    "y": 0.27592,
+    "precision": "near",
+    "where": "Manifest Canyon: men's toilets, Three Needles Recreational Area",
+    "gtadb": "L4800"
+   },
+   {
+    "label": "Drake (Gold)",
+    "x": 0.48904,
+    "y": 0.16426,
+    "precision": "area",
+    "where": "Moreau: workbench in run-down house, MacAlister Gold Mine"
+   },
+   {
+    "label": "Drake (Silver)",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: in sand by chair and tent, island SE of Key Lento"
+   },
+   {
+    "label": "Kalisha (Bronze)",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: sleeping bag at small camp near Forest Mill Rd",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Kalisha (Gold)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: top of Capri water tower"
+   },
+   {
+    "label": "Kalisha (Silver)",
+    "x": 0.48223,
+    "y": 0.13391,
+    "precision": "area",
+    "where": "Bonanza: anchor hitch at end of concrete dock, west coast"
+   },
+   {
+    "label": "Kalvyn",
+    "x": 0.86858,
+    "y": 0.50253,
+    "precision": "street",
+    "where": "Ocean Beach: lower middle roof of Harmony Plaza, Atlantic Ave",
+    "gtadb": "L4887"
+   },
+   {
+    "label": "Sapphire (Bronze)",
+    "x": 0.53396,
+    "y": 0.33362,
+    "precision": "street",
+    "where": "Ambrosia: basement bedroom of big red farmhouse, Sycamore Ave",
+    "gtadb": "L6248"
+   },
+   {
+    "label": "Sapphire (Gold)",
+    "x": 0.45083,
+    "y": 0.71511,
+    "precision": "area",
+    "where": "Grassrivers: small ledge on stone tower by the road"
+   },
+   {
+    "label": "Sapphire (Silver)",
+    "x": 0.48904,
+    "y": 0.16426,
+    "precision": "area",
+    "where": "Moreau: in boot of car crushed by landslide, MacAlister Gold Mine"
+   },
+   {
+    "label": "Skyla",
+    "x": 0.66943,
+    "y": 0.58082,
+    "precision": "near",
+    "where": "Tequesta: under pink chair at reception, Velvet Palm Executive Motel, SW 4th Ave",
+    "gtadb": "L3057"
+   }
+  ],
+  "g6-col-013": [
+   {
+    "label": "Amber",
+    "x": 0.66196,
+    "y": 0.36369,
+    "precision": "area",
+    "where": "South Leonard County: under chair on ledge by door, Agricore mining tower"
+   },
+   {
+    "label": "Chip",
+    "x": 0.42117,
+    "y": 0.67395,
+    "precision": "street",
+    "where": "Watson Bay: on toilet, riverside house off Kingston Rd, north island",
+    "gtadb": "L7511"
+   },
+   {
+    "label": "Cleo",
+    "x": 0.55482,
+    "y": 0.2158,
+    "precision": "approx",
+    "where": "Kalaga Reservoir: big battery in supply closet of small building, south end",
+    "gtadb": "L2489"
+   },
+   {
+    "label": "Crystal",
+    "x": 0.7046,
+    "y": 0.54492,
+    "precision": "street",
+    "where": "Downtown: under chair on stone balcony, alley off East Royale St",
+    "gtadb": "L7164"
+   },
+   {
+    "label": "Cyrus",
+    "x": 0.60353,
+    "y": 0.56495,
+    "precision": "area",
+    "where": "VCIA: side of fridge, top-floor flat, Park Apartments"
+   },
+   {
+    "label": "Daisy",
+    "x": 0.69898,
+    "y": 0.4817,
+    "precision": "area",
+    "where": "La Perle: corkboard in kitchenette at back of Xero gas station",
+    "gtadb": "L553"
+   },
+   {
+    "label": "Harley",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: seat against wall inside Delights Cabaret"
+   },
+   {
+    "label": "Jason",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: counter in Delights Cabaret toilets"
+   },
+   {
+    "label": "Kandi",
+    "x": 0.66553,
+    "y": 0.53848,
+    "precision": "near",
+    "where": "Little Cuba: on toilet, first upstairs flat above Farmacia Tu Salud",
+    "gtadb": "L3078"
+   },
+   {
+    "label": "Lance",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: desk in lifeguard stand, south coast"
+   },
+   {
+    "label": "Lucky",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: dresser by bed, mobile home, Caledonia Blvd & NW 9th Ave"
+   },
+   {
+    "label": "Mario",
+    "x": 0.58801,
+    "y": 0.57336,
+    "precision": "area",
+    "where": "Southside: roof edge of Water and Sewage building, VCIA side",
+    "gtadb": "L345"
+   },
+   {
+    "label": "Nevaeh",
+    "x": 0.48223,
+    "y": 0.13391,
+    "precision": "area",
+    "where": "Bonanza: workbench in barn split by landslide, in the hills"
+   },
+   {
+    "label": "Nicole",
+    "x": 0.59022,
+    "y": 0.69227,
+    "precision": "street",
+    "where": "Hamlet: bedside table, upstairs flat on Formosa Ave (door)",
+    "gtadb": "L2102"
+   },
+   {
+    "label": "Perla",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: electrical box against control building above trainyard"
+   },
+   {
+    "label": "Thelma",
+    "x": 0.57045,
+    "y": 0.82396,
+    "precision": "near",
+    "where": "Key Lento: desk in control room atop tower by Badger warehouse, Badger R&D Tower",
+    "gtadb": "L330"
+   },
+   {
+    "label": "Tracy",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: upstairs storeroom floor, Vice-Dale Water Dept building on river"
+   },
+   {
+    "label": "Vicki",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: under chair on top roof of flats, SW 10th Ave & SW 11th St"
+   }
+  ],
+  "g6-col-014": [
+   {
+    "label": "Brianna Blue (Deep Red)",
+    "x": 0.4976,
+    "y": 0.66586,
+    "precision": "area",
+    "where": "Pelican Valley: shelf at back of shed at end of an island compound"
+   },
+   {
+    "label": "Brianna Blue (Pink)",
+    "x": 0.50669,
+    "y": 0.15421,
+    "precision": "street",
+    "where": "Moreau: magazine under chair, wrecked cabin off Rockledge Rd",
+    "gtadb": "L4822"
+   },
+   {
+    "label": "Brianna Blue (Purple)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: corkboard, staff room of Xero, US-183 & S Cunningham Dr"
+   },
+   {
+    "label": "Christel (Deep Red)",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: roof railing, Imperial Plaza apartments, NW 9th Ave"
+   },
+   {
+    "label": "Christel (Pink)",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: staff bathroom of RON gas station, NW 15th Ave"
+   },
+   {
+    "label": "Christel (Purple)",
+    "x": 0.85442,
+    "y": 0.52355,
+    "precision": "near",
+    "where": "Ocean Beach: under chair above lifts on roof of Sixth & Harper",
+    "gtadb": "L6259"
+   },
+   {
+    "label": "Jada Watts (Bronze)",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: bedside table, brown house, Pennwort St"
+   },
+   {
+    "label": "Jada Watts (Gold)",
+    "x": 0.31579,
+    "y": 0.42782,
+    "precision": "area",
+    "where": "Gellhorn: platform atop radio tower by CR 62"
+   },
+   {
+    "label": "Jada Watts (Silver)",
+    "x": 0.38769,
+    "y": 0.68402,
+    "precision": "area",
+    "where": "Bobcat Key: sand by fishing gnome, beach-chair toilet, south coast"
+   },
+   {
+    "label": "Jemila (Deep Red)",
+    "x": 0.66135,
+    "y": 0.48639,
+    "precision": "near",
+    "where": "Rockridge: upper balcony railing above Lisette's Food Store",
+    "gtadb": "L2828"
+   },
+   {
+    "label": "Jemila (Pink)",
+    "x": 0.66341,
+    "y": 0.62063,
+    "precision": "area",
+    "where": "Peacock Bay: roof railing, yellow L-shaped block, SW 5th Ave"
+   },
+   {
+    "label": "Jemila (Purple)",
+    "x": 0.87026,
+    "y": 0.49091,
+    "precision": "near",
+    "where": "Ocean Beach: under electrical box, room up stairs behind Fairbanks Pharmacy",
+    "gtadb": "L79"
+   },
+   {
+    "label": "Kadisha (Deep Red)",
+    "x": 0.44809,
+    "y": 0.65146,
+    "precision": "area",
+    "where": "North Mariana County: abandoned train car, south end of Breakwater Quarry"
+   },
+   {
+    "label": "Kadisha (Pink)",
+    "x": 0.60353,
+    "y": 0.56495,
+    "precision": "area",
+    "where": "VCIA: dirty mattress, red mobile home on SW 19th St, under US-35 ramp"
+   },
+   {
+    "label": "Kadisha (Purple)",
+    "x": 0.31579,
+    "y": 0.42782,
+    "precision": "area",
+    "where": "Gellhorn: windowsill of abandoned garage off Butternut Rd"
+   },
+   {
+    "label": "Kelly (Deep Red)",
+    "x": 0.29977,
+    "y": 0.34435,
+    "precision": "street",
+    "where": "Port Gellhorn: bottom dresser drawer, red-and-white mobile home off Gellhorn Ave",
+    "gtadb": "L537"
+   },
+   {
+    "label": "Kelly (Pink)",
+    "x": 0.65163,
+    "y": 0.41645,
+    "precision": "near",
+    "where": "Belville: floor of staff bathroom, Xero on Caledonia Blvd",
+    "gtadb": "L5573"
+   },
+   {
+    "label": "Kelly (Purple)",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: under chair on red containers by I-97 bridge, toward Tequesta"
+   },
+   {
+    "label": "Lexi Campbell (Bronze)",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: dirty mattress in underground bunker, woods toward North Leonard County",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Lexi Campbell (Gold)",
+    "x": 0.32628,
+    "y": 0.34756,
+    "precision": "near",
+    "where": "Port Gellhorn: safe in storeroom of side building, abandoned Gellhorn Drive-In",
+    "gtadb": "L7574"
+   },
+   {
+    "label": "Lexi Campbell (Silver)",
+    "x": 0.47492,
+    "y": 0.47651,
+    "precision": "area",
+    "where": "Buckskin Swamp: desk in private room, Cougar's Cave adult store, Cargo Rd"
+   },
+   {
+    "label": "Malena (Deep Red)",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: under mannequin hand on workbench, yellow house, Prosperity St & Grace Ave"
+   },
+   {
+    "label": "Malena (Pink)",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: wall ledge of fire watchtower, north-east mountains",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Malena (Purple)",
+    "x": 0.47365,
+    "y": 0.4162,
+    "precision": "area",
+    "where": "Emerald Springs: door at top of spiral stairs under cell tower, Hickory Rd"
+   },
+   {
+    "label": "MonaLi$a (Bronze)",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "South Kelly County: men's toilets along southern trails"
+   },
+   {
+    "label": "MonaLi$a (Gold)",
+    "x": 0.40622,
+    "y": 0.88475,
+    "precision": "area",
+    "where": "Abismo Key: under lone chair by beached boat on islet to the south-east"
+   },
+   {
+    "label": "MonaLi$a (Silver)",
+    "x": 0.39608,
+    "y": 0.14986,
+    "precision": "near",
+    "where": "Featherstone Islands: top deck of rusted beached freighter, Wreck of the Meerwunder",
+    "gtadb": "L4452"
+   },
+   {
+    "label": "Pricilla Pace (Bronze)",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: porch railing of worn pink house off Sassafrass Rd",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Pricilla Pace (Gold)",
+    "x": 0.32168,
+    "y": 0.51351,
+    "precision": "near",
+    "where": "Capri: top of tower behind Leonida Brewing Co warehouse",
+    "gtadb": "L3637"
+   },
+   {
+    "label": "Pricilla Pace (Silver)",
+    "x": 0.36351,
+    "y": 0.83955,
+    "precision": "area",
+    "where": "Permit Keys: ledge of little library box, north beach of middle island",
+    "gtadb": "L3439"
+   },
+   {
+    "label": "Vanessa (Bronze)",
+    "x": 0.66196,
+    "y": 0.36369,
+    "precision": "area",
+    "where": "North Leonard County: shelf in outhouse at corner of farm"
+   },
+   {
+    "label": "Vanessa (Gold)",
+    "x": 0.71929,
+    "y": 0.47681,
+    "precision": "near",
+    "where": "Bayside: safe in back room of Uncle Jack's Liquor, code 7869",
+    "gtadb": "L4788"
+   },
+   {
+    "label": "Vanessa (Silver)",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: ledge around top roof of Juliet Terrance Apartments"
+   },
+   {
+    "label": "Zaria RI RI Luckett (Bronze)",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: catwalk of billboard over Bare With Me & SR-25"
+   },
+   {
+    "label": "Zaria RI RI Luckett (Gold)",
+    "x": 0.77838,
+    "y": 0.25544,
+    "precision": "area",
+    "where": "Little Hardin Island: sand by lone chair, small peninsula at bottom",
+    "gtadb": "L920"
+   },
+   {
+    "label": "Zaria RI RI Luckett (Silver)",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: corner of yellow abandoned train car"
+   }
+  ],
+  "g6-col-015": [
+   {
+    "label": "Aimie (Deep Red)",
+    "x": 0.47492,
+    "y": 0.47651,
+    "precision": "area",
+    "where": "Buckskin Swamp: bench on stilt platform mid-swamp (boat needed)"
+   },
+   {
+    "label": "Aimie (Pink)",
+    "x": 0.5962,
+    "y": 0.78764,
+    "precision": "near",
+    "where": "Key Lento: toilet in men's room of Rusty Anchor bar",
+    "gtadb": "L325"
+   },
+   {
+    "label": "Aimie (Purple)",
+    "x": 0.30674,
+    "y": 0.53587,
+    "precision": "street",
+    "where": "Capri: outdoor bed, back balcony of colourful house, Vela Rota Dr",
+    "gtadb": "L5923"
+   },
+   {
+    "label": "Braelynn (Deep Red)",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "North Kelly County: top floor of abandoned observatory, Hoffman Observatory"
+   },
+   {
+    "label": "Braelynn (Pink)",
+    "x": 0.33907,
+    "y": 0.40686,
+    "precision": "near",
+    "where": "Port Gellhorn: under bong on ledge behind Xero sign along track, Gellhorn International Raceway",
+    "gtadb": "L2668"
+   },
+   {
+    "label": "Braelynn (Purple)",
+    "x": 0.67611,
+    "y": 0.23005,
+    "precision": "area",
+    "where": "Millport: by mattress, top floor of wrecked church, Bear Hollow Dr"
+   },
+   {
+    "label": "Chrissie (Deep Red)",
+    "x": 0.48904,
+    "y": 0.16426,
+    "precision": "area",
+    "where": "Moreau: red blanket in trash-filled cave through mountain, MacAlister Gold Mine"
+   },
+   {
+    "label": "Chrissie (Pink)",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: tucked in chair cushion, red mobile home, Baywood Rd"
+   },
+   {
+    "label": "Chrissie (Purple)",
+    "x": 0.41537,
+    "y": 0.29236,
+    "precision": "area",
+    "where": "Manifest Canyon: by crate at camp in cave near railway",
+    "gtadb": "L1341"
+   },
+   {
+    "label": "Clarissa (Bronze)",
+    "x": 0.66522,
+    "y": 0.52727,
+    "precision": "area",
+    "where": "Little Cuba: two lawn chairs on roof of yellow block, NW 3rd Ave"
+   },
+   {
+    "label": "Clarissa (Gold)",
+    "x": 0.42588,
+    "y": 0.60311,
+    "precision": "near",
+    "where": "North Mariana County: upper roof of Leonida Industrial Services, Breakwater Quarry",
+    "gtadb": "L5137"
+   },
+   {
+    "label": "Clarissa (Silver)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: garage counter, yellow villa, north-west peninsula"
+   },
+   {
+    "label": "Georgia (Deep Red)",
+    "x": 0.67526,
+    "y": 0.22978,
+    "precision": "street",
+    "where": "Millport: under lawn chair at door of white mobile home, Forest Mill Rd",
+    "gtadb": "L3791"
+   },
+   {
+    "label": "Georgia (Pink)",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: sleeping bag on mattress, run-down house, NW 11th St & NW 11th Pl"
+   },
+   {
+    "label": "Georgia (Purple)",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: on boxes in storeroom behind Steven Strachan Construction"
+   },
+   {
+    "label": "Jesenia (Bronze)",
+    "x": 0.64672,
+    "y": 0.46422,
+    "precision": "near",
+    "where": "Balsero: under lawn chair atop tank AC-2C, Water Analysis lot, SR-120",
+    "gtadb": "L6203"
+   },
+   {
+    "label": "Jesenia (Gold)",
+    "x": 0.78311,
+    "y": 0.47839,
+    "precision": "area",
+    "where": "Vespucci Island: TV stand upstairs, modern mansion, north-west coast"
+   },
+   {
+    "label": "Jesenia (Silver)",
+    "x": 0.36351,
+    "y": 0.83955,
+    "precision": "area",
+    "where": "Permit Keys: table under umbrella on sandbar off north coast",
+    "gtadb": "L3439"
+   },
+   {
+    "label": "Julia (Bronze)",
+    "x": 0.26012,
+    "y": 0.38165,
+    "precision": "near",
+    "where": "Wild Hog Point: next to magazine in shack by airport control tower, Wild Hog Airfield",
+    "gtadb": "L1554"
+   },
+   {
+    "label": "Julia (Gold)",
+    "x": 0.85066,
+    "y": 0.51172,
+    "precision": "near",
+    "where": "Ocean Beach: between two magazines by bed, roof courtyard of Ocean Beach Apartments",
+    "gtadb": "L5681"
+   },
+   {
+    "label": "Julia (Silver)",
+    "x": 0.66341,
+    "y": 0.62063,
+    "precision": "area",
+    "where": "Peacock Bay: railing of roof lookout, Bounty Plaza"
+   },
+   {
+    "label": "Lavinia (Deep Red)",
+    "x": 0.25263,
+    "y": 0.28956,
+    "precision": "area",
+    "where": "Draper Island: desk in office of refinery maintenance warehouse"
+   },
+   {
+    "label": "Lavinia (Pink)",
+    "x": 0.67611,
+    "y": 0.23005,
+    "precision": "area",
+    "where": "Millport: on barrel behind abandoned gas station, Chestnut Dr & Forest Mill Rd"
+   },
+   {
+    "label": "Lavinia (Purple)",
+    "x": 0.48904,
+    "y": 0.16426,
+    "precision": "area",
+    "where": "Moreau: shelf inside red crashed train car in river"
+   },
+   {
+    "label": "Lenora (Deep Red)",
+    "x": 0.72813,
+    "y": 0.58888,
+    "precision": "area",
+    "where": "Tequesta Retreat: yellow couch at foot of Saint Malo I Condominiums"
+   },
+   {
+    "label": "Lenora (Pink)",
+    "x": 0.66695,
+    "y": 0.49033,
+    "precision": "street",
+    "where": "Rockridge: table by moving box, apt 21 top floor, Rialto Cswy",
+    "gtadb": "L2949"
+   },
+   {
+    "label": "Lenora (Purple)",
+    "x": 0.68651,
+    "y": 0.58847,
+    "precision": "area",
+    "where": "Tequesta: railing at top of stairs behind Basix Food & Pharmacy"
+   },
+   {
+    "label": "Louise (Bronze)",
+    "x": 0.66376,
+    "y": 0.55643,
+    "precision": "street",
+    "where": "Salton: edge of top roof of abandoned building over courtyard, Westbrook Dr",
+    "gtadb": "L6152"
+   },
+   {
+    "label": "Louise (Gold)",
+    "x": 0.58374,
+    "y": 0.51822,
+    "precision": "near",
+    "where": "Balsero: parapet of north tower over Merlin's Palace Casino",
+    "gtadb": "L2754"
+   },
+   {
+    "label": "Louise (Silver)",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: on toilet with gnome, rest area by dock on Lake Leonida"
+   },
+   {
+    "label": "Meghan (Bronze)",
+    "x": 0.7013,
+    "y": 0.48054,
+    "precision": "near",
+    "where": "Crosstown: upper storeroom next to Vice City Pawn",
+    "gtadb": "L539"
+   },
+   {
+    "label": "Meghan (Gold)",
+    "x": 0.48894,
+    "y": 0.50288,
+    "precision": "area",
+    "where": "King Gator Adventure Golf: top of tower in US-183 median, behind golf sign"
+   },
+   {
+    "label": "Meghan (Silver)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: by mattress under gnome, south seawall beach"
+   },
+   {
+    "label": "Serena (Bronze)",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: next to blue couch outside run-down barn off Forest Mill Rd",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Serena (Gold)",
+    "x": 0.66374,
+    "y": 0.62133,
+    "precision": "area",
+    "where": "Peacock Estates: garage counter among mannequins, mansion on Palladia Ln"
+   },
+   {
+    "label": "Serena (Silver)",
+    "x": 0.38019,
+    "y": 0.20939,
+    "precision": "area",
+    "where": "Grayson: brown leather chair on beach south-west of town"
+   }
+  ],
+  "g6-col-016": [
+   {
+    "label": "Captain Krueks (Blue)",
+    "x": 0.67895,
+    "y": 0.48103,
+    "precision": "street",
+    "where": "La Perle: north-east corner of roof ledge, abandoned parking garage, Del Rio Blvd",
+    "gtadb": "L4610"
+   },
+   {
+    "label": "Captain Krueks (Maroon)",
+    "x": 0.66274,
+    "y": 0.7525,
+    "precision": "approx",
+    "where": "Corsair Key: soap dispenser in women's toilets near boat launch",
+    "gtadb": "L1825"
+   },
+   {
+    "label": "Captain Krueks (Purple)",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: back-door step of blue-and-teal house, NW 11th Pl"
+   },
+   {
+    "label": "Death of Swallow (Blue)",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: under messy bookshelf, taped-off crime scene house, Surfside Dr"
+   },
+   {
+    "label": "Death of Swallow (Maroon)",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: folder on cabinet, taped-off green house, SW 9th Ave"
+   },
+   {
+    "label": "Death of Swallow (Purple)",
+    "x": 0.70284,
+    "y": 0.50493,
+    "precision": "near",
+    "where": "Crosstown: cabinet at top of back stairs, abandoned Marbelle Hotel",
+    "gtadb": "L1690"
+   },
+   {
+    "label": "Diddler (Blue)",
+    "x": 0.78349,
+    "y": 0.60657,
+    "precision": "area",
+    "where": "Gloriana Key: in front of locker under bleachers over bay"
+   },
+   {
+    "label": "Diddler (Maroon)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: railing atop watchtower over corn maze, Terrapin Rd, east of town"
+   },
+   {
+    "label": "Diddler (Purple)",
+    "x": 0.7013,
+    "y": 0.48304,
+    "precision": "area",
+    "where": "Crosstown: billboard catwalk, NE 2nd Ave & NE 9th St"
+   },
+   {
+    "label": "Disastrous Duo (Blue)",
+    "x": 0.53393,
+    "y": 0.34265,
+    "precision": "near",
+    "where": "Ambrosia: ledge by orb on lander atop Spaceship House, Cedar St",
+    "gtadb": "L4205"
+   },
+   {
+    "label": "Disastrous Duo (Maroon)",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "South Kelly County: sand by crate and lone couch, far west beach"
+   },
+   {
+    "label": "Disastrous Duo (Purple)",
+    "x": 0.44809,
+    "y": 0.65146,
+    "precision": "area",
+    "where": "North Mariana County: back patio railing, building 2 at campground, Terrapin Rd"
+   },
+   {
+    "label": "iFred (Blue)",
+    "x": 0.70411,
+    "y": 0.54128,
+    "precision": "area",
+    "where": "Downtown: roof edge of maintenance building by Tamarro Spritz and Dock Ring"
+   },
+   {
+    "label": "iFred (Maroon)",
+    "x": 0.42117,
+    "y": 0.67395,
+    "precision": "near",
+    "where": "Watson Bay: windowsill of rabbit castle behind house with Unidentified Animal Pen, Kingston Rd",
+    "gtadb": "L7511"
+   },
+   {
+    "label": "iFred (Purple)",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: bookshelf, red mobile home, NW 21st Pl"
+   },
+   {
+    "label": "Illuminaughty (Blue)",
+    "x": 0.59022,
+    "y": 0.69227,
+    "precision": "street",
+    "where": "Hamlet: side of fridge, upstairs flat, westernmost red block, Formosa Ave",
+    "gtadb": "L2102"
+   },
+   {
+    "label": "Illuminaughty (Maroon)",
+    "x": 0.7233,
+    "y": 0.45104,
+    "precision": "area",
+    "where": "Stockyard: roof ledge by gnome under mural, NE 5th Ave & Coral Ave"
+   },
+   {
+    "label": "Illuminaughty (Purple)",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: corkboard in garage of cream house for sale, Grace Ave"
+   },
+   {
+    "label": "Ratface (Blue)",
+    "x": 0.50846,
+    "y": 0.66949,
+    "precision": "near",
+    "where": "Gullet Marsh: ledge behind feed machine by python pen, Marshland Animal Park",
+    "gtadb": "L4596"
+   },
+   {
+    "label": "Ratface (Maroon)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: dog bed on roof of doghouse behind yellow villa, Coconut Cove Ct"
+   },
+   {
+    "label": "Ratface (Purple)",
+    "x": 0.53761,
+    "y": 0.19656,
+    "precision": "area",
+    "where": "East Lummox County: cat ledge up tree behind blue house, Tidewater Dr & Tallaloko Lake Rd"
+   },
+   {
+    "label": "Silver Age Betrayal (Blue)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: microwave in staff room of LTD, Seaview Blvd"
+   },
+   {
+    "label": "Silver Age Betrayal (Maroon)",
+    "x": 0.38769,
+    "y": 0.68402,
+    "precision": "area",
+    "where": "Bobcat Key: women's toilets, seaside car park by Bobcat Bight"
+   },
+   {
+    "label": "Silver Age Betrayal (Purple)",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: chest freezer in room under blue house, Buckeye Rd"
+   },
+   {
+    "label": "Swallow (Blue)",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: picnic table, south patio of Juliet Terrance Apartments"
+   },
+   {
+    "label": "Swallow (Maroon)",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: behind fire alarm by lift, Vice City Airport Village station"
+   },
+   {
+    "label": "Swallow (Purple)",
+    "x": 0.29977,
+    "y": 0.34435,
+    "precision": "street",
+    "where": "Port Gellhorn: cassette display shelf, red mobile home by river off Gellhorn Ave",
+    "gtadb": "L537"
+   },
+   {
+    "label": "The Ratster (Blue)",
+    "x": 0.30674,
+    "y": 0.53587,
+    "precision": "street",
+    "where": "Capri: microwave in staff room of LTD, Vela Rota Dr",
+    "gtadb": "L5923"
+   },
+   {
+    "label": "The Ratster (Maroon)",
+    "x": 0.53761,
+    "y": 0.19656,
+    "precision": "area",
+    "where": "East Lummox County: under blue chair by maintenance building over sewer hatch"
+   },
+   {
+    "label": "The Ratster (Purple)",
+    "x": 0.47492,
+    "y": 0.47651,
+    "precision": "area",
+    "where": "Buckskin Swamp: top of swamp lookout tower by alligator statue"
+   },
+   {
+    "label": "Todd (Blue)",
+    "x": 0.67427,
+    "y": 0.57931,
+    "precision": "near",
+    "where": "Tequesta: stool in maintenance closet of Xero, Bayside Dr",
+    "gtadb": "L4680"
+   },
+   {
+    "label": "Todd (Maroon)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: under side table, screened pool porch of white villa, Fairview Dr"
+   },
+   {
+    "label": "Todd (Purple)",
+    "x": 0.73915,
+    "y": 0.25356,
+    "precision": "area",
+    "where": "Richard Barebone State Park: under bench atop lookout tower, south beach"
+   },
+   {
+    "label": "Wokester (Blue)",
+    "x": 0.55319,
+    "y": 0.84136,
+    "precision": "near",
+    "where": "Key Lento: end of white bench beside Wonder Whale souvenir shop",
+    "gtadb": "L6304"
+   },
+   {
+    "label": "Wokester (Maroon)",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: filing cabinet, staff-only hallway of Randy's Big Gas Mart"
+   },
+   {
+    "label": "Wokester (Purple)",
+    "x": 0.68998,
+    "y": 0.45443,
+    "precision": "near",
+    "where": "La Perle: under shelf on pallet, storeroom behind Ruth & Tamar's Market",
+    "gtadb": "L3166"
+   }
+  ],
+  "g6-col-017": [
+   {
+    "label": "Flamer (Blue)",
+    "x": 0.72862,
+    "y": 0.62691,
+    "precision": "area",
+    "where": "Catalan Key: railing of north dock by Dunk can and bin"
+   },
+   {
+    "label": "Flamer (Red)",
+    "x": 0.37474,
+    "y": 0.20955,
+    "precision": "near",
+    "where": "Grayson: bookcase, upstairs balcony, Williams Guest House",
+    "gtadb": "L3783"
+   },
+   {
+    "label": "Flamer (White)",
+    "x": 0.47437,
+    "y": 0.68332,
+    "precision": "near",
+    "where": "Watson Bay: corkboard under awning by toilets, Paradise RV Park",
+    "gtadb": "L4779"
+   },
+   {
+    "label": "Flamer & Right Wing (Blue)",
+    "x": 0.56917,
+    "y": 0.33895,
+    "precision": "near",
+    "where": "Ambrosia: table in back office of Xero Food Mart",
+    "gtadb": "L406"
+   },
+   {
+    "label": "Flamer & Right Wing (Red)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: above entrance of abandoned office building"
+   },
+   {
+    "label": "Flamer & Right Wing (White)",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: key holder in garage of white house"
+   },
+   {
+    "label": "Great Uncle Sam (Blue)",
+    "x": 0.66196,
+    "y": 0.36369,
+    "precision": "area",
+    "where": "North Leonard County: workbench in garage across from farmhouse"
+   },
+   {
+    "label": "Great Uncle Sam (Red)",
+    "x": 0.84553,
+    "y": 0.45052,
+    "precision": "area",
+    "where": "Oldby Island: next to toilet, staff bathroom of RON, SW 4th St & Oleander Blvd"
+   },
+   {
+    "label": "Great Uncle Sam (White)",
+    "x": 0.5837,
+    "y": 0.33564,
+    "precision": "near",
+    "where": "Ambrosia: railing left of entrance, Anakala Sam's tiki bar",
+    "gtadb": "L594"
+   },
+   {
+    "label": "Great Uncle Sam & President Blunt (Blue)",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: under plastic chair on roof of Domestic Timbers, across from Pay 'N' Spray"
+   },
+   {
+    "label": "Great Uncle Sam & President Blunt (Red)",
+    "x": 0.4811,
+    "y": 0.43542,
+    "precision": "near",
+    "where": "Emerald Springs: men's toilets behind Emerald Springs Country Store",
+    "gtadb": "L3812"
+   },
+   {
+    "label": "Great Uncle Sam & President Blunt (White)",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: on washing machine by laundry basket, mobile home in the north"
+   },
+   {
+    "label": "Immigrantasma (Blue)",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: by folding chair atop American flag water tower"
+   },
+   {
+    "label": "Immigrantasma (Red)",
+    "x": 0.40622,
+    "y": 0.88475,
+    "precision": "area",
+    "where": "Abismo Key: toilet tank, women's room at Abismo Key State Park"
+   },
+   {
+    "label": "Immigrantasma (White)",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: fridge in white-and-brick house, NW 10th Ave"
+   },
+   {
+    "label": "President Blunt (Blue)",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: couch at little battlefield re-creation north of town"
+   },
+   {
+    "label": "President Blunt (Red)",
+    "x": 0.32421,
+    "y": 0.35378,
+    "precision": "street",
+    "where": "Port Gellhorn: tall billboard among trees, east side of I-404 opposite Moses",
+    "gtadb": "L2479"
+   },
+   {
+    "label": "President Blunt (White)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: windowsill on side of Cor Blimey! restaurant"
+   },
+   {
+    "label": "President Quinn (Blue)",
+    "x": 0.53761,
+    "y": 0.19656,
+    "precision": "area",
+    "where": "East Lummox County: end of catwalk between billboards over US-628"
+   },
+   {
+    "label": "President Quinn (Red)",
+    "x": 0.56953,
+    "y": 0.69292,
+    "precision": "area",
+    "where": "Hamlet: chimney of abandoned house on Vine St"
+   },
+   {
+    "label": "President Quinn (White)",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: desk by computer, hunters' warehouse, south-west",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Right Wing (Blue)",
+    "x": 0.31579,
+    "y": 0.42782,
+    "precision": "area",
+    "where": "Gellhorn: corner atop old tower west of Leonida State Prison"
+   },
+   {
+    "label": "Right Wing (Red)",
+    "x": 0.45083,
+    "y": 0.71511,
+    "precision": "area",
+    "where": "Grassrivers: bottom shelf in stockroom of Xero, US-82"
+   },
+   {
+    "label": "Right Wing (White)",
+    "x": 0.53639,
+    "y": 0.20441,
+    "precision": "near",
+    "where": "Mount Kalaga: notice board above patio of Redshaw's Gas & General Store",
+    "gtadb": "L1676"
+   },
+   {
+    "label": "Right Wing vs Left Wing (Blue)",
+    "x": 0.41476,
+    "y": 0.69355,
+    "precision": "near",
+    "where": "Watson Bay: on barrel, back patio of abandoned Beachie's bar",
+    "gtadb": "L727"
+   },
+   {
+    "label": "Right Wing vs Left Wing (Red)",
+    "x": 0.31294,
+    "y": 0.38369,
+    "precision": "near",
+    "where": "Port Gellhorn: seat of rusty bumper car, abandoned theme park, Gellhorn Fun Fair",
+    "gtadb": "L7214"
+   },
+   {
+    "label": "Right Wing vs Left Wing (White)",
+    "x": 0.67611,
+    "y": 0.23005,
+    "precision": "area",
+    "where": "Millport: next to toilet, site cabin of construction site"
+   },
+   {
+    "label": "Right Wing's Truck (Blue)",
+    "x": 0.54859,
+    "y": 0.31532,
+    "precision": "near",
+    "where": "Ambrosia: dugout under HALT banner, Ambrosia Raceway",
+    "gtadb": "L590"
+   },
+   {
+    "label": "Right Wing's Truck (Red)",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "Kelly County: wooden post, top level of lookout over track, Thrillbilly Mud Club"
+   },
+   {
+    "label": "Right Wing's Truck (White)",
+    "x": 0.56983,
+    "y": 0.6339,
+    "precision": "area",
+    "where": "Bluegrass: blue couch by side patio of red house, Farmers Walk"
+   },
+   {
+    "label": "The Educated Woman (Blue)",
+    "x": 0.69499,
+    "y": 0.50534,
+    "precision": "near",
+    "where": "Crosstown: desk next to laptop, staff office of Globe Oil",
+    "gtadb": "L2583"
+   },
+   {
+    "label": "The Educated Woman (Red)",
+    "x": 0.7233,
+    "y": 0.45104,
+    "precision": "area",
+    "where": "Stockyard: roof corner ledge in front of lawn chair"
+   },
+   {
+    "label": "The Educated Woman (White)",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: front steps of red-and-white mobile home, Scuttlebutt Dr"
+   },
+   {
+    "label": "They (Blue)",
+    "x": 0.66522,
+    "y": 0.52727,
+    "precision": "area",
+    "where": "Little Cuba: fridge side, kitchenette of RON, NW 3rd St & NW 3rd Ave"
+   },
+   {
+    "label": "They (Red)",
+    "x": 0.56653,
+    "y": 0.49913,
+    "precision": "near",
+    "where": "Balsero: billboard catwalk over Tisha-Wocka Flea Market",
+    "gtadb": "L1006"
+   },
+   {
+    "label": "They (White)",
+    "x": 0.66341,
+    "y": 0.62063,
+    "precision": "area",
+    "where": "Peacock Bay: fridge side, apt 6, Aralia Court"
+   }
+  ],
+  "g6-col-018": [
+   {
+    "label": "Capsule (Light Blue)",
+    "x": 0.68651,
+    "y": 0.58847,
+    "precision": "area",
+    "where": "Tequesta: chess table in courtyard, SW 4th Ave"
+   },
+   {
+    "label": "Capsule (Orange)",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: concrete barrier between sand and beach car park"
+   },
+   {
+    "label": "Capsule (Pink)",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: toilet in green mobile home, Birch St"
+   },
+   {
+    "label": "Diagnosis (Light Blue)",
+    "x": 0.71421,
+    "y": 0.47812,
+    "precision": "near",
+    "where": "La Perle: kitchen counter, mobile home under I-97 bridge toward Bayside",
+    "gtadb": "L475"
+   },
+   {
+    "label": "Diagnosis (Orange)",
+    "x": 0.45083,
+    "y": 0.71511,
+    "precision": "area",
+    "where": "Grassrivers: bird's nest on upper roof of Grassrivers Visitor Center"
+   },
+   {
+    "label": "Diagnosis (Pink)",
+    "x": 0.56983,
+    "y": 0.6339,
+    "precision": "area",
+    "where": "Bluegrass: billboard catwalk over I-97"
+   },
+   {
+    "label": "Dr. Placebo (Light Blue)",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: back room of La Perle Coin Laundry"
+   },
+   {
+    "label": "Dr. Placebo (Orange)",
+    "x": 0.64881,
+    "y": 0.54927,
+    "precision": "area",
+    "where": "West Vice-Dale County: abandoned hilltop garage, Sallow Springs Dr"
+   },
+   {
+    "label": "Dr. Placebo (Pink)",
+    "x": 0.72451,
+    "y": 0.48331,
+    "precision": "area",
+    "where": "Bayside: bottom shelf by exit, back storeroom of RON"
+   },
+   {
+    "label": "Femi-Nemesis (Bronze)",
+    "x": 0.45948,
+    "y": 0.86238,
+    "precision": "area",
+    "where": "Maroon Key: top of rusty tower by Aerostat Rd"
+   },
+   {
+    "label": "Femi-Nemesis (Gold)",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: metal vent on roof of shops off NW 11th St"
+   },
+   {
+    "label": "Femi-Nemesis (Silver)",
+    "x": 0.60353,
+    "y": 0.56495,
+    "precision": "area",
+    "where": "VCIA: washing machine, green-and-white mobile home, SW 19th St"
+   },
+   {
+    "label": "Fornicator (Light Blue)",
+    "x": 0.48894,
+    "y": 0.50288,
+    "precision": "area",
+    "where": "King Gator Adventure Golf: barrel in tower mid-course"
+   },
+   {
+    "label": "Fornicator (Orange)",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "South Kelly County: bin by side door of Xero gas station"
+   },
+   {
+    "label": "Fornicator (Pink)",
+    "x": 0.31579,
+    "y": 0.42782,
+    "precision": "area",
+    "where": "Gellhorn: sand by couch and gnome, off Pitchpole Rd"
+   },
+   {
+    "label": "Funny Bones (Light Blue)",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: bottom kitchen drawer, white mobile home, NW 24th Pl"
+   },
+   {
+    "label": "Funny Bones (Orange)",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: under chair atop Port Gellhorn water tower, Old Post Rd"
+   },
+   {
+    "label": "Funny Bones (Pink)",
+    "x": 0.5594,
+    "y": 0.69975,
+    "precision": "near",
+    "where": "Hamlet: floor of staff bathroom, Globe Oil",
+    "gtadb": "L1569"
+   },
+   {
+    "label": "General Surgeon (Light Blue)",
+    "x": 0.64881,
+    "y": 0.54927,
+    "precision": "area",
+    "where": "West Vice-Dale County: corkboard in storage garage of the 247"
+   },
+   {
+    "label": "General Surgeon (Orange)",
+    "x": 0.52855,
+    "y": 0.67735,
+    "precision": "near",
+    "where": "Hamlet: office of Leonida Truck Stop, Palmetto Ave",
+    "gtadb": "L6087"
+   },
+   {
+    "label": "General Surgeon (Pink)",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: fridge side, green mobile home off Orchard Ave"
+   },
+   {
+    "label": "MR.I (Light Blue)",
+    "x": 0.47492,
+    "y": 0.47651,
+    "precision": "area",
+    "where": "Buckskin Swamp: barrel halfway along footbridge into swamp, Omega Pkwy"
+   },
+   {
+    "label": "MR.I (Orange)",
+    "x": 0.70616,
+    "y": 0.51371,
+    "precision": "near",
+    "where": "Downtown: roof ledge behind chair, the Snakepit, NE 1st Ave & NE 6th St",
+    "gtadb": "L1697"
+   },
+   {
+    "label": "MR.I (Pink)",
+    "x": 0.72947,
+    "y": 0.43129,
+    "precision": "area",
+    "where": "Decor District: ledge behind broken wall atop catwalk, NE 6th Ave & NE 17th St"
+   },
+   {
+    "label": "Ratface (Bronze)",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: blue couch inside Jeff's Discount Center warehouse"
+   },
+   {
+    "label": "Ratface (Gold)",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: very top of radio mast, Vice Beach police station"
+   },
+   {
+    "label": "Ratface (Silver)",
+    "x": 0.5766,
+    "y": 0.69981,
+    "precision": "near",
+    "where": "Hamlet: roof behind half wall over Town Hall entrance",
+    "gtadb": "L358"
+   },
+   {
+    "label": "Right Wing (Bronze)",
+    "x": 0.58224,
+    "y": 0.83441,
+    "precision": "street",
+    "where": "Key Lento: board under giant cup sculpture above the 247, Sunbelt Hwy",
+    "gtadb": "L3176"
+   },
+   {
+    "label": "Right Wing (Gold)",
+    "x": 0.60353,
+    "y": 0.56495,
+    "precision": "area",
+    "where": "VCIA: table by door of ground-floor flat, Park Apartments"
+   },
+   {
+    "label": "Right Wing (Silver)",
+    "x": 0.66291,
+    "y": 0.61931,
+    "precision": "near",
+    "where": "Peacock Bay: alley left of Totemica, past red ladder, crate by green door",
+    "gtadb": "L6968"
+   },
+   {
+    "label": "Side Effect (Light Blue)",
+    "x": 0.31154,
+    "y": 0.35606,
+    "precision": "street",
+    "where": "Port Gellhorn: dresser in bedroom of red trailer off Crescent Ct",
+    "gtadb": "L950"
+   },
+   {
+    "label": "Side Effect (Orange)",
+    "x": 0.65935,
+    "y": 0.48924,
+    "precision": "near",
+    "where": "Rockridge: staff bathroom of Xero, Northbrook Dr",
+    "gtadb": "L608"
+   },
+   {
+    "label": "Side Effect (Pink)",
+    "x": 0.66736,
+    "y": 0.19964,
+    "precision": "area",
+    "where": "Lake Tallaloko: ledge of Finn's Diner kiosk by closed gas station, east of lake"
+   },
+   {
+    "label": "Vaccerine (Light Blue)",
+    "x": 0.56953,
+    "y": 0.69292,
+    "precision": "area",
+    "where": "Hamlet: billboard catwalk over I-97"
+   },
+   {
+    "label": "Vaccerine (Orange)",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: small roof of yellow building behind hair salon, S Cunningham Dr"
+   },
+   {
+    "label": "Vaccerine (Pink)",
+    "x": 0.45083,
+    "y": 0.71511,
+    "precision": "area",
+    "where": "Grassrivers: shed behind Lost Mines Souvenirs, US-82"
+   }
+  ],
+  "g6-col-023": [
+   {
+    "label": "Orca: A Whole Different Animal",
+    "x": 0.32716,
+    "y": 0.84832,
+    "precision": "near",
+    "where": "Southwind: on a table at Chicky's Tiki Bar",
+    "gtadb": "L4813"
+   },
+   {
+    "label": "Remote Strike",
+    "x": 0.32716,
+    "y": 0.84832,
+    "precision": "near",
+    "where": "Southwind: building on the dock north-east of Chicky's Tiki Bar, lower deck table",
+    "gtadb": "L4813"
+   },
+   {
+    "label": "Dicked Down in Deep Space",
+    "x": 0.54111,
+    "y": 0.85175,
+    "precision": "near",
+    "where": "Key Lento: yard of a house east of Coastal Auto Care, on a table",
+    "gtadb": "L3492"
+   },
+   {
+    "label": "RX Men",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: magazine rack, 24/7 Key Lento"
+   },
+   {
+    "label": "Off the Hook",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: magazine rack, 24/7 Key Lento"
+   },
+   {
+    "label": "¡BOMBAZO! (Issue 2342)",
+    "x": 0.56953,
+    "y": 0.69292,
+    "precision": "area",
+    "where": "Hamlet: magazine rack, 24/7 Hamlet"
+   },
+   {
+    "label": "Special Friends Force (Issue 1)",
+    "x": 0.56953,
+    "y": 0.69292,
+    "precision": "area",
+    "where": "Hamlet: magazine rack, 24/7 Hamlet"
+   },
+   {
+    "label": "Body Copy",
+    "x": 0.56953,
+    "y": 0.69292,
+    "precision": "area",
+    "where": "Hamlet: magazine rack, 24/7 Hamlet"
+   },
+   {
+    "label": "Law and Litigation in Leonida",
+    "x": 0.57391,
+    "y": 0.68807,
+    "precision": "near",
+    "where": "Hamlet: apartment block west of Mariana's Cafeteria, 2nd floor left apartment (break in)",
+    "gtadb": "L5100"
+   },
+   {
+    "label": "Driveshaft (Issue 193)",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: magazine rack, Xero Food Mart Southside"
+   },
+   {
+    "label": "PÊCHE (Issue 69)",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: magazine rack, Xero Food Mart Southside"
+   },
+   {
+    "label": "High Rollerz (Issue 37)",
+    "x": 0.72813,
+    "y": 0.58888,
+    "precision": "area",
+    "where": "Tequesta Retreat: under a gazebo on the north tip of Tequesta Retreat (a card is next to it)"
+   },
+   {
+    "label": "Lethal By Design",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: square block north of the park, SW of WHS Ocean Beach, 3rd floor NE apartment bedroom"
+   },
+   {
+    "label": "Passion B.C.",
+    "x": 0.66722,
+    "y": 0.5259,
+    "precision": "near",
+    "where": "Little Cuba: motel east of Fast Cash pawn shop, 2nd floor room",
+    "gtadb": "L2567"
+   },
+   {
+    "label": "Ratface (Issue 1)",
+    "x": 0.66522,
+    "y": 0.52727,
+    "precision": "area",
+    "where": "Little Cuba: magazine rack, Ron Stop'n'Snack Little Cuba"
+   },
+   {
+    "label": "Ashes of Glory",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: house north of Tyrone's apartment, desk"
+   },
+   {
+    "label": "Lights, Camera, Affirmative Action",
+    "x": 0.7233,
+    "y": 0.45104,
+    "precision": "area",
+    "where": "Stockyard: office between Lot6 bar and Stockyard Speedshop Rentals"
+   },
+   {
+    "label": "Children of Wizard Wang",
+    "x": 0.72066,
+    "y": 0.45018,
+    "precision": "near",
+    "where": "Stockyard: back of the Dr Froogal clothing store",
+    "gtadb": "L6376"
+   },
+   {
+    "label": "Endowed (Issue 27)",
+    "x": 0.77739,
+    "y": 0.41855,
+    "precision": "area",
+    "where": "Leaf Links: couch by the pool behind the northernmost house (guard)"
+   },
+   {
+    "label": "Help Me Help You Help Me",
+    "x": 0.65405,
+    "y": 0.3994,
+    "precision": "near",
+    "where": "Belville: living room of the house north of Peewees",
+    "gtadb": "L3873"
+   },
+   {
+    "label": "Two Pricks in the Bush",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: house on the north-west road, bedroom on the bed (occupants fight)"
+   },
+   {
+    "label": "11:59 (Issue 137)",
+    "x": 0.3256,
+    "y": 0.40588,
+    "precision": "near",
+    "where": "Port Gellhorn: magazine rack, Eager Beaver Express",
+    "gtadb": "L91"
+   },
+   {
+    "label": "Foiled",
+    "x": 0.3256,
+    "y": 0.40588,
+    "precision": "near",
+    "where": "Port Gellhorn: magazine rack, Eager Beaver Express",
+    "gtadb": "L91"
+   },
+   {
+    "label": "The Johnsons (Issue 1)",
+    "x": 0.31579,
+    "y": 0.42782,
+    "precision": "area",
+    "where": "Gellhorn: magazine rack, Alpha Convenience Store NE of the Starlet Motel"
+   },
+   {
+    "label": "Manly Gaze (Issue 36)",
+    "x": 0.3597,
+    "y": 0.28559,
+    "precision": "near",
+    "where": "Manifest Canyon: Farmer Scrumpy's Red Apple Orchard, climb the tractor at the back, on a barrel",
+    "gtadb": "L3815"
+   },
+   {
+    "label": "The Cowboy's Prayer is to Die Young",
+    "x": 0.67271,
+    "y": 0.22783,
+    "precision": "near",
+    "where": "Millport: on a table, Jacob's Tavern",
+    "gtadb": "L3398"
+   },
+   {
+    "label": "Trigger Happy (Issue 99)",
+    "x": 0.67611,
+    "y": 0.23005,
+    "precision": "area",
+    "where": "Millport: counter of the construction office at the logging camp north of Millport"
+   },
+   {
+    "label": "Book swap: The Wizard's Ruin",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: book swap box"
+   },
+   {
+    "label": "Book swap: Killer Prom",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: book swap box"
+   },
+   {
+    "label": "Book swap: Thighlander",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: book swap box"
+   },
+   {
+    "label": "Book swap: Goodnight, Dollface, Goodnight",
+    "x": 0.78311,
+    "y": 0.47839,
+    "precision": "area",
+    "where": "Vespucci Island: book swap box"
+   },
+   {
+    "label": "Book swap: Outback Gas Junkie",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: book swap box"
+   },
+   {
+    "label": "Book swap: Humanity vs Space",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: book swap box"
+   },
+   {
+    "label": "Book swap: Badlands Revenge",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: book swap box"
+   }
+  ],
+  "g6-col-025": [
+   {
+    "label": "Crowex Octane \"Orca\"",
+    "x": 0.32287,
+    "y": 0.38329,
+    "precision": "near",
+    "where": "Port Gellhorn: Kingpin Bowling, back room past the lanes; safe 0300 (Ch2+)",
+    "gtadb": "L297"
+   },
+   {
+    "label": "Crowex Ambassador \"Breakfast\"",
+    "x": 0.70284,
+    "y": 0.50493,
+    "precision": "near",
+    "where": "Crosstown: Marbelle Hotel ground-floor safe, code 955214",
+    "gtadb": "L1690"
+   },
+   {
+    "label": "Crowex Ambassador",
+    "x": 0.66522,
+    "y": 0.52727,
+    "precision": "area",
+    "where": "Little Cuba: Casa Guardia roof hatch, safe by cement bags"
+   },
+   {
+    "label": "Crowex Octane \"Midas\"",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: Leonida Carrier Warehouse, room past the safe (code 9256)"
+   },
+   {
+    "label": "Novak Laurent Alcazar",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: party house on Dolphin Dr, upstairs first bedroom on the left"
+   },
+   {
+    "label": "Crowex Octane \"Elite\"",
+    "x": 0.391,
+    "y": 0.68574,
+    "precision": "near",
+    "where": "Watson Bay: Palmer Fishing Warehouse, north building 2nd floor",
+    "gtadb": "L3376"
+   },
+   {
+    "label": "B&G Ark Royal Quantum",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: Watson Bay Safehouse, 2nd floor by the monitors"
+   },
+   {
+    "label": "B&G Ark Royal Ashore (Lucia)",
+    "x": 0.21839,
+    "y": 0.5604,
+    "precision": "area",
+    "where": "Belpoint: safe in the wrecked yacht in the lagoon, code 731997"
+   },
+   {
+    "label": "Novak Laurent Argonaut (beach villa)",
+    "x": 0.72862,
+    "y": 0.62691,
+    "precision": "area",
+    "where": "Catalan Key: south tip, beach villa past the bridge, turquoise sofa on terrace"
+   },
+   {
+    "label": "Crowex Submerge \"Ratface\"",
+    "x": 0.84318,
+    "y": 0.53175,
+    "precision": "near",
+    "where": "Ocean Beach: penthouse, Luxx Artemis Heights",
+    "gtadb": "L118"
+   },
+   {
+    "label": "B&G Ark Royal Ashore (Saber Shipping)",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: Saber Shipping Facility, room by the stairs with the open safe"
+   },
+   {
+    "label": "B&G Ark Royal Ashore (Trap House)",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: Southside Trap House kitchen"
+   },
+   {
+    "label": "Novak Laurent Argonaut (Community Center)",
+    "x": 0.63419,
+    "y": 0.62958,
+    "precision": "near",
+    "where": "Southside: Kamar Devon Community Center, desk by the TV",
+    "gtadb": "L1771"
+   }
+  ],
+  "g6-col-024": [
+   {
+    "label": "Nuestra Senora De La Etica Laxa (5 treasures)",
+    "x": 0.49485,
+    "y": 0.89614,
+    "precision": "approx",
+    "where": "Underwater, south of Key Lento and Abismo Key",
+    "gtadb": "L645"
+   },
+   {
+    "label": "Nuestra Senora De La Noche (7 treasures)",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: underwater, south of Key Lento"
+   },
+   {
+    "label": "Urca De Cinco Torres (6 treasures)",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: underwater, off the south-east shore near the green islands"
+   },
+   {
+    "label": "Nuestra Senora Lujuriosa (6 treasures)",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: underwater, off the south-east shore near the green islands"
+   },
+   {
+    "label": "Urca De Santa Sierra (6 treasures)",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: underwater, south-east of Key Lento"
+   },
+   {
+    "label": "Bobcat Dive Site (6 treasures)",
+    "x": 0.28007,
+    "y": 0.58862,
+    "precision": "approx",
+    "where": "Underwater, west of Bobcat Key (after Maritime Dispute)",
+    "gtadb": "L1068"
+   },
+   {
+    "label": "Belpoint Strait (5 treasures)",
+    "x": 0.2096,
+    "y": 0.5664,
+    "precision": "approx",
+    "where": "Underwater, off Belpoint (after Maritime Dispute)",
+    "gtadb": "L1067"
+   }
+  ],
+  "g6-col-022": [
+   {
+    "label": "Smooth Sand",
+    "x": 0.2176,
+    "y": 0.5504,
+    "precision": "approx",
+    "where": "North tip of Belpoint (another guide says a sandbar off Capri's west coast)",
+    "gtadb": "L1067"
+   },
+   {
+    "label": "Swamp",
+    "x": 0.47163,
+    "y": 0.4803,
+    "precision": "approx",
+    "where": "Wooden dock by a lookout tower, middle of Buckskin Swamp",
+    "gtadb": "L2783"
+   },
+   {
+    "label": "Worn Stone",
+    "x": 0.4615,
+    "y": 0.44396,
+    "precision": "approx",
+    "where": "Emerald River bank at Camp Moonflower",
+    "gtadb": "L5272"
+   },
+   {
+    "label": "Red Rocks",
+    "x": 0.41537,
+    "y": 0.29236,
+    "precision": "area",
+    "where": "Manifest Canyon: where the railway crosses the highway",
+    "gtadb": "L1341"
+   },
+   {
+    "label": "Water Wheel",
+    "x": 0.47577,
+    "y": 0.18442,
+    "precision": "near",
+    "where": "By the waterwheel of the ruined Lawton Co. Paper Mill",
+    "gtadb": "L3640"
+   },
+   {
+    "label": "Jutting Cliff",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: cliff by a tower overlooking a mine",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Waterfall",
+    "x": 0.59225,
+    "y": 0.17309,
+    "precision": "approx",
+    "where": "North-west of Lake Tallaloko, overlooking a waterfall",
+    "gtadb": "L5222"
+   },
+   {
+    "label": "Seaside",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: rocky outcrop on the beach east of Waning Sands"
+   },
+   {
+    "label": "Ascent Mountain",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: stone circle on the peak (appears after all others)",
+    "gtadb": "L530"
+   }
+  ],
+  "g6-col-021": [
+   {
+    "label": "BURG Facility 1",
+    "x": 0.27388,
+    "y": 0.84117,
+    "precision": "approx",
+    "where": "West of Mile Zero Air Station, under the yellow platform; safe 80085",
+    "gtadb": "L354"
+   },
+   {
+    "label": "Wrecked Galleon",
+    "x": 0.40622,
+    "y": 0.89444,
+    "precision": "approx",
+    "where": "Just south of Abismo Key",
+    "gtadb": "L1299"
+   },
+   {
+    "label": "Downed Private Jet",
+    "x": 0.49813,
+    "y": 0.87684,
+    "precision": "approx",
+    "where": "South of the old bridge between Key Lento and Abismo Key",
+    "gtadb": "L271"
+   },
+   {
+    "label": "Coral Farm",
+    "x": 0.47885,
+    "y": 0.89214,
+    "precision": "approx",
+    "where": "South-east side of Abismo Key",
+    "gtadb": "L645"
+   },
+   {
+    "label": "Nuestra Senora De La Etica Laxa",
+    "x": 0.49485,
+    "y": 0.89614,
+    "precision": "approx",
+    "where": "South of Key Lento and Abismo Key (Kenton site)",
+    "gtadb": "L645"
+   },
+   {
+    "label": "Nuestra Senora De La Noche",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: south of Key Lento (Kenton site)"
+   },
+   {
+    "label": "Sunken Fishing Vessel",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: deep, off the south end of Key Lento"
+   },
+   {
+    "label": "Nuestra Senora Lujuriosa",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: south-east shore near the green islands (Kenton site)"
+   },
+   {
+    "label": "Urca De Cinco Torres",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: south-east shore near the green islands (Kenton site)"
+   },
+   {
+    "label": "Wrecked Submarine",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: east of Key Lento near BURG 5"
+   },
+   {
+    "label": "Urca De Santa Sierra",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: south-east of Key Lento (Kenton site)"
+   },
+   {
+    "label": "BURG Facility 5",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: east of Key Lento near Kenton's shop, very deep"
+   },
+   {
+    "label": "Sunken Passenger Jet",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: far east among sand dunes"
+   },
+   {
+    "label": "Old Shipwreck",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: far east"
+   },
+   {
+    "label": "Submerged Fishing Boat",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: further out east, deep"
+   },
+   {
+    "label": "Freighter Wreck",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: east coast, deep"
+   },
+   {
+    "label": "Sunken Helicopter",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: east coast, past a sandbar"
+   },
+   {
+    "label": "Wrecked Sailing Ship",
+    "x": 0.66274,
+    "y": 0.7525,
+    "precision": "approx",
+    "where": "Corsair Key: far east, south of Corsair Key",
+    "gtadb": "L1825"
+   },
+   {
+    "label": "Sunken Yacht",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: just east of Kenton's shop"
+   },
+   {
+    "label": "Sailboat Wreck",
+    "x": 0.66274,
+    "y": 0.7605,
+    "precision": "approx",
+    "where": "Shallow water south of Corsair Key, in the coral",
+    "gtadb": "L1825"
+   },
+   {
+    "label": "Sunken Fighter Plane",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: east of the north end of Key Lento"
+   },
+   {
+    "label": "Nuestra Senora Del Ocio",
+    "x": 0.66874,
+    "y": 0.7565,
+    "precision": "approx",
+    "where": "Off Corsair Key",
+    "gtadb": "L1825"
+   },
+   {
+    "label": "Underwater Hotel",
+    "x": 0.5453,
+    "y": 0.8368,
+    "precision": "approx",
+    "where": "Off the west shore, north of The Wonder Whale",
+    "gtadb": "L1039"
+   },
+   {
+    "label": "Trolley Car Reefs",
+    "x": 0.45666,
+    "y": 0.8508,
+    "precision": "approx",
+    "where": "Three sunken train cars north of Maroon Key",
+    "gtadb": "L274"
+   },
+   {
+    "label": "BURG Facility 4",
+    "x": 0.28588,
+    "y": 0.82917,
+    "precision": "approx",
+    "where": "North of Mile Zero Air Station, yellow platform",
+    "gtadb": "L354"
+   },
+   {
+    "label": "Leonida Bay Carcass",
+    "x": 0.39182,
+    "y": 0.69885,
+    "precision": "approx",
+    "where": "West of Watson Bay",
+    "gtadb": "L622"
+   },
+   {
+    "label": "Bobcat Key Carcass",
+    "x": 0.29507,
+    "y": 0.59262,
+    "precision": "approx",
+    "where": "Just off the south shore of Bobcat Key",
+    "gtadb": "L1068"
+   },
+   {
+    "label": "Aquatic Bones",
+    "x": 0.28307,
+    "y": 0.58462,
+    "precision": "approx",
+    "where": "West of Bobcat Key, south-west of Big Pine",
+    "gtadb": "L1068"
+   },
+   {
+    "label": "Capri Sound Carcass",
+    "x": 0.2236,
+    "y": 0.5604,
+    "precision": "approx",
+    "where": "Just off the east coast of Belpoint",
+    "gtadb": "L1067"
+   },
+   {
+    "label": "BURG Facility 3",
+    "x": 0.2328,
+    "y": 0.38067,
+    "precision": "approx",
+    "where": "West of Wild Hog Point, very deep",
+    "gtadb": "L3434"
+   },
+   {
+    "label": "Selfie Circle",
+    "x": 0.2478,
+    "y": 0.39267,
+    "precision": "approx",
+    "where": "Ring of statues in seagrass south of Wild Hog Point",
+    "gtadb": "L3434"
+   },
+   {
+    "label": "Kraken Sculpture",
+    "x": 0.87992,
+    "y": 0.61302,
+    "precision": "approx",
+    "where": "South-east of Dalton Island",
+    "gtadb": "L2126"
+   },
+   {
+    "label": "BURG Facility 2",
+    "x": 0.79338,
+    "y": 0.25544,
+    "precision": "approx",
+    "where": "East of Little Hardin Island",
+    "gtadb": "L920"
+   }
+  ],
+  "g6-col-019": [
+   {
+    "label": "Flamingo 1",
+    "x": 0.21062,
+    "y": 0.86074,
+    "precision": "near",
+    "where": "Riquezas Keys: building D-207 NE of the Abandoned Radome Station",
+    "gtadb": "L4000"
+   },
+   {
+    "label": "Flamingo 2",
+    "x": 0.35448,
+    "y": 0.83047,
+    "precision": "near",
+    "where": "Permit Keys: front of the shack at the Beach Party Site",
+    "gtadb": "L5223"
+   },
+   {
+    "label": "Flamingo 3",
+    "x": 0.28588,
+    "y": 0.84117,
+    "precision": "area",
+    "where": "Mile Zero Air Station: small shack by the broken bridge, SE tip of the base",
+    "gtadb": "L354"
+   },
+   {
+    "label": "Flamingo 4",
+    "x": 0.28588,
+    "y": 0.84117,
+    "precision": "area",
+    "where": "Mile Zero Air Station: shallow water between seawall and rocks SW of the shack",
+    "gtadb": "L354"
+   },
+   {
+    "label": "Flamingo 5",
+    "x": 0.40622,
+    "y": 0.88475,
+    "precision": "area",
+    "where": "Abismo Key: among plastic flamingos on the shore south of the road"
+   },
+   {
+    "label": "Flamingo 6",
+    "x": 0.55319,
+    "y": 0.84136,
+    "precision": "near",
+    "where": "Key Lento: front of the animal-figure house south of The Wonder Whale",
+    "gtadb": "L6304"
+   },
+   {
+    "label": "Flamingo 7",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: shoreline rocks NW of The Wonder Whale"
+   },
+   {
+    "label": "Flamingo 8",
+    "x": 0.5682,
+    "y": 0.8279,
+    "precision": "near",
+    "where": "Key Lento: birdbath west of Nifty Threads Island Wear",
+    "gtadb": "L1194"
+   },
+   {
+    "label": "Flamingo 9",
+    "x": 0.60231,
+    "y": 0.81115,
+    "precision": "near",
+    "where": "Key Lento: front of the house south of Key Lento Kahuna",
+    "gtadb": "L1197"
+   },
+   {
+    "label": "Flamingo 10",
+    "x": 0.5962,
+    "y": 0.78764,
+    "precision": "near",
+    "where": "Key Lento: roadside east of The Rusty Anchor",
+    "gtadb": "L325"
+   },
+   {
+    "label": "Flamingo 11",
+    "x": 0.66274,
+    "y": 0.7525,
+    "precision": "approx",
+    "where": "Corsair Key: swamp at the south tip among real flamingos",
+    "gtadb": "L1825"
+   },
+   {
+    "label": "Flamingo 12",
+    "x": 0.51535,
+    "y": 0.76467,
+    "precision": "approx",
+    "where": "Cottonmouth Lake: west of burnt-out buildings SW of Cottonmouth Lake",
+    "gtadb": "L3748"
+   },
+   {
+    "label": "Flamingo 13",
+    "x": 0.50218,
+    "y": 0.70811,
+    "precision": "approx",
+    "where": "Gullet Marsh: in the water among plastic flamingos, north Gullet Marsh",
+    "gtadb": "L3447"
+   },
+   {
+    "label": "Flamingo 14",
+    "x": 0.50218,
+    "y": 0.70811,
+    "precision": "approx",
+    "where": "Gullet Marsh: in a box among plastic flamingos, north Gullet Marsh",
+    "gtadb": "L3447"
+   },
+   {
+    "label": "Flamingo 15",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: SW corner of the trashed motel, east edge of town"
+   },
+   {
+    "label": "Flamingo 16",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: pit behind a boarded-up house SE of Globe Oil"
+   },
+   {
+    "label": "Flamingo 17",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: small deck between two buildings W of Pay 'n' Spray"
+   },
+   {
+    "label": "Flamingo 18",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: front of the house with balcony flags N of Jim's Mini Mart"
+   },
+   {
+    "label": "Flamingo 19",
+    "x": 0.42117,
+    "y": 0.67395,
+    "precision": "street",
+    "where": "Watson Bay: off Kingston Rd, plants under a palm by a bench",
+    "gtadb": "L7511"
+   },
+   {
+    "label": "Flamingo 20",
+    "x": 0.41759,
+    "y": 0.69014,
+    "precision": "area",
+    "where": "Watson Bay: deck of a small white house, north Watson Bay"
+   },
+   {
+    "label": "Flamingo 21",
+    "x": 0.39269,
+    "y": 0.61756,
+    "precision": "area",
+    "where": "Big Pine: cave between two ponds NW of Animal Crackers Big Pine race",
+    "gtadb": "L3441"
+   },
+   {
+    "label": "Flamingo 22",
+    "x": 0.30591,
+    "y": 0.53443,
+    "precision": "approx",
+    "where": "Halloween House: front yard of the Halloween House",
+    "gtadb": "L3844"
+   },
+   {
+    "label": "Flamingo 23",
+    "x": 0.27285,
+    "y": 0.53393,
+    "precision": "near",
+    "where": "Capri: La Costa hotel lawn SW of Hair by Clair (right one of three)",
+    "gtadb": "L1883"
+   },
+   {
+    "label": "Flamingo 24",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: front yard full of flamingos W of Volcano Coffee Co."
+   },
+   {
+    "label": "Flamingo 25",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: front of closed shops W of LTD"
+   },
+   {
+    "label": "Flamingo 26",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: under the NE corner of the bridge W of LTD"
+   },
+   {
+    "label": "Flamingo 27",
+    "x": 0.29424,
+    "y": 0.52767,
+    "precision": "area",
+    "where": "Capri: west side of a brightly painted house W of LTD"
+   },
+   {
+    "label": "Flamingo 28",
+    "x": 0.21839,
+    "y": 0.5604,
+    "precision": "area",
+    "where": "Belpoint: dock at the SE end of the island"
+   },
+   {
+    "label": "Flamingo 29",
+    "x": 0.21839,
+    "y": 0.5604,
+    "precision": "area",
+    "where": "Belpoint: front of the big white house, SE end"
+   },
+   {
+    "label": "Flamingo 30",
+    "x": 0.21839,
+    "y": 0.5604,
+    "precision": "area",
+    "where": "Belpoint: corner of the small white house beside the big white house"
+   },
+   {
+    "label": "Flamingo 31",
+    "x": 0.2176,
+    "y": 0.5604,
+    "precision": "approx",
+    "where": "Belpoint Lighthouse: top balcony of Belpoint Lighthouse",
+    "gtadb": "L1067"
+   },
+   {
+    "label": "Flamingo 32",
+    "x": 0.21839,
+    "y": 0.5604,
+    "precision": "area",
+    "where": "Belpoint: next to the capsized boat in the bay NW of the houses"
+   },
+   {
+    "label": "Flamingo 33",
+    "x": 0.21839,
+    "y": 0.5604,
+    "precision": "area",
+    "where": "Belpoint: by the burning pile on the west beach"
+   },
+   {
+    "label": "Flamingo 34",
+    "x": 0.21839,
+    "y": 0.5604,
+    "precision": "area",
+    "where": "Belpoint: inside an open container, west beach"
+   },
+   {
+    "label": "Flamingo 35",
+    "x": 0.21839,
+    "y": 0.5604,
+    "precision": "area",
+    "where": "Belpoint: on a yellow container half in water, west beach"
+   },
+   {
+    "label": "Flamingo 36",
+    "x": 0.21839,
+    "y": 0.5604,
+    "precision": "area",
+    "where": "Belpoint: wooden crates at the foot of the dock, north end"
+   },
+   {
+    "label": "Flamingo 37",
+    "x": 0.21839,
+    "y": 0.5604,
+    "precision": "area",
+    "where": "Belpoint: shallow water by a red crate near that dock"
+   },
+   {
+    "label": "Flamingo 38",
+    "x": null,
+    "y": null,
+    "precision": "none",
+    "where": "T.H. Power Station: striped swamp W of the power station (gators)"
+   },
+   {
+    "label": "Flamingo 39",
+    "x": 0.56953,
+    "y": 0.69292,
+    "precision": "area",
+    "where": "Hamlet: front of a green house W of the police station"
+   },
+   {
+    "label": "Flamingo 40",
+    "x": 0.56953,
+    "y": 0.69292,
+    "precision": "area",
+    "where": "Hamlet: SE corner of the L-shaped house W of Ramon's Groceries"
+   },
+   {
+    "label": "Flamingo 41",
+    "x": 0.56953,
+    "y": 0.69292,
+    "precision": "area",
+    "where": "Hamlet: empty yard W of the BMX Stunt Run start"
+   },
+   {
+    "label": "Flamingo 42",
+    "x": 0.56983,
+    "y": 0.6339,
+    "precision": "area",
+    "where": "Bluegrass: container by white gazebos W of Phil's Ammu-Nation"
+   },
+   {
+    "label": "Flamingo 43",
+    "x": 0.66341,
+    "y": 0.62063,
+    "precision": "area",
+    "where": "Peacock Bay: pond side at the stone church N of Peacock Estates"
+   },
+   {
+    "label": "Flamingo 44",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: front of a house NW of Joyeria Empenos"
+   },
+   {
+    "label": "Flamingo 45",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: trash pile N of Reggie's Family Soul Food"
+   },
+   {
+    "label": "Flamingo 46",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: front of the house N of Kamar Devon Community Center"
+   },
+   {
+    "label": "Flamingo 47",
+    "x": null,
+    "y": null,
+    "precision": "none",
+    "where": "Colossus: front of the house opposite Colossus, SE of Los Bollos"
+   },
+   {
+    "label": "Flamingo 48",
+    "x": 0.7457,
+    "y": 0.62002,
+    "precision": "approx",
+    "where": "Vice City Oceanarium: east end of the green souvenir cart by the flamingo pond",
+    "gtadb": "L2026"
+   },
+   {
+    "label": "Flamingo 49",
+    "x": 0.7457,
+    "y": 0.62002,
+    "precision": "approx",
+    "where": "Vice City Oceanarium: west end of the same cart",
+    "gtadb": "L2026"
+   },
+   {
+    "label": "Flamingo 50",
+    "x": 0.78349,
+    "y": 0.60657,
+    "precision": "area",
+    "where": "Gloriana Key: plastic flamingos on the beach S of the water treatment plant"
+   },
+   {
+    "label": "Flamingo 51",
+    "x": 0.68651,
+    "y": 0.58847,
+    "precision": "area",
+    "where": "Tequesta: rock water feature E of Fleeca"
+   },
+   {
+    "label": "Flamingo 52",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: front of a yellow house W of Marbles"
+   },
+   {
+    "label": "Flamingo 53",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: riverside building E of Vice City Firearms (back garage door)"
+   },
+   {
+    "label": "Flamingo 54",
+    "x": 0.64881,
+    "y": 0.54927,
+    "precision": "area",
+    "where": "West Vice-Dale: corner of the green toilet block W of the 247"
+   },
+   {
+    "label": "Flamingo 55",
+    "x": 0.64881,
+    "y": 0.54927,
+    "precision": "area",
+    "where": "West Vice-Dale: NE corner of the construction site NE of Pay 'n' Spray"
+   },
+   {
+    "label": "Flamingo 56",
+    "x": 0.66522,
+    "y": 0.52727,
+    "precision": "area",
+    "where": "Little Cuba: front yard of a beige house SW of the souvenir store"
+   },
+   {
+    "label": "Flamingo 57",
+    "x": 0.70411,
+    "y": 0.54128,
+    "precision": "area",
+    "where": "Downtown: east side of orange tents S of Top Fun Drones"
+   },
+   {
+    "label": "Flamingo 58",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: flea market plant area, S of Cuban Food Counter"
+   },
+   {
+    "label": "Flamingo 59",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: walkway between stalls W of Crown Jewels"
+   },
+   {
+    "label": "Flamingo 60",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: shelf in the corridor W of Crown Jewels"
+   },
+   {
+    "label": "Flamingo 61",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: concrete barrier S of Zotico's bar"
+   },
+   {
+    "label": "Flamingo 62",
+    "x": 0.66427,
+    "y": 0.49822,
+    "precision": "area",
+    "where": "Rockridge: riverbank W of Salon Belle (real one behind the decoy)"
+   },
+   {
+    "label": "Flamingo 63",
+    "x": 0.66671,
+    "y": 0.50336,
+    "precision": "near",
+    "where": "Rockridge: back corridor of Dorado Pawn Shop",
+    "gtadb": "L3760"
+   },
+   {
+    "label": "Flamingo 64",
+    "x": 0.72451,
+    "y": 0.48331,
+    "precision": "area",
+    "where": "Bayside: 5th floor of the Sumerian Hotel by the chess board"
+   },
+   {
+    "label": "Flamingo 65",
+    "x": 0.7013,
+    "y": 0.48304,
+    "precision": "area",
+    "where": "Crosstown: empty lot behind Cross My Heart Tattoos"
+   },
+   {
+    "label": "Flamingo 66",
+    "x": 0.7013,
+    "y": 0.48304,
+    "precision": "area",
+    "where": "Crosstown: corner lot SE of Jack of Hearts"
+   },
+   {
+    "label": "Flamingo 67",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: yard of lawn ornaments SE of Aunt Zola's Soul Food"
+   },
+   {
+    "label": "Flamingo 68",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: C-shaped building NW of Tyrone's apartment"
+   },
+   {
+    "label": "Flamingo 69",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: wooden walkways under the bridge to La Perle W of Drip Drops"
+   },
+   {
+    "label": "Flamingo 70",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: north wall of a warehouse yard NE of Zak's Liquor"
+   },
+   {
+    "label": "Flamingo 71",
+    "x": 0.72947,
+    "y": 0.43129,
+    "precision": "area",
+    "where": "Decor District: grassy rooftop SW of Nola"
+   },
+   {
+    "label": "Flamingo 72",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: SW corner of a thin apartment block E of LTD"
+   },
+   {
+    "label": "Flamingo 73",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: balcony via the east stairs W of Callus"
+   },
+   {
+    "label": "Flamingo 74",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: front of a house by the park S of WHS"
+   },
+   {
+    "label": "Flamingo 75",
+    "x": 0.78311,
+    "y": 0.47839,
+    "precision": "area",
+    "where": "Vespucci Island: rocks below the quay wall, SE shore, under the red sign"
+   },
+   {
+    "label": "Flamingo 76",
+    "x": 0.84778,
+    "y": 0.43708,
+    "precision": "near",
+    "where": "Washington Beach: behind a bush, Washington Island, SE of Pay 'n' Spray",
+    "gtadb": "L5240"
+   },
+   {
+    "label": "Flamingo 77",
+    "x": 0.47492,
+    "y": 0.47651,
+    "precision": "area",
+    "where": "Buckskin Swamp: wrecked campsite NE of Kowaachobee Cafe & Bar"
+   },
+   {
+    "label": "Flamingo 78",
+    "x": 0.47492,
+    "y": 0.47651,
+    "precision": "area",
+    "where": "Buckskin Swamp: by a fallen tree among plastic flamingos N of the road"
+   },
+   {
+    "label": "Flamingo 79",
+    "x": 0.25263,
+    "y": 0.28956,
+    "precision": "area",
+    "where": "Draper Island: under a tipped fridge, junk island SW of Draper Island"
+   },
+   {
+    "label": "Flamingo 80",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: front of a pink house NW of Dirt Merchants"
+   },
+   {
+    "label": "Flamingo 81",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: corner of a green house N of Moses' shop"
+   },
+   {
+    "label": "Flamingo 82",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: front of the Avery Inn office NE of Delights Cabaret"
+   },
+   {
+    "label": "Flamingo 83",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: front of a purple trailer W of Dunk's trailer"
+   },
+   {
+    "label": "Flamingo 84",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: in a pool across from the balloon house"
+   },
+   {
+    "label": "Flamingo 85",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: small white shack by the train bridge, E of La Cascara Motel"
+   },
+   {
+    "label": "Flamingo 86",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: middle long building at the drive-in, N of Cash Flow"
+   },
+   {
+    "label": "Flamingo 87",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: yard of a blue house SW of Wasteland Off-Road"
+   },
+   {
+    "label": "Flamingo 88",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: roof of a yellow house N of Wasteland Off-Road"
+   },
+   {
+    "label": "Flamingo 89",
+    "x": 0.41537,
+    "y": 0.29236,
+    "precision": "area",
+    "where": "Manifest Canyon: mud bank in the river, NE tip toward Manifest Canyon",
+    "gtadb": "L1341"
+   },
+   {
+    "label": "Flamingo 90",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: concrete slab under the bridge past the train yard"
+   },
+   {
+    "label": "Flamingo 91",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: corner of a blue house E of Top Fun Drones"
+   },
+   {
+    "label": "Flamingo 92",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: flag-covered building W of The Thirsty Wolf"
+   },
+   {
+    "label": "Flamingo 93",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: house SE of Captain Starlings"
+   },
+   {
+    "label": "Flamingo 94",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: front yard S of Biff's Gun Supply"
+   },
+   {
+    "label": "Flamingo 95",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: green townhouse SW of Biff's Gun Supply"
+   },
+   {
+    "label": "Flamingo 96",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: back yard S of Druthers State Bank"
+   },
+   {
+    "label": "Flamingo 97",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: front lawn of a big house N of Empowered Electronics"
+   },
+   {
+    "label": "Flamingo 98",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: mud patch in the river S of the big neighbourhood"
+   },
+   {
+    "label": "Flamingo 99",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: back yard SW of the pond, corner of a covered pool"
+   },
+   {
+    "label": "Flamingo 100",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: same yard, stone birdbath"
+   },
+   {
+    "label": "Flamingo 101",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: square houses SE of Alpha Sports"
+   },
+   {
+    "label": "Flamingo 102",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: garage of the pink house at the SE tip"
+   },
+   {
+    "label": "Flamingo 103",
+    "x": 0.7413,
+    "y": 0.34756,
+    "precision": "area",
+    "where": "Waning Sands: pink flower bushes behind that pink house"
+   },
+   {
+    "label": "Flamingo 104",
+    "x": 0.61499,
+    "y": 0.31117,
+    "precision": "approx",
+    "where": "Lake Leonida: by an upturned boat on a small island in Lake Leonida",
+    "gtadb": "L1000"
+   },
+   {
+    "label": "Flamingo 105",
+    "x": 0.73915,
+    "y": 0.25356,
+    "precision": "area",
+    "where": "Richard Barebone State Park: rock by the water NE of the east-shore shipwreck"
+   },
+   {
+    "label": "Flamingo 106",
+    "x": 0.73915,
+    "y": 0.25356,
+    "precision": "area",
+    "where": "Richard Barebone State Park: inside the east-shore shipwreck"
+   },
+   {
+    "label": "Flamingo 107",
+    "x": 0.78974,
+    "y": 0.23492,
+    "precision": "approx",
+    "where": "St. Lucia Lighthouse: rocky hole by the water S of the north lighthouse",
+    "gtadb": "L3422"
+   },
+   {
+    "label": "Flamingo 108",
+    "x": 0.78974,
+    "y": 0.23492,
+    "precision": "approx",
+    "where": "St. Lucia Lighthouse: next rocky hole, slightly further north",
+    "gtadb": "L3422"
+   },
+   {
+    "label": "Flamingo 109",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: cave under a bridge NW of the cycling trail start",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Flamingo 110",
+    "x": 0.38019,
+    "y": 0.20939,
+    "precision": "area",
+    "where": "Grayson: front yard NE of Ledford Motorcycle Workshop"
+   },
+   {
+    "label": "Flamingo 111",
+    "x": 0.48904,
+    "y": 0.16426,
+    "precision": "area",
+    "where": "Moreau: rock in the junk area NE of 247 West Kalaga"
+   },
+   {
+    "label": "Flamingo 112",
+    "x": 0.48904,
+    "y": 0.16426,
+    "precision": "area",
+    "where": "Moreau: fire pit by train cars in the same junk area"
+   },
+   {
+    "label": "Flamingo 113",
+    "x": 0.48904,
+    "y": 0.16426,
+    "precision": "area",
+    "where": "Moreau: shore E of the ranger station, E of Buck Creek Country Store"
+   },
+   {
+    "label": "Flamingo 114",
+    "x": 0.53675,
+    "y": 0.13127,
+    "precision": "area",
+    "where": "Saint Attaway Islands: just inside the flamingo cave, southern island"
+   },
+   {
+    "label": "Flamingo 115",
+    "x": 0.53675,
+    "y": 0.13127,
+    "precision": "area",
+    "where": "Saint Attaway Islands: further into the cave"
+   },
+   {
+    "label": "Flamingo 116",
+    "x": 0.48223,
+    "y": 0.13391,
+    "precision": "area",
+    "where": "Bonanza: rocks on the pier"
+   },
+   {
+    "label": "Flamingo 117",
+    "x": 0.48223,
+    "y": 0.13391,
+    "precision": "area",
+    "where": "Bonanza: west tip of a small island at the south edge"
+   },
+   {
+    "label": "Flamingo 118",
+    "x": 0.39608,
+    "y": 0.14986,
+    "precision": "approx",
+    "where": "Wreck of the Meerwunder: east side of the wreck by the long metal arm",
+    "gtadb": "L4452"
+   },
+   {
+    "label": "Flamingo 119",
+    "x": 0.39608,
+    "y": 0.14986,
+    "precision": "approx",
+    "where": "Wreck of the Meerwunder: on a container just west of the wreck",
+    "gtadb": "L4452"
+   },
+   {
+    "label": "Flamingo 120",
+    "x": 0.39608,
+    "y": 0.14986,
+    "precision": "approx",
+    "where": "Wreck of the Meerwunder: between two containers half in water",
+    "gtadb": "L4452"
+   },
+   {
+    "label": "Flamingo 121",
+    "x": 0.39608,
+    "y": 0.14986,
+    "precision": "approx",
+    "where": "Wreck of the Meerwunder: beach west of the containers",
+    "gtadb": "L4452"
+   },
+   {
+    "label": "Flamingo 122",
+    "x": 0.39608,
+    "y": 0.14986,
+    "precision": "approx",
+    "where": "Wreck of the Meerwunder: beach west of the containers (second one)",
+    "gtadb": "L4452"
+   },
+   {
+    "label": "Flamingo 123",
+    "x": 0.38686,
+    "y": 0.1719,
+    "precision": "area",
+    "where": "Featherstone Islands: beach full of flamingos, island NW of the wreck"
+   },
+   {
+    "label": "Flamingo 124",
+    "x": 0.38686,
+    "y": 0.1719,
+    "precision": "area",
+    "where": "Featherstone Islands: bay north of that beach"
+   },
+   {
+    "label": "Flamingo 125",
+    "x": 0.38686,
+    "y": 0.1719,
+    "precision": "area",
+    "where": "Featherstone Islands: in the water among flamingos, NE tip of the big island"
+   }
+  ]
+ }
+}

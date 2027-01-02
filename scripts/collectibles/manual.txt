@@ -1,0 +1,29 @@
+## g6-col-021
+BURG Facility 1|L354|approx|West of Mile Zero Air Station, under the yellow platform; safe 80085|-0.012,0
+Wrecked Galleon|L1299|approx|Just south of Abismo Key|0,0.008
+Downed Private Jet|L271|approx|South of the old bridge between Key Lento and Abismo Key|0,0.006
+Coral Farm|L645|approx|South-east side of Abismo Key|0.004,0.006
+Nuestra Senora De La Etica Laxa|L645|approx|South of Key Lento and Abismo Key (Kenton site)|0.02,0.01
+BURG Facility 4|L354|approx|North of Mile Zero Air Station, yellow platform|0,-0.012
+Trolley Car Reefs|L274|approx|Three sunken train cars north of Maroon Key|0.004,-0.01
+Underwater Hotel|L1039|approx|Off the west shore, north of The Wonder Whale|-0.006,-0.006
+Bobcat Key Carcass|L1068|approx|Just off the south shore of Bobcat Key|0,0.008
+Aquatic Bones|L1068|approx|West of Bobcat Key, south-west of Big Pine|-0.012,0
+Leonida Bay Carcass|L622|approx|West of Watson Bay|-0.03,0
+Capri Sound Carcass|L1067|approx|Just off the east coast of Belpoint|0.006,0
+BURG Facility 3|L3434|approx|West of Wild Hog Point, very deep|-0.015,0
+Selfie Circle|L3434|approx|Ring of statues in seagrass south of Wild Hog Point|0,0.012
+Kraken Sculpture|L2126|approx|South-east of Dalton Island|0.01,0.012
+BURG Facility 2|L920|approx|East of Little Hardin Island|0.015,0
+Sailboat Wreck|L1825|approx|Shallow water south of Corsair Key, in the coral|0,0.008
+Nuestra Senora Del Ocio|L1825|approx|Off Corsair Key|0.006,0.004
+## g6-col-024
+Nuestra Senora De La Etica Laxa (5 treasures)|L645|approx|Underwater, south of Key Lento and Abismo Key|0.02,0.01
+Bobcat Dive Site (6 treasures)|L1068|approx|Underwater, west of Bobcat Key (after Maritime Dispute)|-0.015,0.004
+Belpoint Strait (5 treasures)|L1067|approx|Underwater, off Belpoint (after Maritime Dispute)|-0.008,0.006
+## g6-col-022
+Smooth Sand|L1067|approx|North tip of Belpoint (another guide says a sandbar off Capri's west coast)|0,-0.01
+Swamp|L2783|approx|Wooden dock by a lookout tower, middle of Buckskin Swamp|0,-0.008
+Worn Stone|L5272|approx|Emerald River bank at Camp Moonflower|0.002,0
+Water Wheel|L3640|near|By the waterwheel of the ruined Lawton Co. Paper Mill|0,0
+Waterfall|L5222|approx|North-west of Lake Tallaloko, overlooking a waterfall|0,0

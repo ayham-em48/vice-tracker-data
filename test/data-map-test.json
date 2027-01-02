@@ -1,6 +1,6 @@
 {
   "$schema": "./data.schema.json",
-  "version": 5.1,
+  "version": 5.2,
   "updatedAt": "2027-01-02",
   "update": {
     "latestVersion": "1.1.0",
@@ -2192,175 +2192,1950 @@
           "name": "Vice City Flamingos cards",
           "description": "Card set · 24 cards. Full set unlocks the Bubblegum Filter cheat.",
           "character": "Any",
-          "count": 24
+          "count": 24,
+          "pins": [
+            {
+              "x": 0.66141,
+              "y": 0.4043,
+              "label": "Angel Cienfuegos (Silver) · filing cabinet, garage of white house with Cellerica flag, Grace Ave"
+            },
+            {
+              "x": 0.45212,
+              "y": 0.44288,
+              "label": "Elias Delgado (Light Blue) · railing of small hut at end of bridge over Emerald River"
+            },
+            {
+              "x": 0.42033,
+              "y": 0.69093,
+              "label": "Elias Delgado (Silver) · workbench, garage next to JD's Fabrication, Beaumont Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.66624,
+              "y": 0.62459,
+              "label": "Harold Toye (Light Blue) · under folding chair behind Open Door Immigration Services, SW 8th St"
+            },
+            {
+              "x": 0.38106,
+              "y": 0.20939,
+              "label": "Harold Toye (Silver) · by rocking chair under flag, wooden house on SR-45 (somewhere on this street)"
+            },
+            {
+              "x": 0.29977,
+              "y": 0.34435,
+              "label": "Julian Cruz (Bronze) · bookshelf, red-and-white mobile home off Gellhorn Ave (break in) (somewhere on this street)"
+            },
+            {
+              "x": 0.42301,
+              "y": 0.69985,
+              "label": "Julian Cruz (Silver) · top-floor left balcony behind shop building, Sweetbay Rd (somewhere on this street)"
+            },
+            {
+              "x": 0.32269,
+              "y": 0.36353,
+              "label": "Sammy Woodsworth · garage of white house, Glenwood Ave (door) (somewhere on this street)"
+            },
+            {
+              "x": 0.28809,
+              "y": 0.52582,
+              "label": "Ulysses Whitlock (Bronze) · storeroom between Nola and Oscar's Seafood, Beacon Cir (somewhere on this street)"
+            },
+            {
+              "x": 0.69482,
+              "y": 0.59606,
+              "label": "Ulysses Whitlock (Silver) · roof of Penny Haus, top of spiral stairs"
+            }
+          ]
         },
         {
           "id": "g6-col-002",
           "name": "Vice City Narcos cards",
           "description": "Card set · 24 cards.",
           "character": "Any",
-          "count": 24
+          "count": 24,
+          "pins": [
+            {
+              "x": 0.7446,
+              "y": 0.34543,
+              "label": "Andre Stevenson · under mannequin display outside Baller World, outdoor mall"
+            },
+            {
+              "x": 0.32421,
+              "y": 0.35378,
+              "label": "Beck R. Heffer (Orange) · corkboard, Powell's Construction & Lumber Supply, I-404 (somewhere on this street)"
+            },
+            {
+              "x": 0.57564,
+              "y": 0.70486,
+              "label": "Beck R. Heffer (Silver) · ledge in tower arch above Te Invito, Palmetto Ave & Cicada Ave"
+            },
+            {
+              "x": 0.69709,
+              "y": 0.54176,
+              "label": "Beck R. Heffer (Teal) · west end of bench, Courthouse train station"
+            },
+            {
+              "x": 0.39047,
+              "y": 0.37082,
+              "label": "Bryson Powers · washing machine, Starlet Motel laundry"
+            },
+            {
+              "x": 0.72562,
+              "y": 0.51484,
+              "label": "Christoph Schulz · staff room behind fitting rooms of Eris, Sahara Arena"
+            },
+            {
+              "x": 0.72562,
+              "y": 0.51484,
+              "label": "Dylan Ezequiel Mack Jr. (Bronze) · base of basketball hoop sculpture, Sahara Arena"
+            },
+            {
+              "x": 0.87033,
+              "y": 0.45308,
+              "label": "Dylan Ezequiel Mack Jr. (Gold) · in a book by electrical box, top roof of Amphitrite Apartments"
+            },
+            {
+              "x": 0.30658,
+              "y": 0.54309,
+              "label": "Dylan Ezequiel Mack Jr. (Silver) · TV stand in fumigation house behind Capri Classic mod shop"
+            },
+            {
+              "x": 0.32323,
+              "y": 0.34139,
+              "label": "Kyle Lewicki (Silver) · top seat, southern bleachers at courts off Washburn Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.72172,
+              "y": 0.46496,
+              "label": "Kyle Lewicki (Teal) · purple bench by showers, Dynamix Fitness gym"
+            },
+            {
+              "x": 0.44328,
+              "y": 0.69378,
+              "label": "Leroy Rook (Bronze) · safe in upstairs office, Royal Bay Marina, code 0135"
+            },
+            {
+              "x": 0.66145,
+              "y": 0.40652,
+              "label": "Leroy Rook (Gold) · safe in bedroom closet, big cream house, Harmony Dr (somewhere on this street)"
+            },
+            {
+              "x": 0.83473,
+              "y": 0.49273,
+              "label": "Nicky McVee (Gold) · by red gym bag under middle hoop, Beach Rose Apartments roof court"
+            },
+            {
+              "x": 0.41593,
+              "y": 0.7014,
+              "label": "Nicky McVee (Silver) · side of fridge, blue house, Seabell Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.84572,
+              "y": 0.43876,
+              "label": "Otis Adams (Orange) · upstairs balcony railing, pink apartments, Bonita Ct (somewhere on this street)"
+            },
+            {
+              "x": 0.68884,
+              "y": 0.54158,
+              "label": "Otis Adams (Silver) · Locker 13, storeroom of CBA Independent construction site"
+            },
+            {
+              "x": 0.60362,
+              "y": 0.55908,
+              "label": "Otis Adams (Teal) · black chair against wall, central terminal, Vice City International Airport (approximate)"
+            }
+          ]
         },
         {
           "id": "g6-col-003",
           "name": "Vice City Manatees cards",
           "description": "Card set · 24 cards.",
           "character": "Any",
-          "count": 24
+          "count": 24,
+          "pins": [
+            {
+              "x": 0.74299,
+              "y": 0.61704,
+              "label": "Dominic Brizzolato (Gold) · under turtle sign, shark-mouth room, Vice City Oceanarium"
+            },
+            {
+              "x": 0.66274,
+              "y": 0.7525,
+              "label": "Georgie Macklerath (Bronze) · upper patio of house on dock mid-bay (approximate)"
+            },
+            {
+              "x": 0.32188,
+              "y": 0.54648,
+              "label": "Gouwan Marcus · top of water tank by railing, next to Capri City Jackals stadium"
+            },
+            {
+              "x": 0.65354,
+              "y": 0.48503,
+              "label": "Jacob Schneeman · SW corner of parking garage roof, next to Fleeca Field"
+            },
+            {
+              "x": 0.67559,
+              "y": 0.59899,
+              "label": "Tusi Taufua (Pink) · bookshelf by kitchenette opposite gym, Grand Majestic Aparthotel"
+            },
+            {
+              "x": 0.38106,
+              "y": 0.20939,
+              "label": "Tusi Taufua (Green) · second shelf from bottom under overhang, old house on SR-45 (somewhere on this street)"
+            }
+          ]
         },
         {
           "id": "g6-col-004",
           "name": "Vice City Club De Fútbol cards",
           "description": "Card set · 30 cards.",
           "character": "Any",
-          "count": 30
+          "count": 30,
+          "pins": [
+            {
+              "x": 0.72487,
+              "y": 0.53096,
+              "label": "Anne Florence (Pink) · water taxi kiosk, Shoreline Market"
+            },
+            {
+              "x": 0.69172,
+              "y": 0.56366,
+              "label": "Anne Florence (Teal) · bench in women's locker room, Zenith gym"
+            },
+            {
+              "x": 0.70817,
+              "y": 0.5713,
+              "label": "Badge (Bronze) · rooftop football pitch, The Place"
+            },
+            {
+              "x": 0.85175,
+              "y": 0.51893,
+              "label": "Emma Croydon (Pink) · bench behind Venus Fitness, Indigo St"
+            },
+            {
+              "x": 0.70709,
+              "y": 0.54479,
+              "label": "Emma Croydon (Gold) · Badger building roof, NW 6th St, door under big white sphere"
+            },
+            {
+              "x": 0.5962,
+              "y": 0.78764,
+              "label": "Lupin Juarez · TV stand, red-and-grey mobile home opposite Rusty Anchor"
+            },
+            {
+              "x": 0.84359,
+              "y": 0.43243,
+              "label": "Oskar Wolff (Silver) · steps to ground-floor patio, the Hadley, Oleander Blvd (somewhere on this street)"
+            },
+            {
+              "x": 0.72749,
+              "y": 0.42891,
+              "label": "Renata Vasquez (Pink) · grassy roof above Vangelico, NE 19th St"
+            }
+          ]
         },
         {
           "id": "g6-col-005",
           "name": "Liberty City Swingers cards",
           "description": "Card set · 24 cards.",
           "character": "Any",
-          "count": 24
+          "count": 24,
+          "pins": [
+            {
+              "x": 0.2853,
+              "y": 0.5152,
+              "label": "Blake Balls (Silver) · cabinet in garage, pink house, Clovis Way (somewhere on this street)"
+            },
+            {
+              "x": 0.58595,
+              "y": 0.76807,
+              "label": "Christian Delgado · stack of lockers by the docks (approximate)"
+            },
+            {
+              "x": 0.68895,
+              "y": 0.53199,
+              "label": "Christian Freeman (Deep Red) · end of bench, south side of Vice Civic Center station"
+            },
+            {
+              "x": 0.40359,
+              "y": 0.70318,
+              "label": "Christian Freeman (Navy Blue) · ledge under privacy wall behind blue flats, Longship Dr (somewhere on this street)"
+            },
+            {
+              "x": 0.32628,
+              "y": 0.34756,
+              "label": "Christian Freeman (Silver) · top catwalk, Gellhorn Drive-In sign, I-404 & Gellhorn Ave"
+            },
+            {
+              "x": 0.59022,
+              "y": 0.69227,
+              "label": "Duke King (Navy Blue) · electrical box on roof of Pollo Diablo, Palmetto Ave"
+            },
+            {
+              "x": 0.41593,
+              "y": 0.7014,
+              "label": "Garth Buxton · under porch chair, red-and-white waterfront mobile home, Seabell Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.70042,
+              "y": 0.54128,
+              "label": "Juan Carlos Garcia · next to bench at North Vice Ave bus stop (somewhere on this street)"
+            },
+            {
+              "x": 0.87225,
+              "y": 0.51774,
+              "label": "Lalo Velasco (Silver) · half wall, upstairs hallway, Atlantis Hotel, Shore Dr"
+            },
+            {
+              "x": 0.84745,
+              "y": 0.43723,
+              "label": "Mario Rugama (Deep Red) · under chair by roof door, behind Sole Bros Discount Footwear, Vineyard Dr (somewhere on this street)"
+            },
+            {
+              "x": 0.65311,
+              "y": 0.23166,
+              "label": "Mario Rugama (Silver) · bench, north side of Xero gas station, US-628 (somewhere on this street)"
+            },
+            {
+              "x": 0.56653,
+              "y": 0.49913,
+              "label": "Ricardo Zamudio · wooden table, east end of Tisha-Wocka Flea Market"
+            },
+            {
+              "x": 0.87109,
+              "y": 0.50896,
+              "label": "Steven Kendricks · windowsill, top lookout tower, Wheeler Apartments, Atlantic Ave"
+            }
+          ]
         },
         {
           "id": "g6-col-006",
           "name": "Liberty City Penetrators cards",
           "description": "Card set · 24 cards.",
           "character": "Any",
-          "count": 24
+          "count": 24,
+          "pins": [
+            {
+              "x": 0.57391,
+              "y": 0.695,
+              "label": "Alexander Avain (Navy Blue) · staff room, back of LTD gas station, Cicada Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.70184,
+              "y": 0.4788,
+              "label": "Alexander Avain (Silver) · closet, apt 204, Mirimar Dr (somewhere on this street)"
+            },
+            {
+              "x": 0.67817,
+              "y": 0.58501,
+              "label": "Asher Rodriguez · top deck of parking garage under Vice Seven Condominiums"
+            },
+            {
+              "x": 0.86221,
+              "y": 0.50173,
+              "label": "Demario Richardson (Silver) · under folding chair by roof door, big commercial building, Thompson Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.21064,
+              "y": 0.79472,
+              "label": "Noah Marcus (Gold) · under blue chair atop lone tower, south island west coast (approximate)"
+            },
+            {
+              "x": 0.72959,
+              "y": 0.57472,
+              "label": "Noah Marcus (Silver) · table under gazebo by roundabout into Lotus Two, Bayside Dr"
+            },
+            {
+              "x": 0.2853,
+              "y": 0.5152,
+              "label": "Remy Herbert (Navy Blue) · counter in home-gym garage, tan villa on Clovis Way (somewhere on this street)"
+            },
+            {
+              "x": 0.67,
+              "y": 0.52638,
+              "label": "Remy Herbert (Silver) · table by gaming setup, El Lado Soleado Condominiums"
+            },
+            {
+              "x": 0.8144,
+              "y": 0.43628,
+              "label": "Rion Yapa (Navy Blue) · under blue chair, back of Hawthorne Wing, St. Vitus Medical Center"
+            },
+            {
+              "x": 0.6331,
+              "y": 0.63996,
+              "label": "Taylor Blanc · desk in back office of Xero gas station, SW 3rd Ave"
+            }
+          ]
         },
         {
           "id": "g6-col-007",
           "name": "Liberty City Wrath cards",
           "description": "Card set · 24 cards.",
           "character": "Any",
-          "count": 24
+          "count": 24,
+          "pins": [
+            {
+              "x": 0.70184,
+              "y": 0.4788,
+              "label": "Alvin Orlowski · bookshelf at door of apt 16, yellow block off Mirimar Dr (somewhere on this street)"
+            },
+            {
+              "x": 0.83925,
+              "y": 0.45247,
+              "label": "Anthony Poke II (Deep Red) · corkboard, staff corridor, third floor of Ajax Gym"
+            },
+            {
+              "x": 0.32188,
+              "y": 0.54648,
+              "label": "Christian Yee (Silver) · top row, east bleachers, Jackals football field"
+            },
+            {
+              "x": 0.63599,
+              "y": 0.63403,
+              "label": "James Bowery (Deep Red) · under park bench, north-west side of pond off El Joven Blvd (somewhere on this street)"
+            },
+            {
+              "x": 0.481,
+              "y": 0.21006,
+              "label": "Robbie Stine (Silver) · desk in office up ladder above Stone Hills Sawmill"
+            },
+            {
+              "x": 0.6559,
+              "y": 0.56912,
+              "label": "Tayson Briggs · Partytown USA upstairs patio, stone wall at edge"
+            },
+            {
+              "x": 0.38106,
+              "y": 0.20939,
+              "label": "Thien Trinh (Bronze) · against nameless gravestone in front of run-down church, Grayson Assembly"
+            },
+            {
+              "x": 0.39765,
+              "y": 0.69775,
+              "label": "Thien Trinh (Gold) · glass ledge atop tallest tower of Bitehouse restaurant"
+            }
+          ]
         },
         {
           "id": "g6-col-008",
           "name": "Los Santos Corkers cards",
           "description": "Card set · 24 cards. One card at the Starlet Motel may be missable after Chapter 2.",
           "character": "Any",
-          "count": 24
+          "count": 24,
+          "pins": [
+            {
+              "x": 0.60362,
+              "y": 0.55908,
+              "label": "Anthony Herndon (Silver) · under folder, room behind Lost & Found, Vice City International Airport (approximate)"
+            },
+            {
+              "x": 0.65824,
+              "y": 0.61378,
+              "label": "Aoi Watanabe · railing of top tower, Aurora Theaters, over mall"
+            },
+            {
+              "x": 0.57423,
+              "y": 0.69333,
+              "label": "Jesus De Fuente · end of upstairs balcony railing, big yellow block, Galerina St (somewhere on this street)"
+            },
+            {
+              "x": 0.55774,
+              "y": 0.15278,
+              "label": "Miguel Ayala · stone railing, patio of Moreau Pass State Park ranger station"
+            },
+            {
+              "x": 0.41593,
+              "y": 0.7014,
+              "label": "Samuel Buono (Navy Blue) · porch bench beside gnome, wooden house, Seabell Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.48221,
+              "y": 0.65287,
+              "label": "Samuel Buono (Silver) · electrical box atop radio tower by Sheriff's Office, US-82"
+            }
+          ]
         },
         {
           "id": "g6-col-009",
           "name": "Los Santos Panic cards",
           "description": "Card set · 24 cards.",
           "character": "Any",
-          "count": 24
+          "count": 24,
+          "pins": [
+            {
+              "x": 0.54833,
+              "y": 0.33012,
+              "label": "Carl Camp · top seat, north bleachers behind Colonel Crystal Recreation Center"
+            },
+            {
+              "x": 0.86563,
+              "y": 0.50669,
+              "label": "Damarion Carter (Purple) · upstairs balcony railing, yellow-and-teal block, Grape St (somewhere on this street)"
+            },
+            {
+              "x": 0.70271,
+              "y": 0.59828,
+              "label": "Lloyd Robinson · desk in bridge control tower, Catalan Blvd bridge (somewhere on this street)"
+            },
+            {
+              "x": 0.61296,
+              "y": 0.80859,
+              "label": "Marquise Bernard · on barrel by Island Dreams Boat Charters, end of dock"
+            },
+            {
+              "x": 0.41593,
+              "y": 0.7014,
+              "label": "Nikkander Orlov (Silver) · second shelf from bottom under overhang, green house, Seabell Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.56157,
+              "y": 0.32096,
+              "label": "Quinton Allen (Silver) · safe at back of room 115, Big Day Motel, US-35, code 4242"
+            },
+            {
+              "x": 0.59357,
+              "y": 0.79988,
+              "label": "Santiago Lopez · bedside table, yellow-and-white mobile home, Peach Palm Dr (somewhere on this street)"
+            },
+            {
+              "x": 0.67895,
+              "y": 0.47237,
+              "label": "Terrance Ericks (Bronze) · back shelf of lock-up behind Tropical Thrift, Del Rio Blvd"
+            }
+          ]
         },
         {
           "id": "g6-col-010",
           "name": "Los Santos Pounders cards",
           "description": "Card set · 24 cards.",
           "character": "Any",
-          "count": 24
+          "count": 24,
+          "pins": [
+            {
+              "x": 0.29977,
+              "y": 0.34435,
+              "label": "Bingo Johnson · side of fridge, green-and-white mobile home, off Gellhorn Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.57422,
+              "y": 0.7212,
+              "label": "Dravy Mease (Deep Red) · front patio railing of Skeeter's bar, Aminita Rd"
+            },
+            {
+              "x": 0.42117,
+              "y": 0.67395,
+              "label": "Granian Beach · bedroom floor, white hoarder house, Kingston Rd (somewhere on this street)"
+            },
+            {
+              "x": 0.70427,
+              "y": 0.58073,
+              "label": "Randolph Topolski (Gold) · in magazine by roof door of Fenestra Plaza, under helipad"
+            },
+            {
+              "x": 0.3597,
+              "y": 0.28559,
+              "label": "Randolph Topolski (Silver) · crate next to old TV, back room of Farmer Scrumpy's Red Apple Orchard"
+            },
+            {
+              "x": 0.67851,
+              "y": 0.58421,
+              "label": "Sione Apa (Deep Red) · locker room bench, Vice Seven Condominiums gym"
+            },
+            {
+              "x": 0.66695,
+              "y": 0.49033,
+              "label": "Sione Apa (Silver) · back room of apt 23, top floor, Rialto Cswy (somewhere on this street)"
+            },
+            {
+              "x": 0.37028,
+              "y": 0.21152,
+              "label": "Sione Apa (Yellow) · in magazine by side door, deck of Stick's Bar, SR-45"
+            }
+          ]
         },
         {
           "id": "g6-col-011",
           "name": "Backyard Wrestling cards",
           "description": "Card set · 12 cards.",
           "character": "Any",
-          "count": 12
+          "count": 12,
+          "pins": [
+            {
+              "x": 0.56511,
+              "y": 0.71054,
+              "label": "Chico Bonez · backyard wrestling ring behind white-and-green house, Grisette Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.55923,
+              "y": 0.24331,
+              "label": "Chrissy Deangelo · porch of Boulder Cabin"
+            },
+            {
+              "x": 0.64701,
+              "y": 0.49427,
+              "label": "Katie K · roof ledge over entrance of Harper Simmons Legal Services"
+            }
+          ]
         },
         {
           "id": "g6-col-012",
           "name": "America's Next Top Hooker cards",
           "description": "Card set · 24 cards.",
           "character": "Any",
-          "count": 24
+          "count": 24,
+          "pins": [
+            {
+              "x": 0.13294,
+              "y": 0.38353,
+              "label": "Angel (Bronze) · ledge in front of Blue Shell Oyster Farms kiosk, northern island (approximate)"
+            },
+            {
+              "x": 0.83736,
+              "y": 0.50864,
+              "label": "Bambi · top of stairs in alley behind Ciao Mangione!, Harborside Ave"
+            },
+            {
+              "x": 0.21064,
+              "y": 0.79472,
+              "label": "Beverly (Gold) · in sand by lone chair, small northern island (approximate)"
+            },
+            {
+              "x": 0.86725,
+              "y": 0.45339,
+              "label": "Boris (Bronze) · dirty mattress, staff room of the 247 and Xero, Atlantic Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.68602,
+              "y": 0.59568,
+              "label": "Diego · magazine, ground floor of bridge control tower, South Vice Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.43107,
+              "y": 0.27592,
+              "label": "Drake (Bronze) · men's toilets, Three Needles Recreational Area"
+            },
+            {
+              "x": 0.86858,
+              "y": 0.50253,
+              "label": "Kalvyn · lower middle roof of Harmony Plaza, Atlantic Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.53396,
+              "y": 0.33362,
+              "label": "Sapphire (Bronze) · basement bedroom of big red farmhouse, Sycamore Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.66943,
+              "y": 0.58082,
+              "label": "Skyla · under pink chair at reception, Velvet Palm Executive Motel, SW 4th Ave"
+            }
+          ]
         },
         {
           "id": "g6-col-013",
           "name": "Delights Dancers cards",
           "description": "Card set · 18 cards. One card at the Starlet Motel may be missable after Chapter 2.",
           "character": "Any",
-          "count": 18
+          "count": 18,
+          "pins": [
+            {
+              "x": 0.42117,
+              "y": 0.67395,
+              "label": "Chip · on toilet, riverside house off Kingston Rd, north island (somewhere on this street)"
+            },
+            {
+              "x": 0.55482,
+              "y": 0.2158,
+              "label": "Cleo · big battery in supply closet of small building, south end (approximate)"
+            },
+            {
+              "x": 0.7046,
+              "y": 0.54492,
+              "label": "Crystal · under chair on stone balcony, alley off East Royale St (somewhere on this street)"
+            },
+            {
+              "x": 0.66553,
+              "y": 0.53848,
+              "label": "Kandi · on toilet, first upstairs flat above Farmacia Tu Salud"
+            },
+            {
+              "x": 0.59022,
+              "y": 0.69227,
+              "label": "Nicole · bedside table, upstairs flat on Formosa Ave (door) (somewhere on this street)"
+            },
+            {
+              "x": 0.57045,
+              "y": 0.82396,
+              "label": "Thelma · desk in control room atop tower by Badger warehouse, Badger R&D Tower"
+            }
+          ]
         },
         {
           "id": "g6-col-014",
           "name": "Jack of Hearts Dancers cards",
           "description": "Card set · 36 cards.",
           "character": "Any",
-          "count": 36
+          "count": 36,
+          "pins": [
+            {
+              "x": 0.50669,
+              "y": 0.15421,
+              "label": "Brianna Blue (Pink) · magazine under chair, wrecked cabin off Rockledge Rd (somewhere on this street)"
+            },
+            {
+              "x": 0.85442,
+              "y": 0.52355,
+              "label": "Christel (Purple) · under chair above lifts on roof of Sixth & Harper"
+            },
+            {
+              "x": 0.66135,
+              "y": 0.48639,
+              "label": "Jemila (Deep Red) · upper balcony railing above Lisette's Food Store"
+            },
+            {
+              "x": 0.87026,
+              "y": 0.49091,
+              "label": "Jemila (Purple) · under electrical box, room up stairs behind Fairbanks Pharmacy"
+            },
+            {
+              "x": 0.29977,
+              "y": 0.34435,
+              "label": "Kelly (Deep Red) · bottom dresser drawer, red-and-white mobile home off Gellhorn Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.65163,
+              "y": 0.41645,
+              "label": "Kelly (Pink) · floor of staff bathroom, Xero on Caledonia Blvd"
+            },
+            {
+              "x": 0.32628,
+              "y": 0.34756,
+              "label": "Lexi Campbell (Gold) · safe in storeroom of side building, abandoned Gellhorn Drive-In"
+            },
+            {
+              "x": 0.39608,
+              "y": 0.14986,
+              "label": "MonaLi$a (Silver) · top deck of rusted beached freighter, Wreck of the Meerwunder"
+            },
+            {
+              "x": 0.32168,
+              "y": 0.51351,
+              "label": "Pricilla Pace (Gold) · top of tower behind Leonida Brewing Co warehouse"
+            },
+            {
+              "x": 0.71929,
+              "y": 0.47681,
+              "label": "Vanessa (Gold) · safe in back room of Uncle Jack's Liquor, code 7869"
+            }
+          ]
         },
         {
           "id": "g6-col-015",
           "name": "Nine1Nine Dancers cards",
           "description": "Card set · 36 cards.",
           "character": "Any",
-          "count": 36
+          "count": 36,
+          "pins": [
+            {
+              "x": 0.5962,
+              "y": 0.78764,
+              "label": "Aimie (Pink) · toilet in men's room of Rusty Anchor bar"
+            },
+            {
+              "x": 0.30674,
+              "y": 0.53587,
+              "label": "Aimie (Purple) · outdoor bed, back balcony of colourful house, Vela Rota Dr (somewhere on this street)"
+            },
+            {
+              "x": 0.33907,
+              "y": 0.40686,
+              "label": "Braelynn (Pink) · under bong on ledge behind Xero sign along track, Gellhorn International Raceway"
+            },
+            {
+              "x": 0.42588,
+              "y": 0.60311,
+              "label": "Clarissa (Gold) · upper roof of Leonida Industrial Services, Breakwater Quarry"
+            },
+            {
+              "x": 0.67526,
+              "y": 0.22978,
+              "label": "Georgia (Deep Red) · under lawn chair at door of white mobile home, Forest Mill Rd (somewhere on this street)"
+            },
+            {
+              "x": 0.64672,
+              "y": 0.46422,
+              "label": "Jesenia (Bronze) · under lawn chair atop tank AC-2C, Water Analysis lot, SR-120"
+            },
+            {
+              "x": 0.26012,
+              "y": 0.38165,
+              "label": "Julia (Bronze) · next to magazine in shack by airport control tower, Wild Hog Airfield"
+            },
+            {
+              "x": 0.85066,
+              "y": 0.51172,
+              "label": "Julia (Gold) · between two magazines by bed, roof courtyard of Ocean Beach Apartments"
+            },
+            {
+              "x": 0.66695,
+              "y": 0.49033,
+              "label": "Lenora (Pink) · table by moving box, apt 21 top floor, Rialto Cswy (somewhere on this street)"
+            },
+            {
+              "x": 0.66376,
+              "y": 0.55643,
+              "label": "Louise (Bronze) · edge of top roof of abandoned building over courtyard, Westbrook Dr (somewhere on this street)"
+            },
+            {
+              "x": 0.58374,
+              "y": 0.51822,
+              "label": "Louise (Gold) · parapet of north tower over Merlin's Palace Casino"
+            },
+            {
+              "x": 0.7013,
+              "y": 0.48054,
+              "label": "Meghan (Bronze) · upper storeroom next to Vice City Pawn"
+            }
+          ]
         },
         {
           "id": "g6-col-016",
           "name": "The Legends of Ratface cards",
           "description": "Card set · 36 cards.",
           "character": "Any",
-          "count": 36
+          "count": 36,
+          "pins": [
+            {
+              "x": 0.67895,
+              "y": 0.48103,
+              "label": "Captain Krueks (Blue) · north-east corner of roof ledge, abandoned parking garage, Del Rio Blvd (somewhere on this street)"
+            },
+            {
+              "x": 0.66274,
+              "y": 0.7525,
+              "label": "Captain Krueks (Maroon) · soap dispenser in women's toilets near boat launch (approximate)"
+            },
+            {
+              "x": 0.70284,
+              "y": 0.50493,
+              "label": "Death of Swallow (Purple) · cabinet at top of back stairs, abandoned Marbelle Hotel"
+            },
+            {
+              "x": 0.53393,
+              "y": 0.34265,
+              "label": "Disastrous Duo (Blue) · ledge by orb on lander atop Spaceship House, Cedar St"
+            },
+            {
+              "x": 0.42117,
+              "y": 0.67395,
+              "label": "iFred (Maroon) · windowsill of rabbit castle behind house with Unidentified Animal Pen, Kingston Rd"
+            },
+            {
+              "x": 0.59022,
+              "y": 0.69227,
+              "label": "Illuminaughty (Blue) · side of fridge, upstairs flat, westernmost red block, Formosa Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.50846,
+              "y": 0.66949,
+              "label": "Ratface (Blue) · ledge behind feed machine by python pen, Marshland Animal Park"
+            },
+            {
+              "x": 0.29977,
+              "y": 0.34435,
+              "label": "Swallow (Purple) · cassette display shelf, red mobile home by river off Gellhorn Ave (somewhere on this street)"
+            },
+            {
+              "x": 0.30674,
+              "y": 0.53587,
+              "label": "The Ratster (Blue) · microwave in staff room of LTD, Vela Rota Dr (somewhere on this street)"
+            },
+            {
+              "x": 0.67427,
+              "y": 0.57931,
+              "label": "Todd (Blue) · stool in maintenance closet of Xero, Bayside Dr"
+            },
+            {
+              "x": 0.55319,
+              "y": 0.84136,
+              "label": "Wokester (Blue) · end of white bench beside Wonder Whale souvenir shop"
+            },
+            {
+              "x": 0.68998,
+              "y": 0.45443,
+              "label": "Wokester (Purple) · under shelf on pallet, storeroom behind Ruth & Tamar's Market"
+            }
+          ]
         },
         {
           "id": "g6-col-017",
           "name": "Right Wing: America's Hero cards",
           "description": "Card set · 36 cards.",
           "character": "Any",
-          "count": 36
+          "count": 36,
+          "pins": [
+            {
+              "x": 0.37474,
+              "y": 0.20955,
+              "label": "Flamer (Red) · bookcase, upstairs balcony, Williams Guest House"
+            },
+            {
+              "x": 0.47437,
+              "y": 0.68332,
+              "label": "Flamer (White) · corkboard under awning by toilets, Paradise RV Park"
+            },
+            {
+              "x": 0.56917,
+              "y": 0.33895,
+              "label": "Flamer & Right Wing (Blue) · table in back office of Xero Food Mart"
+            },
+            {
+              "x": 0.5837,
+              "y": 0.33564,
+              "label": "Great Uncle Sam (White) · railing left of entrance, Anakala Sam's tiki bar"
+            },
+            {
+              "x": 0.4811,
+              "y": 0.43542,
+              "label": "Great Uncle Sam & President Blunt (Red) · men's toilets behind Emerald Springs Country Store"
+            },
+            {
+              "x": 0.32421,
+              "y": 0.35378,
+              "label": "President Blunt (Red) · tall billboard among trees, east side of I-404 opposite Moses (somewhere on this street)"
+            },
+            {
+              "x": 0.53639,
+              "y": 0.20441,
+              "label": "Right Wing (White) · notice board above patio of Redshaw's Gas & General Store"
+            },
+            {
+              "x": 0.41476,
+              "y": 0.69355,
+              "label": "Right Wing vs Left Wing (Blue) · on barrel, back patio of abandoned Beachie's bar"
+            },
+            {
+              "x": 0.31294,
+              "y": 0.38369,
+              "label": "Right Wing vs Left Wing (Red) · seat of rusty bumper car, abandoned theme park, Gellhorn Fun Fair"
+            },
+            {
+              "x": 0.54859,
+              "y": 0.31532,
+              "label": "Right Wing's Truck (Blue) · dugout under HALT banner, Ambrosia Raceway"
+            },
+            {
+              "x": 0.69499,
+              "y": 0.50534,
+              "label": "The Educated Woman (Blue) · desk next to laptop, staff office of Globe Oil"
+            },
+            {
+              "x": 0.56653,
+              "y": 0.49913,
+              "label": "They (Red) · billboard catwalk over Tisha-Wocka Flea Market"
+            }
+          ]
         },
         {
           "id": "g6-col-018",
           "name": "Ed Comics Universe cards",
           "description": "Card set · 36 cards.",
           "character": "Any",
-          "count": 36
+          "count": 36,
+          "pins": [
+            {
+              "x": 0.71421,
+              "y": 0.47812,
+              "label": "Diagnosis (Light Blue) · kitchen counter, mobile home under I-97 bridge toward Bayside"
+            },
+            {
+              "x": 0.5594,
+              "y": 0.69975,
+              "label": "Funny Bones (Pink) · floor of staff bathroom, Globe Oil"
+            },
+            {
+              "x": 0.52855,
+              "y": 0.67735,
+              "label": "General Surgeon (Orange) · office of Leonida Truck Stop, Palmetto Ave"
+            },
+            {
+              "x": 0.70616,
+              "y": 0.51371,
+              "label": "MR.I (Orange) · roof ledge behind chair, the Snakepit, NE 1st Ave & NE 6th St"
+            },
+            {
+              "x": 0.5766,
+              "y": 0.69981,
+              "label": "Ratface (Silver) · roof behind half wall over Town Hall entrance"
+            },
+            {
+              "x": 0.58224,
+              "y": 0.83441,
+              "label": "Right Wing (Bronze) · board under giant cup sculpture above the 247, Sunbelt Hwy (somewhere on this street)"
+            },
+            {
+              "x": 0.66291,
+              "y": 0.61931,
+              "label": "Right Wing (Silver) · alley left of Totemica, past red ladder, crate by green door"
+            },
+            {
+              "x": 0.31154,
+              "y": 0.35606,
+              "label": "Side Effect (Light Blue) · dresser in bedroom of red trailer off Crescent Ct (somewhere on this street)"
+            },
+            {
+              "x": 0.65935,
+              "y": 0.48924,
+              "label": "Side Effect (Orange) · staff bathroom of Xero, Northbrook Dr"
+            }
+          ]
         },
         {
           "id": "g6-col-019",
           "name": "Cocaine Flamingos: destroy 100",
           "description": "100 of 125 count for 100%. 50 unlock the Inflatable Flamingo cheat.",
           "character": "Any",
-          "count": 100
+          "count": 100,
+          "pins": [
+            {
+              "x": 0.21062,
+              "y": 0.86074,
+              "label": "Flamingo 1 · building D-207 NE of the Abandoned Radome Station"
+            },
+            {
+              "x": 0.35448,
+              "y": 0.83047,
+              "label": "Flamingo 2 · front of the shack at the Beach Party Site"
+            },
+            {
+              "x": 0.55319,
+              "y": 0.84136,
+              "label": "Flamingo 6 · front of the animal-figure house south of The Wonder Whale"
+            },
+            {
+              "x": 0.5682,
+              "y": 0.8279,
+              "label": "Flamingo 8 · birdbath west of Nifty Threads Island Wear"
+            },
+            {
+              "x": 0.60231,
+              "y": 0.81115,
+              "label": "Flamingo 9 · front of the house south of Key Lento Kahuna"
+            },
+            {
+              "x": 0.5962,
+              "y": 0.78764,
+              "label": "Flamingo 10 · roadside east of The Rusty Anchor"
+            },
+            {
+              "x": 0.66274,
+              "y": 0.7525,
+              "label": "Flamingo 11 · swamp at the south tip among real flamingos (approximate)"
+            },
+            {
+              "x": 0.51535,
+              "y": 0.76467,
+              "label": "Flamingo 12 · west of burnt-out buildings SW of Cottonmouth Lake (approximate)"
+            },
+            {
+              "x": 0.50218,
+              "y": 0.70811,
+              "label": "Flamingo 13 · in the water among plastic flamingos, north Gullet Marsh (approximate)"
+            },
+            {
+              "x": 0.50218,
+              "y": 0.70811,
+              "label": "Flamingo 14 · in a box among plastic flamingos, north Gullet Marsh (approximate)"
+            },
+            {
+              "x": 0.42117,
+              "y": 0.67395,
+              "label": "Flamingo 19 · off Kingston Rd, plants under a palm by a bench (somewhere on this street)"
+            },
+            {
+              "x": 0.30591,
+              "y": 0.53443,
+              "label": "Flamingo 22 · front yard of the Halloween House (approximate)"
+            },
+            {
+              "x": 0.27285,
+              "y": 0.53393,
+              "label": "Flamingo 23 · La Costa hotel lawn SW of Hair by Clair (right one of three)"
+            },
+            {
+              "x": 0.2176,
+              "y": 0.5604,
+              "label": "Flamingo 31 · top balcony of Belpoint Lighthouse (approximate)"
+            },
+            {
+              "x": 0.7457,
+              "y": 0.62002,
+              "label": "Flamingo 48 · east end of the green souvenir cart by the flamingo pond (approximate)"
+            },
+            {
+              "x": 0.7457,
+              "y": 0.62002,
+              "label": "Flamingo 49 · west end of the same cart (approximate)"
+            },
+            {
+              "x": 0.66671,
+              "y": 0.50336,
+              "label": "Flamingo 63 · back corridor of Dorado Pawn Shop"
+            },
+            {
+              "x": 0.84778,
+              "y": 0.43708,
+              "label": "Flamingo 76 · behind a bush, Washington Island, SE of Pay 'n' Spray"
+            },
+            {
+              "x": 0.61499,
+              "y": 0.31117,
+              "label": "Flamingo 104 · by an upturned boat on a small island in Lake Leonida (approximate)"
+            },
+            {
+              "x": 0.78974,
+              "y": 0.23492,
+              "label": "Flamingo 107 · rocky hole by the water S of the north lighthouse (approximate)"
+            },
+            {
+              "x": 0.78974,
+              "y": 0.23492,
+              "label": "Flamingo 108 · next rocky hole, slightly further north (approximate)"
+            },
+            {
+              "x": 0.39608,
+              "y": 0.14986,
+              "label": "Flamingo 118 · east side of the wreck by the long metal arm (approximate)"
+            },
+            {
+              "x": 0.39608,
+              "y": 0.14986,
+              "label": "Flamingo 119 · on a container just west of the wreck (approximate)"
+            },
+            {
+              "x": 0.39608,
+              "y": 0.14986,
+              "label": "Flamingo 120 · between two containers half in water (approximate)"
+            },
+            {
+              "x": 0.39608,
+              "y": 0.14986,
+              "label": "Flamingo 121 · beach west of the containers (approximate)"
+            },
+            {
+              "x": 0.39608,
+              "y": 0.14986,
+              "label": "Flamingo 122 · beach west of the containers (second one) (approximate)"
+            }
+          ]
         },
         {
           "id": "g6-col-020",
           "name": "WAiNK scans: 100",
           "description": "Landmarks, curiosities and sculptures. 100 count for 100% and a trophy.",
           "character": "Any",
-          "count": 100
+          "count": 100,
+          "pins": [
+            {
+              "x": 0.5513,
+              "y": 0.8428,
+              "label": "The Wonder Whale · Wonder Whale Statue, Sunbelt Hwy, Key Lento"
+            },
+            {
+              "x": 0.36751,
+              "y": 0.84555,
+              "label": "Derelict Spy Vessel · south beach of south-eastern Permit Key (approximate)"
+            },
+            {
+              "x": 0.47811,
+              "y": 0.34314,
+              "label": "Old Goliath · Hanging tree, Magnolia Rd & Sycamore Ave, NW Ambrosia (approximate)"
+            },
+            {
+              "x": 0.49636,
+              "y": 0.55843,
+              "label": "Vice City Sign · Vice City Sign, Vice City International Airport"
+            },
+            {
+              "x": 0.52106,
+              "y": 0.86283,
+              "label": "Fatal Incursion Plaque · Fatal Incursion Plaque, Key Lento"
+            },
+            {
+              "x": 0.66274,
+              "y": 0.7565,
+              "label": "TriAngler Sculpture · Leaping marlin in the shallows, south end of Corsair Key (approximate)"
+            },
+            {
+              "x": 0.56644,
+              "y": 0.76165,
+              "label": "Grassrivers Visitor Center Statue · Grassrivers Visitor Center Statue, Mariana County"
+            },
+            {
+              "x": 0.6557,
+              "y": 0.63999,
+              "label": "Colossus · Bronze boulder stack, Marina Vista Circle & S Vice Ave, Peacock Bay (approximate)"
+            },
+            {
+              "x": 0.69579,
+              "y": 0.578,
+              "label": "Pixel Fountain · Pixel Fountain, Tequesta, Vice City"
+            },
+            {
+              "x": 0.72453,
+              "y": 0.55283,
+              "label": "Leonida Snow · Crossed black beams in the park, Mariner's Hwy & Catalan Blvd (same park as Downtown Periscope)"
+            },
+            {
+              "x": 0.74026,
+              "y": 0.50421,
+              "label": "FLAM Gummies · FLAM Gummies, Bayside, Vice City"
+            },
+            {
+              "x": 0.73399,
+              "y": 0.49716,
+              "label": "Catalan Blvd Garden · Bayside waterfront park, tall hand with a bird (approximate)"
+            },
+            {
+              "x": 0.73832,
+              "y": 0.44037,
+              "label": "Gimme All Your Oil · Gimme All Your Oil, Catalan Blvd, Decor District, Vice City"
+            },
+            {
+              "x": 0.83131,
+              "y": 0.40609,
+              "label": "Neptune Rises · Neptune Rises, Washington Beach, Vice Beach"
+            },
+            {
+              "x": 0.87108,
+              "y": 0.4605,
+              "label": "Princess Robot Bubblegum Statue · Skull statue by the Y Hotel car park"
+            },
+            {
+              "x": 0.86696,
+              "y": 0.46758,
+              "label": "Vice Museum of Art Sculpture · Vice Museum of Art Sculpture, Washington Beach, Vice Beach"
+            },
+            {
+              "x": 0.79818,
+              "y": 0.49234,
+              "label": "Blanco Memorial · Blanco Memorial, Salton Memorial Island, Vice-Dale County"
+            },
+            {
+              "x": 0.84911,
+              "y": 0.55174,
+              "label": "Large Lure · Large Lure, Ocean Beach, Vice Beach"
+            },
+            {
+              "x": 0.47277,
+              "y": 0.14855,
+              "label": "Bonanza Giant · Bonanza Giant, Lummox County"
+            },
+            {
+              "x": 0.44785,
+              "y": 0.35382,
+              "label": "Dino Golf · Dino Golf, Kelly County"
+            },
+            {
+              "x": 0.41196,
+              "y": 0.37541,
+              "label": "Howe Dairy Farm's Big Udder · Howe Dairy Farm's Big Udder, Kelly County"
+            },
+            {
+              "x": 0.68294,
+              "y": 0.21031,
+              "label": "Mother Rushwood · Mother Rushwood, Millport"
+            },
+            {
+              "x": 0.56979,
+              "y": 0.17742,
+              "label": "Junkyard T-Rex · Junkyard T-Rex, Lummox County"
+            },
+            {
+              "x": 0.50669,
+              "y": 0.15421,
+              "label": "Chariot to Valhalla · Rusted bike sleigh memorial on Rockledge Rd (approximate)"
+            },
+            {
+              "x": 0.35716,
+              "y": 0.27272,
+              "label": "Monument of Leonidan Supremacy · The Monument of Leonidan Supremacy, Kelly County"
+            },
+            {
+              "x": 0.4805,
+              "y": 0.31001,
+              "label": "Thrillbilly Mascot · Next to the Thrillbilly dirt track entrance"
+            },
+            {
+              "x": 0.35337,
+              "y": 0.36559,
+              "label": "Monument of Leonida · Monument of Leonida, Gellhorn"
+            },
+            {
+              "x": 0.47143,
+              "y": 0.4812,
+              "label": "Buckskin Swamp Totem · Buckskin Swamp Totem, Buckskin Swamp"
+            },
+            {
+              "x": 0.30674,
+              "y": 0.51769,
+              "label": "The Grand Turkey of Capri · The Grand Turkey of Capri, Vela Rota Dr & Sweetbay Rd, Capri"
+            },
+            {
+              "x": 0.14236,
+              "y": 0.45124,
+              "label": "Hovercraft Crash · Abandoned Hovercraft, Sandbars"
+            },
+            {
+              "x": 0.42117,
+              "y": 0.67395,
+              "label": "Unidentified Animal Pen (UAP) · Unidentified Animal Pen (UAP), Kingston Rd, Watson Bay"
+            },
+            {
+              "x": 0.42677,
+              "y": 0.73883,
+              "label": "No Flusher Homestead · No Flusher Homestead, Mariana County"
+            },
+            {
+              "x": 0.45569,
+              "y": 0.76384,
+              "label": "Wetman Bay Carcass · South beach of the island mid-bay, north-west of the dead sharks (approximate)"
+            },
+            {
+              "x": 0.57595,
+              "y": 0.76807,
+              "label": "Desert Island Piano · Tiny sandy island at the western edge of the Shoeless Keys (approximate)"
+            },
+            {
+              "x": 0.50218,
+              "y": 0.71811,
+              "label": "Vibrant Pond · Warning sign at the south-west end of the pond, southernmost island of Gullet Marsh (approximate)"
+            },
+            {
+              "x": 0.56129,
+              "y": 0.82949,
+              "label": "Christmas House · Christmas House, Key Lento"
+            },
+            {
+              "x": 0.5526,
+              "y": 0.837,
+              "label": "Plunge-Masters Deep Sea Chalet · Plunge-Masters Deep Sea Chalet, Key Lento"
+            },
+            {
+              "x": 0.40622,
+              "y": 0.89044,
+              "label": "Abismo Key Carcass · Southern shore of Abismo Key (approximate)"
+            },
+            {
+              "x": 0.35448,
+              "y": 0.83047,
+              "label": "Beach Party Site · Beach Party Site, Permit Keys"
+            },
+            {
+              "x": 0.35083,
+              "y": 0.83402,
+              "label": "Fingerpost · Fingerpost, Permit Keys"
+            },
+            {
+              "x": 0.28588,
+              "y": 0.83517,
+              "label": "Goose Key Carcass · North beach of Goose Key by Mile Zero Air Station (restricted) (approximate)"
+            },
+            {
+              "x": 0.45274,
+              "y": 0.28139,
+              "label": "Hoffman Observatory · Hoffman Observatory, Kelly County"
+            },
+            {
+              "x": 0.2176,
+              "y": 0.5604,
+              "label": "Belpoint Lighthouse · Belpoint Lighthouse, Belpoint"
+            },
+            {
+              "x": 0.77838,
+              "y": 0.26544,
+              "label": "Unidentified Building · Round door in the hillside, southernmost Little Hardin island (approximate)"
+            },
+            {
+              "x": 0.78974,
+              "y": 0.23492,
+              "label": "St. Lucia Lighthouse · St. Lucia Lighthouse, Little Hardin Island"
+            },
+            {
+              "x": 0.75072,
+              "y": 0.61382,
+              "label": "Mermaid Display · Back room of the Oceanarium warehouse, Catalan Key docks (guards)"
+            },
+            {
+              "x": 0.86992,
+              "y": 0.60102,
+              "label": "Big Entrance · Big Entrance Sculpture, Dalton Island"
+            },
+            {
+              "x": 0.87903,
+              "y": 0.52152,
+              "label": "Promotional Sand Vehicles · Promotional Sand Vehicles, Ocean Beach, Vice Beach"
+            },
+            {
+              "x": 0.61043,
+              "y": 0.3917,
+              "label": "Belville Topiary · Snake hedge behind a white house on Harmony Dr, southern Belville (approximate)"
+            },
+            {
+              "x": 0.6588,
+              "y": 0.20647,
+              "label": "Intriguing Substance · Intriguing Substance, Lummox County"
+            },
+            {
+              "x": 0.50637,
+              "y": 0.17511,
+              "label": "CO-B8 Engine · Stuck in a hillside near MacAlister Gold Mine, western Moreau (approximate)"
+            },
+            {
+              "x": 0.47558,
+              "y": 0.43968,
+              "label": "Deserted Home · Deserted Home, Emerald Springs"
+            },
+            {
+              "x": 0.44591,
+              "y": 0.40817,
+              "label": "Selkie Hole · Selkie Hole, Emerald Springs"
+            },
+            {
+              "x": 0.5346,
+              "y": 0.35835,
+              "label": "Anti Sugar Residence · Anti Sugar Residence, Allied Crystal, Ambrosia"
+            },
+            {
+              "x": 0.44174,
+              "y": 0.24145,
+              "label": "Imperial Spanish Ruins · Imperial Spanish Ruins, Lummox County"
+            },
+            {
+              "x": 0.50864,
+              "y": 0.24311,
+              "label": "Lovers Lookout · Light-strung rose arch on a cliff edge, south-west Mount Kalaga (approximate)"
+            },
+            {
+              "x": 0.38546,
+              "y": 0.22287,
+              "label": "Fairy Lane · Fairy Lane, SR-73, Lummox County"
+            },
+            {
+              "x": 0.38106,
+              "y": 0.20939,
+              "label": "Grayson Assembly · Grayson Assembly, SR-45, Grayson"
+            },
+            {
+              "x": 0.45512,
+              "y": 0.18509,
+              "label": "Fossilized Prints · Fossilized Prints, Lummox County"
+            },
+            {
+              "x": 0.39608,
+              "y": 0.14986,
+              "label": "Wreck of the Meerwunder · Wreck of the Meerwunder, Lummox County"
+            },
+            {
+              "x": 0.38686,
+              "y": 0.16088,
+              "label": "CO-B8 Fairing · C0-B8 Fairing, Featherstone Islands"
+            },
+            {
+              "x": 0.35307,
+              "y": 0.1719,
+              "label": "CO-B8 Debris · C0-B8 Debris, Featherstone Islands"
+            },
+            {
+              "x": 0.51033,
+              "y": 0.1483,
+              "label": "Outlaw's Cabin · Outlaw's Cabin, Lummox County"
+            },
+            {
+              "x": 0.5812,
+              "y": 0.20064,
+              "label": "Tallaloko Amphitheater · Tallaloko Amphitheater, Lummox County"
+            },
+            {
+              "x": 0.47577,
+              "y": 0.18442,
+              "label": "Lawton Co. Paper Mill · Lawton Co. Paper Mill, Lummox County"
+            },
+            {
+              "x": 0.47377,
+              "y": 0.23051,
+              "label": "Kalaga Lookout · Kalaga Lookout, Lummox County"
+            },
+            {
+              "x": 0.46384,
+              "y": 0.23444,
+              "label": "Grayson Cairns · Grayson Cairns, Lummox County"
+            },
+            {
+              "x": 0.48663,
+              "y": 0.39524,
+              "label": "Tucker's Citrus Farms Water Tower · Tucker's Citrus Farms Water Tower, Kelly County"
+            },
+            {
+              "x": 0.46873,
+              "y": 0.41135,
+              "label": "Sky Ride · Sky Ride, Emerald Springs"
+            },
+            {
+              "x": 0.31294,
+              "y": 0.38369,
+              "label": "Gellhorn Fun Fair · Gellhorn Fun Fair, Port Gellhorn"
+            },
+            {
+              "x": 0.21062,
+              "y": 0.86074,
+              "label": "Riquezas Keys Radome · Abandoned Radome Station, Riquezas Key"
+            },
+            {
+              "x": 0.24822,
+              "y": 0.38207,
+              "label": "Wild Hog Point Radar Base · Wild Hog Point Radar Base, Wild Hog Point"
+            },
+            {
+              "x": 0.3597,
+              "y": 0.28559,
+              "label": "Farmer Scrumpy's Apple Orchard · Farmer Scrumpy's Red Apple Orchard, Kelly County"
+            },
+            {
+              "x": 0.72473,
+              "y": 0.62522,
+              "label": "Courtland Park Stadium · Courtland Park Tennis Complex, Catalan Key, Vice City"
+            },
+            {
+              "x": 0.78489,
+              "y": 0.62393,
+              "label": "Aqua Stadium · Aqua Stadium, Gloriana Key Rd, Gloriana Key, Vice City"
+            },
+            {
+              "x": 0.72373,
+              "y": 0.55223,
+              "label": "Downtown Periscope · Downtown Periscope, Shoreline, Vice City"
+            },
+            {
+              "x": 0.72152,
+              "y": 0.54065,
+              "label": "IAA's Friends of Freedom · IAA's Friends of Freedom Memorial, Vice City"
+            },
+            {
+              "x": 0.74716,
+              "y": 0.53037,
+              "label": "Dock Ring · Dock Ring, Shoreline, Vice City"
+            },
+            {
+              "x": 0.72562,
+              "y": 0.51484,
+              "label": "Sahara Arena · Sahara Arena, Catalan Blvd, Shoreline, Vice City"
+            },
+            {
+              "x": 0.63903,
+              "y": 0.48655,
+              "label": "Fleeca Field · Scan the \"Let's Go Manatees\" sign on the grass east of the stadium"
+            },
+            {
+              "x": 0.4976,
+              "y": 0.66586,
+              "label": "Pelican Valley Observation Tower · Pelican Valley Observation Tower, Mariana County"
+            },
+            {
+              "x": 0.31248,
+              "y": 0.65054,
+              "label": "Bobcat Key Experimental Home · Bobcat Key Experimental Home, Bobcat Key"
+            },
+            {
+              "x": 0.57045,
+              "y": 0.82396,
+              "label": "Badger R&D Tower · Badger R&D Tower, Key Lento"
+            },
+            {
+              "x": 0.45266,
+              "y": 0.8608,
+              "label": "Thicc Herbie · Thicc Herbie, Maroon Key"
+            },
+            {
+              "x": 0.30591,
+              "y": 0.53443,
+              "label": "Halloween House · Halloween House, Fortuna St, Capri"
+            },
+            {
+              "x": 0.47332,
+              "y": 0.44719,
+              "label": "Camp Moonflower · Camp Moonflower, Emerald Springs"
+            },
+            {
+              "x": 0.36966,
+              "y": 0.20991,
+              "label": "Spaceship House · Spaceship House, Leonida"
+            },
+            {
+              "x": 0.37341,
+              "y": 0.22208,
+              "label": "Pet Cemetery · Pet Cemetery, SR-73, Grayson"
+            },
+            {
+              "x": 0.46069,
+              "y": 0.76684,
+              "label": "Dead Sharks · Red-stained sand on the long thin island in Wetman Bay (approximate)"
+            },
+            {
+              "x": 0.38042,
+              "y": 0.60546,
+              "label": "Billboard: Mariana County · Median of US-82, east of Richardson Hunting Supplies; scan the WEST face"
+            },
+            {
+              "x": 0.5681,
+              "y": 0.46902,
+              "label": "Billboard: Vice-Dale · Above the US-10 on-ramp, western Balsero; scan the WEST face (approximate)"
+            },
+            {
+              "x": 0.67177,
+              "y": 0.28484,
+              "label": "Billboard: Leonard County · By SR-27 near Mount Hailes Country Club; scan the NORTH face"
+            },
+            {
+              "x": 0.46414,
+              "y": 0.19502,
+              "label": "Billboard: Lummox County · Over US-628 south-east of Grayson; scan the NORTH face (approximate)"
+            },
+            {
+              "x": 0.87491,
+              "y": 0.44755,
+              "label": "No Flusher tag: High Tide Hotel · Side street off Shorebeach Rd, eastern Washington Beach"
+            },
+            {
+              "x": 0.83249,
+              "y": 0.48228,
+              "label": "No Flusher tag: Maritime Court · Cul-de-sac off Harborside Ave, NW Ocean Beach"
+            },
+            {
+              "x": 0.82819,
+              "y": 0.51029,
+              "label": "No Flusher tag: Portside Ln · Blue and white apartment complex, west Ocean Beach"
+            },
+            {
+              "x": 0.87316,
+              "y": 0.51313,
+              "label": "No Flusher tag: Banana Hole · Shore Dr & Huevo St, east Ocean Beach"
+            },
+            {
+              "x": 0.86764,
+              "y": 0.48241,
+              "label": "No Flusher tag: Fuji Kitchen · D St & Atlantic Ave, north Ocean Beach"
+            },
+            {
+              "x": 0.82996,
+              "y": 0.42192,
+              "label": "No Flusher tag: Mariposa Ave · Tan and teal apartments, Mariposa Ave, northern Washington Beach"
+            },
+            {
+              "x": 0.87621,
+              "y": 0.5362,
+              "label": "No Flusher tag: Positano Towers · Shore Dr, south Ocean Beach"
+            },
+            {
+              "x": 0.85565,
+              "y": 0.44928,
+              "label": "No Flusher tag: Hotel Sapphire · Oleander Blvd & SW 4th St, Oldby Island"
+            },
+            {
+              "x": 0.84318,
+              "y": 0.53175,
+              "label": "No Flusher tag: Luxx Artemis Heights · Koko Blvd & Admiral Cswy, SW Ocean Beach"
+            },
+            {
+              "x": 0.87625,
+              "y": 0.53132,
+              "label": "No Flusher tag: Hathaway Apartments · Seaview Blvd & Shore Dr, Ocean Beach"
+            },
+            {
+              "x": 0.86153,
+              "y": 0.50508,
+              "label": "No Flusher tag: Jollies · Grape St, Ocean Beach"
+            },
+            {
+              "x": 0.85184,
+              "y": 0.47779,
+              "label": "No Flusher tag: Tootsie Katz · Cabega St, north Ocean Beach"
+            },
+            {
+              "x": 0.86518,
+              "y": 0.47021,
+              "label": "No Flusher tag: Sea Scoop Cafe · Barlow St near the shore, SE Washington Beach"
+            },
+            {
+              "x": 0.85977,
+              "y": 0.43245,
+              "label": "No Flusher tag: Wash Haus · Northside Ave, Washington Beach"
+            },
+            {
+              "x": 0.85385,
+              "y": 0.5142,
+              "label": "No Flusher tag: Bean Machine · Huevo St, Ocean Beach"
+            }
+          ]
         },
         {
           "id": "g6-col-021",
           "name": "Underwater Discoveries: all 33",
           "description": "All 33 count for 100%.",
           "character": "Any",
-          "count": 33
+          "count": 33,
+          "pins": [
+            {
+              "x": 0.27388,
+              "y": 0.84117,
+              "label": "BURG Facility 1 · West of Mile Zero Air Station, under the yellow platform; safe 80085 (approximate)"
+            },
+            {
+              "x": 0.40622,
+              "y": 0.89444,
+              "label": "Wrecked Galleon · Just south of Abismo Key (approximate)"
+            },
+            {
+              "x": 0.49813,
+              "y": 0.87684,
+              "label": "Downed Private Jet · South of the old bridge between Key Lento and Abismo Key (approximate)"
+            },
+            {
+              "x": 0.47885,
+              "y": 0.89214,
+              "label": "Coral Farm · South-east side of Abismo Key (approximate)"
+            },
+            {
+              "x": 0.49485,
+              "y": 0.89614,
+              "label": "Nuestra Senora De La Etica Laxa · South of Key Lento and Abismo Key (Kenton site) (approximate)"
+            },
+            {
+              "x": 0.66274,
+              "y": 0.7525,
+              "label": "Wrecked Sailing Ship · far east, south of Corsair Key (approximate)"
+            },
+            {
+              "x": 0.66274,
+              "y": 0.7605,
+              "label": "Sailboat Wreck · Shallow water south of Corsair Key, in the coral (approximate)"
+            },
+            {
+              "x": 0.66874,
+              "y": 0.7565,
+              "label": "Nuestra Senora Del Ocio · Off Corsair Key (approximate)"
+            },
+            {
+              "x": 0.5453,
+              "y": 0.8368,
+              "label": "Underwater Hotel · Off the west shore, north of The Wonder Whale (approximate)"
+            },
+            {
+              "x": 0.45666,
+              "y": 0.8508,
+              "label": "Trolley Car Reefs · Three sunken train cars north of Maroon Key (approximate)"
+            },
+            {
+              "x": 0.28588,
+              "y": 0.82917,
+              "label": "BURG Facility 4 · North of Mile Zero Air Station, yellow platform (approximate)"
+            },
+            {
+              "x": 0.39182,
+              "y": 0.69885,
+              "label": "Leonida Bay Carcass · West of Watson Bay (approximate)"
+            },
+            {
+              "x": 0.29507,
+              "y": 0.59262,
+              "label": "Bobcat Key Carcass · Just off the south shore of Bobcat Key (approximate)"
+            },
+            {
+              "x": 0.28307,
+              "y": 0.58462,
+              "label": "Aquatic Bones · West of Bobcat Key, south-west of Big Pine (approximate)"
+            },
+            {
+              "x": 0.2236,
+              "y": 0.5604,
+              "label": "Capri Sound Carcass · Just off the east coast of Belpoint (approximate)"
+            },
+            {
+              "x": 0.2328,
+              "y": 0.38067,
+              "label": "BURG Facility 3 · West of Wild Hog Point, very deep (approximate)"
+            },
+            {
+              "x": 0.2478,
+              "y": 0.39267,
+              "label": "Selfie Circle · Ring of statues in seagrass south of Wild Hog Point (approximate)"
+            },
+            {
+              "x": 0.87992,
+              "y": 0.61302,
+              "label": "Kraken Sculpture · South-east of Dalton Island (approximate)"
+            },
+            {
+              "x": 0.79338,
+              "y": 0.25544,
+              "label": "BURG Facility 2 · East of Little Hardin Island (approximate)"
+            }
+          ]
         },
         {
           "id": "g6-col-022",
           "name": "Meditation spots: 15",
           "description": "15 of 18 count for 100%. All 18 give a trophy.",
           "character": "Any",
-          "count": 15
+          "count": 15,
+          "pins": [
+            {
+              "x": 0.2176,
+              "y": 0.5504,
+              "label": "Smooth Sand · North tip of Belpoint (another guide says a sandbar off Capri's west coast) (approximate)"
+            },
+            {
+              "x": 0.47163,
+              "y": 0.4803,
+              "label": "Swamp · Wooden dock by a lookout tower, middle of Buckskin Swamp (approximate)"
+            },
+            {
+              "x": 0.4615,
+              "y": 0.44396,
+              "label": "Worn Stone · Emerald River bank at Camp Moonflower (approximate)"
+            },
+            {
+              "x": 0.47577,
+              "y": 0.18442,
+              "label": "Water Wheel · By the waterwheel of the ruined Lawton Co. Paper Mill"
+            },
+            {
+              "x": 0.59225,
+              "y": 0.17309,
+              "label": "Waterfall · North-west of Lake Tallaloko, overlooking a waterfall (approximate)"
+            }
+          ]
         },
         {
           "id": "g6-col-023",
           "name": "Magazines, books and comics: 30",
           "description": "30 of 34 count for 100% (27 plus 7 book swaps).",
           "character": "Any",
-          "count": 30
+          "count": 30,
+          "pins": [
+            {
+              "x": 0.32716,
+              "y": 0.84832,
+              "label": "Orca: A Whole Different Animal · on a table at Chicky's Tiki Bar"
+            },
+            {
+              "x": 0.32716,
+              "y": 0.84832,
+              "label": "Remote Strike · building on the dock north-east of Chicky's Tiki Bar, lower deck table"
+            },
+            {
+              "x": 0.54111,
+              "y": 0.85175,
+              "label": "Dicked Down in Deep Space · yard of a house east of Coastal Auto Care, on a table"
+            },
+            {
+              "x": 0.57391,
+              "y": 0.68807,
+              "label": "Law and Litigation in Leonida · apartment block west of Mariana's Cafeteria, 2nd floor left apartment (break in)"
+            },
+            {
+              "x": 0.66722,
+              "y": 0.5259,
+              "label": "Passion B.C. · motel east of Fast Cash pawn shop, 2nd floor room"
+            },
+            {
+              "x": 0.72066,
+              "y": 0.45018,
+              "label": "Children of Wizard Wang · back of the Dr Froogal clothing store"
+            },
+            {
+              "x": 0.65405,
+              "y": 0.3994,
+              "label": "Help Me Help You Help Me · living room of the house north of Peewees"
+            },
+            {
+              "x": 0.3256,
+              "y": 0.40588,
+              "label": "11:59 (Issue 137) · magazine rack, Eager Beaver Express"
+            },
+            {
+              "x": 0.3256,
+              "y": 0.40588,
+              "label": "Foiled · magazine rack, Eager Beaver Express"
+            },
+            {
+              "x": 0.3597,
+              "y": 0.28559,
+              "label": "Manly Gaze (Issue 36) · Farmer Scrumpy's Red Apple Orchard, climb the tractor at the back, on a barrel"
+            },
+            {
+              "x": 0.67271,
+              "y": 0.22783,
+              "label": "The Cowboy's Prayer is to Die Young · on a table, Jacob's Tavern"
+            }
+          ]
         },
         {
           "id": "g6-col-024",
           "name": "Kenton's treasure sets: 5",
           "description": "5 of Kenton's 7 dive sets count for 100%. Each pays cash.",
           "character": "Any",
-          "count": 5
+          "count": 5,
+          "pins": [
+            {
+              "x": 0.49485,
+              "y": 0.89614,
+              "label": "Nuestra Senora De La Etica Laxa (5 treasures) · Underwater, south of Key Lento and Abismo Key (approximate)"
+            },
+            {
+              "x": 0.28007,
+              "y": 0.58862,
+              "label": "Bobcat Dive Site (6 treasures) · Underwater, west of Bobcat Key (after Maritime Dispute) (approximate)"
+            },
+            {
+              "x": 0.2096,
+              "y": 0.5664,
+              "label": "Belpoint Strait (5 treasures) · Underwater, off Belpoint (after Maritime Dispute) (approximate)"
+            }
+          ]
         },
         {
           "id": "g6-col-025",
           "name": "Watches: 20",
           "description": "Not in 100%. 10 and 20 unlock two time cheats.",
           "character": "Any",
-          "count": 20
+          "count": 20,
+          "pins": [
+            {
+              "x": 0.32287,
+              "y": 0.38329,
+              "label": "Crowex Octane \"Orca\" · Kingpin Bowling, back room past the lanes; safe 0300 (Ch2+)"
+            },
+            {
+              "x": 0.70284,
+              "y": 0.50493,
+              "label": "Crowex Ambassador \"Breakfast\" · Marbelle Hotel ground-floor safe, code 955214"
+            },
+            {
+              "x": 0.391,
+              "y": 0.68574,
+              "label": "Crowex Octane \"Elite\" · Palmer Fishing Warehouse, north building 2nd floor"
+            },
+            {
+              "x": 0.84318,
+              "y": 0.53175,
+              "label": "Crowex Submerge \"Ratface\" · penthouse, Luxx Artemis Heights"
+            },
+            {
+              "x": 0.63419,
+              "y": 0.62958,
+              "label": "Novak Laurent Argonaut (Community Center) · Kamar Devon Community Center, desk by the TV"
+            }
+          ]
         }
       ]
     }

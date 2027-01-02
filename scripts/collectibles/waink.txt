@@ -1,0 +1,108 @@
+The Wonder Whale|L1039|exact
+Derelict Spy Vessel|L3439|area|south beach of south-eastern Permit Key|0.004,0.006
+Old Goliath|L5461|area|Hanging tree, Magnolia Rd & Sycamore Ave, NW Ambrosia
+Vice City Sign|L456|exact
+Fatal Incursion Plaque|L3757|exact
+TriAngler Sculpture|L1825|area|Leaping marlin in the shallows, south end of Corsair Key|0,0.004
+Grassrivers Visitor Center Statue|L3117|exact
+Colossus|L253|area|Bronze boulder stack, Marina Vista Circle & S Vice Ave, Peacock Bay
+Pixel Fountain|L5134|exact
+Leonida Snow|L883|near|Crossed black beams in the park, Mariner's Hwy & Catalan Blvd (same park as Downtown Periscope)|0.0008,0.0006
+FLAM Gummies|L2944|exact
+Catalan Blvd Garden|L486|area|Bayside waterfront park, tall hand with a bird|0.004,-0.006
+Gimme All Your Oil|L3115|exact
+Neptune Rises|L4862|exact
+Princess Robot Bubblegum Statue|L6255|near|Skull statue by the Y Hotel car park
+Vice Museum of Art Sculpture|L1865|exact
+Blanco Memorial|L113|exact
+Large Lure|L5135|exact
+Bonanza Giant|L7006|exact
+Dino Golf|L5455|exact
+Howe Dairy Farm's Big Udder|L5278|exact
+Mother Rushwood|L7008|exact
+Junkyard T-Rex|L7007|exact
+Chariot to Valhalla|L4822|area|Rusted bike sleigh memorial on Rockledge Rd
+Monument of Leonidan Supremacy|L3754|exact
+Thrillbilly Mascot|L512|near|Next to the Thrillbilly dirt track entrance
+Monument of Leonida|L6227|exact
+Buckskin Swamp Totem|L7218|exact
+The Grand Turkey of Capri|L5736|exact
+Hovercraft Crash|L1376|exact
+Unidentified Animal Pen (UAP)|L7511|exact
+No Flusher Homestead|L7139|exact
+Wetman Bay Carcass|L3446|area|South beach of the island mid-bay, north-west of the dead sharks
+Desert Island Piano|L3451|area|Tiny sandy island at the western edge of the Shoeless Keys|-0.01,0
+Vibrant Pond|L3447|area|Warning sign at the south-west end of the pond, southernmost island of Gullet Marsh|0,0.01
+Christmas House|L871|exact
+Plunge-Masters Deep Sea Chalet|L3170|exact
+Abismo Key Carcass|L1299|area|Southern shore of Abismo Key|0,0.004
+Beach Party Site|L5223|exact
+Fingerpost|L4602|exact
+Goose Key Carcass|L354|area|North beach of Goose Key by Mile Zero Air Station (restricted)|0,-0.006
+Hoffman Observatory|L833|exact
+Belpoint Lighthouse|L1067|exact
+Unidentified Building|L920|area|Round door in the hillside, southernmost Little Hardin island|0,0.01
+St. Lucia Lighthouse|L3422|exact
+Mermaid Display|L2211|near|Back room of the Oceanarium warehouse, Catalan Key docks (guards)
+Big Entrance|L2126|exact
+Promotional Sand Vehicles|L3348|exact
+Belville Topiary|L1126|area|Snake hedge behind a white house on Harmony Dr, southern Belville
+Intriguing Substance|L7009|exact
+CO-B8 Engine|L822|area|Stuck in a hillside near MacAlister Gold Mine, western Moreau|-0.01,0
+Deserted Home|L1111|exact
+Selkie Hole|L2899|exact
+Anti Sugar Residence|L1056|exact
+Imperial Spanish Ruins|L3814|exact
+Lovers Lookout|L530|area|Light-strung rose arch on a cliff edge, south-west Mount Kalaga|-0.01,0.01
+Fairy Lane|L6946|exact
+Grayson Assembly|L3808|exact
+Fossilized Prints|L6947|exact
+Wreck of the Meerwunder|L4452|exact
+CO-B8 Fairing|L6941|exact
+CO-B8 Debris|L6940|exact
+Outlaw's Cabin|L4826|exact
+Tallaloko Amphitheater|L5863|exact
+Lawton Co. Paper Mill|L3640|exact
+Kalaga Lookout|L4778|exact
+Grayson Cairns|L6282|exact
+Tucker's Citrus Farms Water Tower|L402|exact
+Sky Ride|L5291|exact
+Gellhorn Fun Fair|L7214|exact
+Riquezas Keys Radome|L4000|exact
+Wild Hog Point Radar Base|L3789|exact
+Farmer Scrumpy's Apple Orchard|L3815|exact
+Courtland Park Stadium|L127|exact
+Aqua Stadium|L509|exact
+Downtown Periscope|L883|exact
+IAA's Friends of Freedom|L6556|exact
+Dock Ring|L438|exact
+Sahara Arena|L187|exact
+Fleeca Field|L196|near|Scan the "Let's Go Manatees" sign on the grass east of the stadium
+Pelican Valley Observation Tower|L609|exact
+Bobcat Key Experimental Home|L430|exact
+Badger R&D Tower|L330|exact
+Thicc Herbie|L274|exact
+Halloween House|L3844|exact
+Camp Moonflower|L6601|exact
+Spaceship House|L631|exact
+Pet Cemetery|L6945|exact
+Dead Sharks|L3446|area|Red-stained sand on the long thin island in Wetman Bay|0.005,0.003
+Billboard: Mariana County|L6069|near|Median of US-82, east of Richardson Hunting Supplies; scan the WEST face|0.003,0
+Billboard: Vice-Dale|L884|area|Above the US-10 on-ramp, western Balsero; scan the WEST face
+Billboard: Leonard County|L1552|near|By SR-27 near Mount Hailes Country Club; scan the NORTH face
+Billboard: Lummox County|L1917|area|Over US-628 south-east of Grayson; scan the NORTH face
+No Flusher tag: High Tide Hotel|L2200|near|Side street off Shorebeach Rd, eastern Washington Beach
+No Flusher tag: Maritime Court|L111|near|Cul-de-sac off Harborside Ave, NW Ocean Beach
+No Flusher tag: Portside Ln|L114|near|Blue and white apartment complex, west Ocean Beach
+No Flusher tag: Banana Hole|L43|near|Shore Dr & Huevo St, east Ocean Beach
+No Flusher tag: Fuji Kitchen|L4848|near|D St & Atlantic Ave, north Ocean Beach
+No Flusher tag: Mariposa Ave|L7391|near|Tan and teal apartments, Mariposa Ave, northern Washington Beach
+No Flusher tag: Positano Towers|L59|near|Shore Dr, south Ocean Beach
+No Flusher tag: Hotel Sapphire|L89|near|Oleander Blvd & SW 4th St, Oldby Island
+No Flusher tag: Luxx Artemis Heights|L118|near|Koko Blvd & Admiral Cswy, SW Ocean Beach
+No Flusher tag: Hathaway Apartments|L54|near|Seaview Blvd & Shore Dr, Ocean Beach
+No Flusher tag: Jollies|L4941|near|Grape St, Ocean Beach
+No Flusher tag: Tootsie Katz|L2231|near|Cabega St, north Ocean Beach
+No Flusher tag: Sea Scoop Cafe|L5131|near|Barlow St near the shore, SE Washington Beach
+No Flusher tag: Wash Haus|L6|near|Northside Ave, Washington Beach
+No Flusher tag: Bean Machine|L2165|near|Huevo St, Ocean Beach

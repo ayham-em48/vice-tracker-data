@@ -1,0 +1,126 @@
+## g6-col-019
+1|Riquezas Keys|building D-207 NE of the Abandoned Radome Station
+2|Permit Keys|front of the shack at the Beach Party Site
+3|Mile Zero Air Station|small shack by the broken bridge, SE tip of the base
+4|Mile Zero Air Station|shallow water between seawall and rocks SW of the shack
+5|Abismo Key|among plastic flamingos on the shore south of the road
+6|Key Lento|front of the animal-figure house south of The Wonder Whale
+7|Key Lento|shoreline rocks NW of The Wonder Whale
+8|Key Lento|birdbath west of Nifty Threads Island Wear
+9|Key Lento|front of the house south of Key Lento Kahuna
+10|Key Lento|roadside east of The Rusty Anchor
+11|Corsair Key|swamp at the south tip among real flamingos
+12|Cottonmouth Lake|west of burnt-out buildings SW of Cottonmouth Lake
+13|Gullet Marsh|in the water among plastic flamingos, north Gullet Marsh
+14|Gullet Marsh|in a box among plastic flamingos, north Gullet Marsh
+15|Watson Bay|SW corner of the trashed motel, east edge of town
+16|Watson Bay|pit behind a boarded-up house SE of Globe Oil
+17|Watson Bay|small deck between two buildings W of Pay 'n' Spray
+18|Watson Bay|front of the house with balcony flags N of Jim's Mini Mart
+19|Watson Bay|off Kingston Rd, plants under a palm by a bench
+20|Watson Bay|deck of a small white house, north Watson Bay
+21|Big Pine|cave between two ponds NW of Animal Crackers Big Pine race
+22|Halloween House|front yard of the Halloween House
+23|Capri|La Costa hotel lawn SW of Hair by Clair (right one of three)
+24|Capri|front yard full of flamingos W of Volcano Coffee Co.
+25|Capri|front of closed shops W of LTD
+26|Capri|under the NE corner of the bridge W of LTD
+27|Capri|west side of a brightly painted house W of LTD
+28|Belpoint|dock at the SE end of the island
+29|Belpoint|front of the big white house, SE end
+30|Belpoint|corner of the small white house beside the big white house
+31|Belpoint Lighthouse|top balcony of Belpoint Lighthouse
+32|Belpoint|next to the capsized boat in the bay NW of the houses
+33|Belpoint|by the burning pile on the west beach
+34|Belpoint|inside an open container, west beach
+35|Belpoint|on a yellow container half in water, west beach
+36|Belpoint|wooden crates at the foot of the dock, north end
+37|Belpoint|shallow water by a red crate near that dock
+38|T.H. Power Station|striped swamp W of the power station (gators)
+39|Hamlet|front of a green house W of the police station
+40|Hamlet|SE corner of the L-shaped house W of Ramon's Groceries
+41|Hamlet|empty yard W of the BMX Stunt Run start
+42|Bluegrass|container by white gazebos W of Phil's Ammu-Nation
+43|Peacock Bay|pond side at the stone church N of Peacock Estates
+44|Southside|front of a house NW of Joyeria Empenos
+45|Southside|trash pile N of Reggie's Family Soul Food
+46|Southside|front of the house N of Kamar Devon Community Center
+47|Colossus|front of the house opposite Colossus, SE of Los Bollos
+48|Vice City Oceanarium|east end of the green souvenir cart by the flamingo pond
+49|Vice City Oceanarium|west end of the same cart
+50|Gloriana Key|plastic flamingos on the beach S of the water treatment plant
+51|Tequesta|rock water feature E of Fleeca
+52|Salton|front of a yellow house W of Marbles
+53|Salton|riverside building E of Vice City Firearms (back garage door)
+54|West Vice-Dale|corner of the green toilet block W of the 247
+55|West Vice-Dale|NE corner of the construction site NE of Pay 'n' Spray
+56|Little Cuba|front yard of a beige house SW of the souvenir store
+57|Downtown|east side of orange tents S of Top Fun Drones
+58|Balsero|flea market plant area, S of Cuban Food Counter
+59|Balsero|walkway between stalls W of Crown Jewels
+60|Balsero|shelf in the corridor W of Crown Jewels
+61|Balsero|concrete barrier S of Zotico's bar
+62|Rockridge|riverbank W of Salon Belle (real one behind the decoy)
+63|Rockridge|back corridor of Dorado Pawn Shop
+64|Bayside|5th floor of the Sumerian Hotel by the chess board
+65|Crosstown|empty lot behind Cross My Heart Tattoos
+66|Crosstown|corner lot SE of Jack of Hearts
+67|La Perle|yard of lawn ornaments SE of Aunt Zola's Soul Food
+68|La Perle|C-shaped building NW of Tyrone's apartment
+69|Balsero|wooden walkways under the bridge to La Perle W of Drip Drops
+70|La Perle|north wall of a warehouse yard NE of Zak's Liquor
+71|Decor District|grassy rooftop SW of Nola
+72|Ocean Beach|SW corner of a thin apartment block E of LTD
+73|Ocean Beach|balcony via the east stairs W of Callus
+74|Ocean Beach|front of a house by the park S of WHS
+75|Vespucci Island|rocks below the quay wall, SE shore, under the red sign
+76|Washington Beach|behind a bush, Washington Island, SE of Pay 'n' Spray
+77|Buckskin Swamp|wrecked campsite NE of Kowaachobee Cafe & Bar
+78|Buckskin Swamp|by a fallen tree among plastic flamingos N of the road
+79|Draper Island|under a tipped fridge, junk island SW of Draper Island
+80|Port Gellhorn|front of a pink house NW of Dirt Merchants
+81|Port Gellhorn|corner of a green house N of Moses' shop
+82|Port Gellhorn|front of the Avery Inn office NE of Delights Cabaret
+83|Port Gellhorn|front of a purple trailer W of Dunk's trailer
+84|Port Gellhorn|in a pool across from the balloon house
+85|Port Gellhorn|small white shack by the train bridge, E of La Cascara Motel
+86|Port Gellhorn|middle long building at the drive-in, N of Cash Flow
+87|Port Gellhorn|yard of a blue house SW of Wasteland Off-Road
+88|Port Gellhorn|roof of a yellow house N of Wasteland Off-Road
+89|Manifest Canyon|mud bank in the river, NE tip toward Manifest Canyon
+90|Ambrosia|concrete slab under the bridge past the train yard
+91|Ambrosia|corner of a blue house E of Top Fun Drones
+92|Ambrosia|flag-covered building W of The Thirsty Wolf
+93|Ambrosia|house SE of Captain Starlings
+94|Ambrosia|front yard S of Biff's Gun Supply
+95|Ambrosia|green townhouse SW of Biff's Gun Supply
+96|Belville|back yard S of Druthers State Bank
+97|Belville|front lawn of a big house N of Empowered Electronics
+98|Waning Sands|mud patch in the river S of the big neighbourhood
+99|Waning Sands|back yard SW of the pond, corner of a covered pool
+100|Waning Sands|same yard, stone birdbath
+101|Waning Sands|square houses SE of Alpha Sports
+102|Waning Sands|garage of the pink house at the SE tip
+103|Waning Sands|pink flower bushes behind that pink house
+104|Lake Leonida|by an upturned boat on a small island in Lake Leonida
+105|Richard Barebone State Park|rock by the water NE of the east-shore shipwreck
+106|Richard Barebone State Park|inside the east-shore shipwreck
+107|St. Lucia Lighthouse|rocky hole by the water S of the north lighthouse
+108|St. Lucia Lighthouse|next rocky hole, slightly further north
+109|Mount Kalaga|cave under a bridge NW of the cycling trail start
+110|Grayson|front yard NE of Ledford Motorcycle Workshop
+111|Moreau|rock in the junk area NE of 247 West Kalaga
+112|Moreau|fire pit by train cars in the same junk area
+113|Moreau|shore E of the ranger station, E of Buck Creek Country Store
+114|Saint Attaway Islands|just inside the flamingo cave, southern island
+115|Saint Attaway Islands|further into the cave
+116|Bonanza|rocks on the pier
+117|Bonanza|west tip of a small island at the south edge
+118|Wreck of the Meerwunder|east side of the wreck by the long metal arm
+119|Wreck of the Meerwunder|on a container just west of the wreck
+120|Wreck of the Meerwunder|between two containers half in water
+121|Wreck of the Meerwunder|beach west of the containers
+122|Wreck of the Meerwunder|beach west of the containers (second one)
+123|Featherstone Islands|beach full of flamingos, island NW of the wreck
+124|Featherstone Islands|bay north of that beach
+125|Featherstone Islands|in the water among flamingos, NE tip of the big island

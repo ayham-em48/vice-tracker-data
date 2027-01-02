@@ -1,0 +1,498 @@
+## g6-col-001
+Angel Cienfuegos (Light Blue)|Buckskin Swamp|Xero gas station, Omega Pkwy; staff room microwave
+Angel Cienfuegos (Pink)|Abismo Key|fence post, deck behind beach toilets, south coast
+Angel Cienfuegos (Silver)|Belville|filing cabinet, garage of white house with Cellerica flag, Grace Ave
+Bill Norton|Southside|ledge in arch, upstairs balcony above E-Z Kwik, SW 3rd Ave
+Charlie Spears|Little Cuba|on fridge, blue house, Northbrook Dr
+Elias Delgado (Light Blue)|Emerald Springs|railing of small hut at end of bridge over Emerald River
+Elias Delgado (Pink)|Ocean Beach|by couch under awning, back of yellow condos, Spirea Ln
+Elias Delgado (Silver)|Watson Bay|workbench, garage next to JD's Fabrication, Beaumont Ave
+Harold Toye (Light Blue)|Peacock Bay|under folding chair behind Open Door Immigration Services, SW 8th St
+Harold Toye (Pink)|Waning Sands|shelf in garage of big pink mansion, Flamingo Pkwy
+Harold Toye (Silver)|Grayson|by rocking chair under flag, wooden house on SR-45
+Jude Flores|Key Lento|patio of apt 13, Bugners Getaways, Sunset Dr
+Julian Cruz (Bronze)|Port Gellhorn|bookshelf, red-and-white mobile home off Gellhorn Ave (break in)
+Julian Cruz (Gold)|Little Cuba|corkboard, back office of Spire Theater, Northbrook Dr
+Julian Cruz (Silver)|Watson Bay|top-floor left balcony behind shop building, Sweetbay Rd
+Julian Hall|Balsero|staff-room microwave, RON gas station, Omega Pkwy
+Mateo Caballero (Bronze)|Frogswater|batting cage 2, Dino Golf Challenge
+Mateo Caballero (Gold)|Watson Bay|bird's nest atop water tower, two ladders
+Mateo Caballero (Silver)|La Perle|bedroom windowsill, green-and-white house, NW 11th Pl
+Sammy Woodsworth|Port Gellhorn|garage of white house, Glenwood Ave (door)
+Thunder Lee|Belville|dugout bench, baseball field, Grace Ave & Harmony Dr
+Ulysses Whitlock (Bronze)|Capri|storeroom between Nola and Oscar's Seafood, Beacon Cir
+Ulysses Whitlock (Gold)|Ambrosia|top of radio tower by Crystal Baseball Field
+Ulysses Whitlock (Silver)|Tequesta|roof of Penny Haus, top of spiral stairs
+## g6-col-002
+Andre Stevenson|Waning Sands|under mannequin display outside Baller World, outdoor mall
+Antoine Bello|Salton|backpack by bench between two courts under I-97 bridge
+Beck R. Heffer (Orange)|Port Gellhorn|corkboard, Powell's Construction & Lumber Supply, I-404
+Beck R. Heffer (Silver)|Hamlet|ledge in tower arch above Te Invito, Palmetto Ave & Cicada Ave
+Beck R. Heffer (Teal)|Downtown|west end of bench, Courthouse train station
+Branko Roncevic|La Perle|porch railing of red house, NW 9th Ave, opposite bus stop
+Bryson Powers|Port Gellhorn|washing machine, Starlet Motel laundry
+Carl Kasey|Key Lento|between bench and court, Key Lento Public Park
+Christoph Schulz|Downtown|staff room behind fitting rooms of Eris, Sahara Arena
+Dylan Ezequiel Mack Jr. (Bronze)|Downtown|base of basketball hoop sculpture, Sahara Arena
+Dylan Ezequiel Mack Jr. (Gold)|Washington Beach|in a book by electrical box, top roof of Amphitrite Apartments
+Dylan Ezequiel Mack Jr. (Silver)|Capri|TV stand in fumigation house behind Capri Classic mod shop
+Kyle Lewicki (Orange)|Capri|table between This Grace Boutique and Antheia, W Mariana Ave
+Kyle Lewicki (Silver)|Port Gellhorn|top seat, southern bleachers at courts off Washburn Ave
+Kyle Lewicki (Teal)|Bayside|purple bench by showers, Dynamix Fitness gym
+Leroy Rook (Bronze)|Watson Bay|safe in upstairs office, Royal Bay Marina, code 0135
+Leroy Rook (Gold)|Belville|safe in bedroom closet, big cream house, Harmony Dr
+Leroy Rook (Silver)|South Vice-Dale County|safe on filing cabinet, Apollo Aggregates warehouse, Calderone Ave
+Nicky McVee (Bronze)|Peacock Bay|under folding chair, back roof of The Ortega Rooms, SW 9th St
+Nicky McVee (Gold)|Ocean Beach|by red gym bag under middle hoop, Beach Rose Apartments roof court
+Nicky McVee (Silver)|Watson Bay|side of fridge, blue house, Seabell Ave
+Otis Adams (Orange)|Washington Island|upstairs balcony railing, pink apartments, Bonita Ct
+Otis Adams (Silver)|Downtown|Locker 13, storeroom of CBA Independent construction site
+Otis Adams (Teal)|VCIA|black chair against wall, central terminal, Vice City International Airport
+## g6-col-003
+Ali Zeidan|La Perle|living room wall by calendar, yellow house NW 12th St (break in)
+Anthony Ross (Pink)|Vespucci Island|counter, pink garage of cream villa, Neptune Cir
+Anthony Ross (Green)|Pelican Valley|roofed stilt dock (boat needed), by portable toilet behind tent
+Anthony Ross (Silver)|Crosstown|side of fridge, middle upstairs flat, New Avalon Apartments, NE 10th St
+Delord Nathan Alford|Belville|storeroom shelf, Wash House; drop in through roof hole
+Dominic Brizzolato (Bronze)|Ocean Beach|safe in back room of the 247, Indigo St & Atlantic Ave, code 1739
+Dominic Brizzolato (Gold)|Catalan Key|under turtle sign, shark-mouth room, Vice City Oceanarium
+Dominic Brizzolato (Silver)|North Mariana County|desk at end of hall, site cabin near Nehrling River
+Georgie Macklerath (Bronze)|Corsair Key|upper patio of house on dock mid-bay
+Georgie Macklerath (Gold)|Ambrosia|plank on garage wall, light blue house west of town
+Georgie Macklerath (Silver)|Key Lento|side of fridge, yellow waterfront house, Surfside Dr
+Gouwan Marcus|Capri|top of water tank by railing, next to Capri City Jackals stadium
+Jacob Schneeman|Rockridge|SW corner of parking garage roof, next to Fleeca Field
+John Morgan (Pink)|Casanova Island|framed green jersey, top-left corner, cream villa, Rialto Cswy
+John Morgan (Green)|Casanova Island|framed green jersey, top-right corner, cream villa, Rialto Cswy
+John Morgan (Silver)|Waning Sands|side patio by sliding door, condo on Mamey Cir
+Tusi Taufua (Pink)|Tequesta|bookshelf by kitchenette opposite gym, Grand Majestic Aparthotel
+Tusi Taufua (Green)|Grayson|second shelf from bottom under overhang, old house on SR-45
+Tusi Taufua (Silver)|East Lummox County|corkboard at entrance, Overkeel Boatyard & Marina
+Maleek Rivers (Bronze)|Ambrosia|middle shelf, back office of white house, Reservoir St
+Maleek Rivers (Gold)|Ocean Beach|safe, southernmost beach storage unit, code 02605
+Maleek Rivers (Silver)|Ambrosia|electrical box on radio tower above Vital Lines Telecommunications
+Manniken Stills|West Vice-Dale County|corkboard in site cabin, Riverbend Rd toward Pay 'N' Spray
+Reggie Pierce|Rockridge|under bench on skybridge between Fleeca Field and train station
+## g6-col-004
+Anne Florence (Pink)|Downtown|water taxi kiosk, Shoreline Market
+Anne Florence (Silver)|Gloriana Key|top shelf, lifeguard boat on east beach
+Anne Florence (Teal)|Downtown|bench in women's locker room, Zenith gym
+Ayokunumi Kasimu|Port Gellhorn|top row of easternmost bleachers, scruffy field
+Badge (Bronze)|Tequesta|rooftop football pitch, The Place
+Badge (Pink)|Balsero|nightstand in bedroom, blue house NW 25th Pl & NW 26th St
+Badge (Gold)|Lake Tallaloko|bottom bookcase shelf, cabin at campground west of lake
+Badge (Silver)|Mount Kalaga|foot of wall, loft of open building on mountain trails
+Badge (Teal)|La Perle|shelf in bedroom of white house
+Ellie Burke (Pink)|Belville|steps down from back patio, yellow house, Caledonia Blvd
+Ellie Burke (Silver)|Ambrosia|bookcase, red house, Maple Ln
+Ellie Burke (Teal)|Little Cuba|side of fridge, upstairs flat, red block, NW 4th Ave
+Emma Croydon (Pink)|Ocean Beach|bench behind Venus Fitness, Indigo St
+Emma Croydon (Gold)|Downtown|Badger building roof, NW 6th St, door under big white sphere
+Emma Croydon (Silver)|Waning Sands|on toolbox, garage of house on Mamey Cir
+Gerry Northgate|Ocean Beach|in magazine, lifeguard station, south beach
+Ian Harris (Pink)|Ocean Beach|storage cupboard, 5th-floor flat, Adella Whittaker Condominium
+Ian Harris (Gold)|Leaf Links|second shelf, garage of mansion, west side of Delamore Dr
+Ian Harris (Silver)|Ocean Beach|top shelf, middle lifeguard post
+Leon Correo (Pink)|Washington Island|shelf by TV, ground-floor corner room, Waterfront Suites
+Leon Correo (Gold)|Capri|marble TV stand upstairs, mansion on Ravella Dr
+Leon Correo (Silver)|Peacock Bay|corkboard outside room 017, back of suites, Emory Ave
+Lupin Juarez|Key Lento|TV stand, red-and-grey mobile home opposite Rusty Anchor
+Oskar Wolff (Pink)|Capri|corkboard in upstairs office, waterfront warehouse
+Oskar Wolff (Silver)|Oldby Island|steps to ground-floor patio, the Hadley, Oleander Blvd
+Oskar Wolff (Teal)|Belville|grate in garden beside football goal, mansion on Caravel Ct
+Renata Vasquez (Pink)|Decor District|grassy roof above Vangelico, NE 19th St
+Renata Vasquez (Silver)|Bluegrass|on Randy Strall's grave, Cicada Ave
+Renata Vasquez (Teal)|North Mariana County|corner of run-down shed, farm off Pigeon Plum Rd
+Sue Prettyman|Southside|low blue wall by door, blue house SW 13th St
+## g6-col-005
+Blake Balls (Bronze)|Lake Tallaloko|shoe rack at back door of grey house, east shore
+Blake Balls (Gold)|Ambrosia|dresser by suitcase, white-and-blue house, Maple Ln
+Blake Balls (Silver)|Capri|cabinet in garage, pink house, Clovis Way
+Christian Delgado|Shoeless Keys|stack of lockers by the docks
+Christian Freeman (Deep Red)|Downtown|end of bench, south side of Vice Civic Center station
+Christian Freeman (Navy Blue)|Watson Bay|ledge under privacy wall behind blue flats, Longship Dr
+Christian Freeman (Silver)|Port Gellhorn|top catwalk, Gellhorn Drive-In sign, I-404 & Gellhorn Ave
+Duke King (Deep Red)|Ambrosia|counter in garage of brick biker house, Lakewood Way
+Duke King (Navy Blue)|Hamlet|electrical box on roof of Pollo Diablo, Palmetto Ave
+Duke King (Silver)|North Mariana County|filing cabinet in site cabin, middle of Breakwater Quarry
+Garth Buxton|Watson Bay|under porch chair, red-and-white waterfront mobile home, Seabell Ave
+Ichiro Yamada (Bronze)|Vespucci Island|plastic drawers in messy garage, cream villa, Neptune Cir
+Ichiro Yamada (Gold)|Waning Sands|couch in garage of big house, Mamey Cir
+Ichiro Yamada (Silver)|Port Vice City|middle table, baggage room, Terminal E
+Juan Carlos Garcia|Downtown|next to bench at North Vice Ave bus stop
+Lalo Velasco (Bronze)|Ambrosia|folder on TV dresser, red-and-white mobile home, Spruce Ln
+Lalo Velasco (Gold)|Capri|back of garage, waterfront villa, Ravella Dr
+Lalo Velasco (Silver)|Ocean Beach|half wall, upstairs hallway, Atlantis Hotel, Shore Dr
+Mario Rugama (Deep Red)|Oldby Island|under chair by roof door, behind Sole Bros Discount Footwear, Vineyard Dr
+Mario Rugama (Navy Blue)|Belville|garage counter, white villa at end of Caravel Ct
+Mario Rugama (Silver)|Millport|bench, north side of Xero gas station, US-628
+Ricardo Zamudio|Balsero|wooden table, east end of Tisha-Wocka Flea Market
+Seo-Jun Kim|Ocean Beach|under chair, catwalk above Hummingbird Park stands
+Steven Kendricks|Ocean Beach|windowsill, top lookout tower, Wheeler Apartments, Atlantic Ave
+## g6-col-006
+Alexander Avain (Bright Orange)|Ocean Beach|under outdoor couch by apt 16, Harborside Ave & Huevo St
+Alexander Avain (Navy Blue)|Hamlet|staff room, back of LTD gas station, Cicada Ave
+Alexander Avain (Silver)|Crosstown|closet, apt 204, Mirimar Dr
+Asher Rodriguez|Tequesta|top deck of parking garage under Vice Seven Condominiums
+D'Angelou Miles|Waning Sands|L-shaped couch, top back balcony, tan waterfront house, Catalan Blvd
+Demario Richardson (Bronze)|Salton|middle shelf, easternmost container, off SW 7th Ave
+Demario Richardson (Gold)|Port Gellhorn|back storeroom, Buck's Pawn Shop, Orchard Ave
+Demario Richardson (Silver)|Ocean Beach|under folding chair by roof door, big commercial building, Thompson Ave
+Dimitri Petrov|Belville|bottom seat, southern bleachers by two park courts
+Lamont Berry|Little Cuba|side of fridge, blue-and-white house, Northbrook Dr
+Lev Volkov (Bronze)|La Perle|shelf by TV, third floor, Imperial Plaza, NW 9th Ave
+Lev Volkov (Gold)|Leaf Links|under folding chair, front-lawn court, mansion on Delamore Dr
+Lev Volkov (Silver)|Capri|counter in home-gym garage, villa NW of Capri
+Noah Marcus (Bronze)|Vespucci Island|folder on pool table, garage of yellow mansion, east coast
+Noah Marcus (Gold)|Riquezas Keys|under blue chair atop lone tower, south island west coast
+Noah Marcus (Silver)|Tequesta Retreat|table under gazebo by roundabout into Lotus Two, Bayside Dr
+Remy Herbert (Bright Orange)|Key Lento|small court behind Crastenburg Key Lento Resort
+Remy Herbert (Navy Blue)|Capri|counter in home-gym garage, tan villa on Clovis Way
+Remy Herbert (Silver)|Little Cuba|table by gaming setup, El Lado Soleado Condominiums
+Rion Yapa (Bright Orange)|Waning Sands|stone ledge by ladder and gazebo, south tip of eastern island
+Rion Yapa (Navy Blue)|Penmarch Isle|under blue chair, back of Hawthorne Wing, St. Vitus Medical Center
+Rion Yapa (Silver)|Crosstown|unit 10 of Lock 'N' Store under I-97 bridge
+Taylor Blanc|Southside|desk in back office of Xero gas station, SW 3rd Ave
+Wenyen Deng|Watson Bay|electrical box on platform over water, between Yellow Jack Sports Bar and a shed
+## g6-col-007
+Alvin Orlowski|La Perle|bookshelf at door of apt 16, yellow block off Mirimar Dr
+Anthony Poke II (Deep Red)|Oldby Island|corkboard, staff corridor, third floor of Ajax Gym
+Anthony Poke II (Navy Blue)|Peacock Bay|front steps of villa on U-shaped drive off Emory Ave
+Anthony Poke II (Silver)|Washington Beach|counter of lifeguard building, north-east beach
+Armando Ibarra Jr.|Gloriana Key|desk beside laptop, lifeguard station, south beach
+Atonga Alaalatoa|Belville|top seat, north bleachers, Priscilla Kenedy Field
+Bruce Goosen|Port Vice City|uniform shelves, Fire Rescue Station No. 35
+B'ryan Barnett (Bronze)|Crosstown|under chair by roof door, Cappa Appliance building
+B'ryan Barnett (Gold)|Rockridge|billboard catwalk, NW 9th St & NW 5th St
+B'ryan Barnett (Silver)|Bobcat Key|window ledge of Perry's Famous Wide Burgers truck, beach car park
+Christian Yee (Deep Red)|Hamlet|corkboard, back storeroom of the 247, Emory Ave & US-82
+Christian Yee (Navy Blue)|Ocean Beach|under stairs, back of red-and-white flats, Spirea Ln
+Christian Yee (Silver)|Capri|top row, east bleachers, Jackals football field
+Dartanyon Pearson|Key Lento|shelf under TV, white waterfront house, Sunset Dr
+James Bowery (Deep Red)|Southside|under park bench, north-west side of pond off El Joven Blvd
+James Bowery (Navy Blue)|Waning Sands|on closed hot tub behind white-and-grey house, Mamey Cir
+James Bowery (Silver)|Ocean Beach|under chair, ground-level back balcony, Greenwood Tower South
+Robbie Stine (Bronze)|Catalan Key|workbench in garage of white modern mansion, Ocean Sound Rd
+Robbie Stine (Gold)|Crosstown|safe in bedroom of brown camper under I-97 bridge
+Robbie Stine (Silver)|Mount Kalaga|desk in office up ladder above Stone Hills Sawmill
+Tayson Briggs|Salton|Partytown USA upstairs patio, stone wall at edge
+Thien Trinh (Bronze)|Grayson|against nameless gravestone in front of run-down church, Grayson Assembly
+Thien Trinh (Gold)|Watson Bay|glass ledge atop tallest tower of Bitehouse restaurant
+Thien Trinh (Silver)|Gellhorn|porch railing of big blue farmhouse near US-183
+## g6-col-008
+Anthony Herndon (Bronze)|Frogswater|workbench in barn-shaped garage beside farmhouse, US-70
+Anthony Herndon (Gold)|Tequesta|safe in south garage of Sunrise Motel, Bayside Dr
+Anthony Herndon (Silver)|VCIA|under folder, room behind Lost & Found, Vice City International Airport
+Aoi Watanabe|Peacock Bay|railing of top tower, Aurora Theaters, over mall
+Carlos Larios (Bronze)|Ocean Beach|next to gym bag, dugout of ball field in big park
+Carlos Larios (Gold)|Rockridge|under lawn chair, roof of yellow block, NW 9th St
+Carlos Larios (Silver)|Balsero|desk at entrance, U.S. National Mail warehouse, NW 17th St
+Franklin Turner (Bronze)|Belville|side counter, garage of white house, Grace Ave
+Franklin Turner (Gold)|Capri|dresser by stairs, mansion, Coconut Cove Ct
+Franklin Turner (Silver)|Waning Sands|counter in garage of mansion, Catalan Blvd
+Jesus De Fuente|Hamlet|end of upstairs balcony railing, big yellow block, Galerina St
+Jonah Clemmons (Deep Red)|Salton|chess table under blue shelter, SW 4th St
+Jonah Clemmons (Navy Blue)|Southside|roof of Sloppy Joe's Steakhouse, by roof door
+Jonah Clemmons (Silver)|Watson Bay|table in bedroom, riverfront house, north island
+Miguel Ayala|Moreau|stone railing, patio of Moreau Pass State Park ranger station
+Samuel Buono (Deep Red)|Tequesta|north bench, west side of train station
+Samuel Buono (Navy Blue)|Watson Bay|porch bench beside gnome, wooden house, Seabell Ave
+Samuel Buono (Silver)|Grassrivers|electrical box atop radio tower by Sheriff's Office, US-82
+Si-Woo Choo|Washington Beach|ledge around closed Sandy Snacks kiosk
+Terrence Jackson (Deep Red)|Belville|poolside between two loungers, behind pink house east of town
+Terrence Jackson (Navy Blue)|Grassrivers|between red gym bag and bench, station toward North Mariana County
+Terrence Jackson (Silver)|East Lummox County|woodpile in container, front yard of ranch, Tallaloko Lake Rd
+Victor Maravilla|Ambrosia|end of dugout bench, west-side ball field
+Xavier Gomez|Hamlet|side of fridge, staff room of Hamlet Car Wash, Vine St
+## g6-col-009
+Carl Camp|Ambrosia|top seat, north bleachers behind Colonel Crystal Recreation Center
+Chibuike Bello (Bronze)|Ambrosia|side of fridge, blue mobile home, Meadowlark Rd
+Chibuike Bello (Gold)|Waning Sands|counter in garage of beige waterfront villa, Flamingo Pkwy
+Chibuike Bello (Silver)|Little Cuba|roof edge by ladder above Little Cuba Payday Loans, NW 4th Ave
+Damarion Carter (Purple)|Ocean Beach|upstairs balcony railing, yellow-and-teal block, Grape St
+Damarion Carter (Silver)|Washington Beach|folder on cabinet, roof courtyard of Avast Apartments
+Damarion Carter (Yellow)|Waning Sands|catwalk of billboard over I-97
+Jackson Belton|Little Cuba|upstairs balcony railing, white brick house, NW 3rd Ave
+Jakob Markic (Purple)|Tequesta|end of north bench, Tequesta train station
+Jakob Markic (Silver)|Little Cuba|dirty washing machine under stairs, red-and-white block, Northbrook Dr
+Jakob Markic (Yellow)|Lake Tallaloko|base of hoop, front yard of grey house on east shore
+Lloyd Robinson|Tequesta|desk in bridge control tower, Catalan Blvd bridge
+Marquise Bernard|Key Lento|on barrel by Island Dreams Boat Charters, end of dock
+Nikkander Orlov (Purple)|Waning Sands|garage counter by magazine, white villa, Mamey Cir
+Nikkander Orlov (Silver)|Watson Bay|second shelf from bottom under overhang, green house, Seabell Ave
+Nikkander Orlov (Yellow)|Southside|back patio railing, pink house, SW 12th St
+Oluwa Mohammed|Rockridge|desk in small room, middle ground-floor flat, yellow block NW 5th St
+Quinton Allen (Bronze)|East Lummox County|safe on minifridge, red-and-beige camper on river off I-297
+Quinton Allen (Gold)|Emerald Springs|safe in swamp house off Emerald Springs Dr, code 23554
+Quinton Allen (Silver)|Ambrosia|safe at back of room 115, Big Day Motel, US-35, code 4242
+Santiago Lopez|Key Lento|bedside table, yellow-and-white mobile home, Peach Palm Dr
+Terrance Ericks (Bronze)|La Perle|back shelf of lock-up behind Tropical Thrift, Del Rio Blvd
+Terrance Ericks (Gold)|Salton|ledge on high roof, east tower of Aguilar Apartments
+Terrance Ericks (Silver)|Decor District|on clipboard, staff room of Brock's Antiques
+## g6-col-010
+Benjamin Quintana|Ambrosia|windowsill of pavilion by Copperheads field, Reservoir St
+Bingo Johnson|Port Gellhorn|side of fridge, green-and-white mobile home, off Gellhorn Ave
+Dravy Mease (Deep Red)|Hamlet|front patio railing of Skeeter's bar, Aminita Rd
+Dravy Mease (Silver)|Washington Beach|upstairs back balcony, yellow-and-teal waterfront block, Cubera Ln
+Dravy Mease (Yellow)|Ocean Beach|top of a locker in container next to beach gym
+Granian Beach|Watson Bay|bedroom floor, white hoarder house, Kingston Rd
+Laki Maivia (Bronze)|Grassrivers|safe in camper, SW shore of Cottonmouth Lake, code 44017
+Laki Maivia (Gold)|Casanova Island|TV stand, upstairs gym of white modern mansion, Rialto Cswy
+Laki Maivia (Silver)|Ocean Beach|next to gym bag, roof courtyard of light blue block, Atlantic Ave & Viola St
+Lionel Taber|Key Lento|toilet lid in party house, Dolphin Dr
+Maximus Goldbart (Deep Red)|Salton|chess table outside Vice City Parking Dept garage
+Maximus Goldbart (Silver)|Southwind|TV stand under yellow stilt house, Cangrejo St
+Maximus Goldbart (Yellow)|Waning Sands|north-east garage of waterfront mansion, Flamingo Pkwy
+Randolph Topolski (Bronze)|Bluegrass|under folding chair, maintenance shed by farm, Farmers Walk
+Randolph Topolski (Gold)|Tequesta|in magazine by roof door of Fenestra Plaza, under helipad
+Randolph Topolski (Silver)|Manifest Canyon|crate next to old TV, back room of Farmer Scrumpy's Red Apple Orchard
+Rider Butler (Bronze)|Balsero|bookcase, red mobile home, NW 22nd Pl
+Rider Butler (Gold)|Ocean Beach|concrete base of palm by Hummingbird Park pool
+Rider Butler (Silver)|Millport|between bench and payphone, Millport station
+Sione Apa (Deep Red)|Tequesta|locker room bench, Vice Seven Condominiums gym
+Sione Apa (Silver)|Rockridge|back room of apt 23, top floor, Rialto Cswy
+Sione Apa (Yellow)|Grayson|in magazine by side door, deck of Stick's Bar, SR-45
+Tyson Brooks|Waning Sands|white counter in garage gym beside farmhouse SE of Millport (pry garage door)
+Zander Paton|Waning Sands|stone railing behind pavilion, north coast of eastern island
+## g6-col-011
+Axel Hughes|Ambrosia|black couch, backyard of green-and-white mobile home
+Blood Smith|Manifest Canyon|treehouse with red tarp
+Cherry O'Glade|North Mariana County|abandoned train car, south corner of Breakwater Quarry
+Chico Bonez|Hamlet|backyard wrestling ring behind white-and-green house, Grisette Ave
+Chrissy Deangelo|Mount Kalaga|porch of Boulder Cabin
+Danny McLean|Watson Bay|under punch bag in gym corner, red house, north island
+J.D. Wild|Pelican Valley|inside severed alligator head in broken shack off Aminita Rd
+Judas Sterling|Gloriana Key|ledge on stone awning by gnome, above bleachers over bay
+Katie K|Rockridge|roof ledge over entrance of Harper Simmons Legal Services
+L.Heavy|Watson Bay|ledge under crane, by ladder over water
+Luke X|South West Lummox County|dresser by bed, red-and-grey mobile home near SR-73
+Shovel|Wild Hog Point|side table, beach mobile home at end of point
+## g6-col-012
+Angel (Bronze)|Sandbars|ledge in front of Blue Shell Oyster Farms kiosk, northern island
+Angel (Gold)|Catalan Key|roof railing of big mansion, middle of island
+Angel (Silver)|Big Pine|under chair in walled electrical yard behind Dome Depot
+Bambi|Ocean Beach|top of stairs in alley behind Ciao Mangione!, Harborside Ave
+Beverly (Bronze)|Belville|top of cell tower by fallen chair, above burning fields
+Beverly (Gold)|Riquezas Keys|in sand by lone chair, small northern island
+Beverly (Silver)|Bluegrass|barn-shaped garage behind abandoned house, Farmers Walk
+Boris (Bronze)|Washington Beach|dirty mattress, staff room of the 247 and Xero, Atlantic Ave
+Boris (Gold)|North Mariana County|entrance ledge of small building, abandoned lot off NW 3rd Ave
+Boris (Silver)|Millport|metal latch inside big empty tank, Chestnut Dr
+Chastity|Salton|under mannequin hand on red bin outside Lusting Sensations
+Crystal|North Kelly County|bathroom floor, big red barn near SR-27
+Diego|Tequesta|magazine, ground floor of bridge control tower, South Vice Ave
+Drake (Bronze)|Manifest Canyon|men's toilets, Three Needles Recreational Area
+Drake (Gold)|Moreau|workbench in run-down house, MacAlister Gold Mine
+Drake (Silver)|Key Lento|in sand by chair and tent, island SE of Key Lento
+Kalisha (Bronze)|Mount Kalaga|sleeping bag at small camp near Forest Mill Rd
+Kalisha (Gold)|Capri|top of Capri water tower
+Kalisha (Silver)|Bonanza|anchor hitch at end of concrete dock, west coast
+Kalvyn|Ocean Beach|lower middle roof of Harmony Plaza, Atlantic Ave
+Sapphire (Bronze)|Ambrosia|basement bedroom of big red farmhouse, Sycamore Ave
+Sapphire (Gold)|Grassrivers|small ledge on stone tower by the road
+Sapphire (Silver)|Moreau|in boot of car crushed by landslide, MacAlister Gold Mine
+Skyla|Tequesta|under pink chair at reception, Velvet Palm Executive Motel, SW 4th Ave
+## g6-col-013
+Amber|South Leonard County|under chair on ledge by door, Agricore mining tower
+Chip|Watson Bay|on toilet, riverside house off Kingston Rd, north island
+Cleo|Kalaga Reservoir|big battery in supply closet of small building, south end
+Crystal|Downtown|under chair on stone balcony, alley off East Royale St
+Cyrus|VCIA|side of fridge, top-floor flat, Park Apartments
+Daisy|La Perle|corkboard in kitchenette at back of Xero gas station
+Harley|Port Gellhorn|seat against wall inside Delights Cabaret
+Jason|Port Gellhorn|counter in Delights Cabaret toilets
+Kandi|Little Cuba|on toilet, first upstairs flat above Farmacia Tu Salud
+Lance|Ocean Beach|desk in lifeguard stand, south coast
+Lucky|La Perle|dresser by bed, mobile home, Caledonia Blvd & NW 9th Ave
+Mario|Southside|roof edge of Water and Sewage building, VCIA side
+Nevaeh|Bonanza|workbench in barn split by landslide, in the hills
+Nicole|Hamlet|bedside table, upstairs flat on Formosa Ave (door)
+Perla|Balsero|electrical box against control building above trainyard
+Thelma|Key Lento|desk in control room atop tower by Badger warehouse, Badger R&D Tower
+Tracy|Salton|upstairs storeroom floor, Vice-Dale Water Dept building on river
+Vicki|Southside|under chair on top roof of flats, SW 10th Ave & SW 11th St
+## g6-col-014
+Brianna Blue (Deep Red)|Pelican Valley|shelf at back of shed at end of an island compound
+Brianna Blue (Pink)|Moreau|magazine under chair, wrecked cabin off Rockledge Rd
+Brianna Blue (Purple)|Capri|corkboard, staff room of Xero, US-183 & S Cunningham Dr
+Christel (Deep Red)|La Perle|roof railing, Imperial Plaza apartments, NW 9th Ave
+Christel (Pink)|Salton|staff bathroom of RON gas station, NW 15th Ave
+Christel (Purple)|Ocean Beach|under chair above lifts on roof of Sixth & Harper
+Jada Watts (Bronze)|Port Gellhorn|bedside table, brown house, Pennwort St
+Jada Watts (Gold)|Gellhorn|platform atop radio tower by CR 62
+Jada Watts (Silver)|Bobcat Key|sand by fishing gnome, beach-chair toilet, south coast
+Jemila (Deep Red)|Rockridge|upper balcony railing above Lisette's Food Store
+Jemila (Pink)|Peacock Bay|roof railing, yellow L-shaped block, SW 5th Ave
+Jemila (Purple)|Ocean Beach|under electrical box, room up stairs behind Fairbanks Pharmacy
+Kadisha (Deep Red)|North Mariana County|abandoned train car, south end of Breakwater Quarry
+Kadisha (Pink)|VCIA|dirty mattress, red mobile home on SW 19th St, under US-35 ramp
+Kadisha (Purple)|Gellhorn|windowsill of abandoned garage off Butternut Rd
+Kelly (Deep Red)|Port Gellhorn|bottom dresser drawer, red-and-white mobile home off Gellhorn Ave
+Kelly (Pink)|Belville|floor of staff bathroom, Xero on Caledonia Blvd
+Kelly (Purple)|Salton|under chair on red containers by I-97 bridge, toward Tequesta
+Lexi Campbell (Bronze)|Mount Kalaga|dirty mattress in underground bunker, woods toward North Leonard County
+Lexi Campbell (Gold)|Port Gellhorn|safe in storeroom of side building, abandoned Gellhorn Drive-In
+Lexi Campbell (Silver)|Buckskin Swamp|desk in private room, Cougar's Cave adult store, Cargo Rd
+Malena (Deep Red)|Belville|under mannequin hand on workbench, yellow house, Prosperity St & Grace Ave
+Malena (Pink)|Mount Kalaga|wall ledge of fire watchtower, north-east mountains
+Malena (Purple)|Emerald Springs|door at top of spiral stairs under cell tower, Hickory Rd
+MonaLi$a (Bronze)|South Kelly County|men's toilets along southern trails
+MonaLi$a (Gold)|Abismo Key|under lone chair by beached boat on islet to the south-east
+MonaLi$a (Silver)|Featherstone Islands|top deck of rusted beached freighter, Wreck of the Meerwunder
+Pricilla Pace (Bronze)|Mount Kalaga|porch railing of worn pink house off Sassafrass Rd
+Pricilla Pace (Gold)|Capri|top of tower behind Leonida Brewing Co warehouse
+Pricilla Pace (Silver)|Permit Keys|ledge of little library box, north beach of middle island
+Vanessa (Bronze)|North Leonard County|shelf in outhouse at corner of farm
+Vanessa (Gold)|Bayside|safe in back room of Uncle Jack's Liquor, code 7869
+Vanessa (Silver)|Salton|ledge around top roof of Juliet Terrance Apartments
+Zaria RI RI Luckett (Bronze)|Balsero|catwalk of billboard over Bare With Me & SR-25
+Zaria RI RI Luckett (Gold)|Little Hardin Island|sand by lone chair, small peninsula at bottom
+Zaria RI RI Luckett (Silver)|Port Gellhorn|corner of yellow abandoned train car
+## g6-col-015
+Aimie (Deep Red)|Buckskin Swamp|bench on stilt platform mid-swamp (boat needed)
+Aimie (Pink)|Key Lento|toilet in men's room of Rusty Anchor bar
+Aimie (Purple)|Capri|outdoor bed, back balcony of colourful house, Vela Rota Dr
+Braelynn (Deep Red)|North Kelly County|top floor of abandoned observatory, Hoffman Observatory
+Braelynn (Pink)|Port Gellhorn|under bong on ledge behind Xero sign along track, Gellhorn International Raceway
+Braelynn (Purple)|Millport|by mattress, top floor of wrecked church, Bear Hollow Dr
+Chrissie (Deep Red)|Moreau|red blanket in trash-filled cave through mountain, MacAlister Gold Mine
+Chrissie (Pink)|Port Gellhorn|tucked in chair cushion, red mobile home, Baywood Rd
+Chrissie (Purple)|Manifest Canyon|by crate at camp in cave near railway
+Clarissa (Bronze)|Little Cuba|two lawn chairs on roof of yellow block, NW 3rd Ave
+Clarissa (Gold)|North Mariana County|upper roof of Leonida Industrial Services, Breakwater Quarry
+Clarissa (Silver)|Capri|garage counter, yellow villa, north-west peninsula
+Georgia (Deep Red)|Millport|under lawn chair at door of white mobile home, Forest Mill Rd
+Georgia (Pink)|La Perle|sleeping bag on mattress, run-down house, NW 11th St & NW 11th Pl
+Georgia (Purple)|Key Lento|on boxes in storeroom behind Steven Strachan Construction
+Jesenia (Bronze)|Balsero|under lawn chair atop tank AC-2C, Water Analysis lot, SR-120
+Jesenia (Gold)|Vespucci Island|TV stand upstairs, modern mansion, north-west coast
+Jesenia (Silver)|Permit Keys|table under umbrella on sandbar off north coast
+Julia (Bronze)|Wild Hog Point|next to magazine in shack by airport control tower, Wild Hog Airfield
+Julia (Gold)|Ocean Beach|between two magazines by bed, roof courtyard of Ocean Beach Apartments
+Julia (Silver)|Peacock Bay|railing of roof lookout, Bounty Plaza
+Lavinia (Deep Red)|Draper Island|desk in office of refinery maintenance warehouse
+Lavinia (Pink)|Millport|on barrel behind abandoned gas station, Chestnut Dr & Forest Mill Rd
+Lavinia (Purple)|Moreau|shelf inside red crashed train car in river
+Lenora (Deep Red)|Tequesta Retreat|yellow couch at foot of Saint Malo I Condominiums
+Lenora (Pink)|Rockridge|table by moving box, apt 21 top floor, Rialto Cswy
+Lenora (Purple)|Tequesta|railing at top of stairs behind Basix Food & Pharmacy
+Louise (Bronze)|Salton|edge of top roof of abandoned building over courtyard, Westbrook Dr
+Louise (Gold)|Balsero|parapet of north tower over Merlin's Palace Casino
+Louise (Silver)|Belville|on toilet with gnome, rest area by dock on Lake Leonida
+Meghan (Bronze)|Crosstown|upper storeroom next to Vice City Pawn
+Meghan (Gold)|King Gator Adventure Golf|top of tower in US-183 median, behind golf sign
+Meghan (Silver)|Waning Sands|by mattress under gnome, south seawall beach
+Serena (Bronze)|Mount Kalaga|next to blue couch outside run-down barn off Forest Mill Rd
+Serena (Gold)|Peacock Estates|garage counter among mannequins, mansion on Palladia Ln
+Serena (Silver)|Grayson|brown leather chair on beach south-west of town
+## g6-col-016
+Captain Krueks (Blue)|La Perle|north-east corner of roof ledge, abandoned parking garage, Del Rio Blvd
+Captain Krueks (Maroon)|Corsair Key|soap dispenser in women's toilets near boat launch
+Captain Krueks (Purple)|La Perle|back-door step of blue-and-teal house, NW 11th Pl
+Death of Swallow (Blue)|Key Lento|under messy bookshelf, taped-off crime scene house, Surfside Dr
+Death of Swallow (Maroon)|Southside|folder on cabinet, taped-off green house, SW 9th Ave
+Death of Swallow (Purple)|Crosstown|cabinet at top of back stairs, abandoned Marbelle Hotel
+Diddler (Blue)|Gloriana Key|in front of locker under bleachers over bay
+Diddler (Maroon)|Capri|railing atop watchtower over corn maze, Terrapin Rd, east of town
+Diddler (Purple)|Crosstown|billboard catwalk, NE 2nd Ave & NE 9th St
+Disastrous Duo (Blue)|Ambrosia|ledge by orb on lander atop Spaceship House, Cedar St
+Disastrous Duo (Maroon)|South Kelly County|sand by crate and lone couch, far west beach
+Disastrous Duo (Purple)|North Mariana County|back patio railing, building 2 at campground, Terrapin Rd
+iFred (Blue)|Downtown|roof edge of maintenance building by Tamarro Spritz and Dock Ring
+iFred (Maroon)|Watson Bay|windowsill of rabbit castle behind house with Unidentified Animal Pen, Kingston Rd
+iFred (Purple)|Balsero|bookshelf, red mobile home, NW 21st Pl
+Illuminaughty (Blue)|Hamlet|side of fridge, upstairs flat, westernmost red block, Formosa Ave
+Illuminaughty (Maroon)|Stockyard|roof ledge by gnome under mural, NE 5th Ave & Coral Ave
+Illuminaughty (Purple)|Belville|corkboard in garage of cream house for sale, Grace Ave
+Ratface (Blue)|Gullet Marsh|ledge behind feed machine by python pen, Marshland Animal Park
+Ratface (Maroon)|Capri|dog bed on roof of doghouse behind yellow villa, Coconut Cove Ct
+Ratface (Purple)|East Lummox County|cat ledge up tree behind blue house, Tidewater Dr & Tallaloko Lake Rd
+Silver Age Betrayal (Blue)|Ocean Beach|microwave in staff room of LTD, Seaview Blvd
+Silver Age Betrayal (Maroon)|Bobcat Key|women's toilets, seaside car park by Bobcat Bight
+Silver Age Betrayal (Purple)|Watson Bay|chest freezer in room under blue house, Buckeye Rd
+Swallow (Blue)|Salton|picnic table, south patio of Juliet Terrance Apartments
+Swallow (Maroon)|Salton|behind fire alarm by lift, Vice City Airport Village station
+Swallow (Purple)|Port Gellhorn|cassette display shelf, red mobile home by river off Gellhorn Ave
+The Ratster (Blue)|Capri|microwave in staff room of LTD, Vela Rota Dr
+The Ratster (Maroon)|East Lummox County|under blue chair by maintenance building over sewer hatch
+The Ratster (Purple)|Buckskin Swamp|top of swamp lookout tower by alligator statue
+Todd (Blue)|Tequesta|stool in maintenance closet of Xero, Bayside Dr
+Todd (Maroon)|Waning Sands|under side table, screened pool porch of white villa, Fairview Dr
+Todd (Purple)|Richard Barebone State Park|under bench atop lookout tower, south beach
+Wokester (Blue)|Key Lento|end of white bench beside Wonder Whale souvenir shop
+Wokester (Maroon)|Watson Bay|filing cabinet, staff-only hallway of Randy's Big Gas Mart
+Wokester (Purple)|La Perle|under shelf on pallet, storeroom behind Ruth & Tamar's Market
+## g6-col-017
+Flamer (Blue)|Catalan Key|railing of north dock by Dunk can and bin
+Flamer (Red)|Grayson|bookcase, upstairs balcony, Williams Guest House
+Flamer (White)|Watson Bay|corkboard under awning by toilets, Paradise RV Park
+Flamer & Right Wing (Blue)|Ambrosia|table in back office of Xero Food Mart
+Flamer & Right Wing (Red)|Capri|above entrance of abandoned office building
+Flamer & Right Wing (White)|Waning Sands|key holder in garage of white house
+Great Uncle Sam (Blue)|North Leonard County|workbench in garage across from farmhouse
+Great Uncle Sam (Red)|Oldby Island|next to toilet, staff bathroom of RON, SW 4th St & Oleander Blvd
+Great Uncle Sam (White)|Ambrosia|railing left of entrance, Anakala Sam's tiki bar
+Great Uncle Sam & President Blunt (Blue)|Balsero|under plastic chair on roof of Domestic Timbers, across from Pay 'N' Spray
+Great Uncle Sam & President Blunt (Red)|Emerald Springs|men's toilets behind Emerald Springs Country Store
+Great Uncle Sam & President Blunt (White)|Port Gellhorn|on washing machine by laundry basket, mobile home in the north
+Immigrantasma (Blue)|Ambrosia|by folding chair atop American flag water tower
+Immigrantasma (Red)|Abismo Key|toilet tank, women's room at Abismo Key State Park
+Immigrantasma (White)|La Perle|fridge in white-and-brick house, NW 10th Ave
+President Blunt (Blue)|Port Gellhorn|couch at little battlefield re-creation north of town
+President Blunt (Red)|Port Gellhorn|tall billboard among trees, east side of I-404 opposite Moses
+President Blunt (White)|Capri|windowsill on side of Cor Blimey! restaurant
+President Quinn (Blue)|East Lummox County|end of catwalk between billboards over US-628
+President Quinn (Red)|Hamlet|chimney of abandoned house on Vine St
+President Quinn (White)|Mount Kalaga|desk by computer, hunters' warehouse, south-west
+Right Wing (Blue)|Gellhorn|corner atop old tower west of Leonida State Prison
+Right Wing (Red)|Grassrivers|bottom shelf in stockroom of Xero, US-82
+Right Wing (White)|Mount Kalaga|notice board above patio of Redshaw's Gas & General Store
+Right Wing vs Left Wing (Blue)|Watson Bay|on barrel, back patio of abandoned Beachie's bar
+Right Wing vs Left Wing (Red)|Port Gellhorn|seat of rusty bumper car, abandoned theme park, Gellhorn Fun Fair
+Right Wing vs Left Wing (White)|Millport|next to toilet, site cabin of construction site
+Right Wing's Truck (Blue)|Ambrosia|dugout under HALT banner, Ambrosia Raceway
+Right Wing's Truck (Red)|Kelly County|wooden post, top level of lookout over track, Thrillbilly Mud Club
+Right Wing's Truck (White)|Bluegrass|blue couch by side patio of red house, Farmers Walk
+The Educated Woman (Blue)|Crosstown|desk next to laptop, staff office of Globe Oil
+The Educated Woman (Red)|Stockyard|roof corner ledge in front of lawn chair
+The Educated Woman (White)|Key Lento|front steps of red-and-white mobile home, Scuttlebutt Dr
+They (Blue)|Little Cuba|fridge side, kitchenette of RON, NW 3rd St & NW 3rd Ave
+They (Red)|Balsero|billboard catwalk over Tisha-Wocka Flea Market
+They (White)|Peacock Bay|fridge side, apt 6, Aralia Court
+## g6-col-018
+Capsule (Light Blue)|Tequesta|chess table in courtyard, SW 4th Ave
+Capsule (Orange)|Belville|concrete barrier between sand and beach car park
+Capsule (Pink)|Ambrosia|toilet in green mobile home, Birch St
+Diagnosis (Light Blue)|La Perle|kitchen counter, mobile home under I-97 bridge toward Bayside
+Diagnosis (Orange)|Grassrivers|bird's nest on upper roof of Grassrivers Visitor Center
+Diagnosis (Pink)|Bluegrass|billboard catwalk over I-97
+Dr. Placebo (Light Blue)|La Perle|back room of La Perle Coin Laundry
+Dr. Placebo (Orange)|West Vice-Dale County|abandoned hilltop garage, Sallow Springs Dr
+Dr. Placebo (Pink)|Bayside|bottom shelf by exit, back storeroom of RON
+Femi-Nemesis (Bronze)|Maroon Key|top of rusty tower by Aerostat Rd
+Femi-Nemesis (Gold)|La Perle|metal vent on roof of shops off NW 11th St
+Femi-Nemesis (Silver)|VCIA|washing machine, green-and-white mobile home, SW 19th St
+Fornicator (Light Blue)|King Gator Adventure Golf|barrel in tower mid-course
+Fornicator (Orange)|South Kelly County|bin by side door of Xero gas station
+Fornicator (Pink)|Gellhorn|sand by couch and gnome, off Pitchpole Rd
+Funny Bones (Light Blue)|Balsero|bottom kitchen drawer, white mobile home, NW 24th Pl
+Funny Bones (Orange)|Port Gellhorn|under chair atop Port Gellhorn water tower, Old Post Rd
+Funny Bones (Pink)|Hamlet|floor of staff bathroom, Globe Oil
+General Surgeon (Light Blue)|West Vice-Dale County|corkboard in storage garage of the 247
+General Surgeon (Orange)|Hamlet|office of Leonida Truck Stop, Palmetto Ave
+General Surgeon (Pink)|Port Gellhorn|fridge side, green mobile home off Orchard Ave
+MR.I (Light Blue)|Buckskin Swamp|barrel halfway along footbridge into swamp, Omega Pkwy
+MR.I (Orange)|Downtown|roof ledge behind chair, the Snakepit, NE 1st Ave & NE 6th St
+MR.I (Pink)|Decor District|ledge behind broken wall atop catwalk, NE 6th Ave & NE 17th St
+Ratface (Bronze)|La Perle|blue couch inside Jeff's Discount Center warehouse
+Ratface (Gold)|Ocean Beach|very top of radio mast, Vice Beach police station
+Ratface (Silver)|Hamlet|roof behind half wall over Town Hall entrance
+Right Wing (Bronze)|Key Lento|board under giant cup sculpture above the 247, Sunbelt Hwy
+Right Wing (Gold)|VCIA|table by door of ground-floor flat, Park Apartments
+Right Wing (Silver)|Peacock Bay|alley left of Totemica, past red ladder, crate by green door
+Side Effect (Light Blue)|Port Gellhorn|dresser in bedroom of red trailer off Crescent Ct
+Side Effect (Orange)|Rockridge|staff bathroom of Xero, Northbrook Dr
+Side Effect (Pink)|Lake Tallaloko|ledge of Finn's Diner kiosk by closed gas station, east of lake
+Vaccerine (Light Blue)|Hamlet|billboard catwalk over I-97
+Vaccerine (Orange)|Capri|small roof of yellow building behind hair salon, S Cunningham Dr
+Vaccerine (Pink)|Grassrivers|shed behind Lost Mines Souvenirs, US-82

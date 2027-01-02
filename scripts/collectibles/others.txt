@@ -1,0 +1,101 @@
+## g6-col-023
+Orca: A Whole Different Animal|Southwind|on a table at Chicky's Tiki Bar
+Remote Strike|Southwind|building on the dock north-east of Chicky's Tiki Bar, lower deck table
+Dicked Down in Deep Space|Key Lento|yard of a house east of Coastal Auto Care, on a table
+RX Men|Key Lento|magazine rack, 24/7 Key Lento
+Off the Hook|Key Lento|magazine rack, 24/7 Key Lento
+¡BOMBAZO! (Issue 2342)|Hamlet|magazine rack, 24/7 Hamlet
+Special Friends Force (Issue 1)|Hamlet|magazine rack, 24/7 Hamlet
+Body Copy|Hamlet|magazine rack, 24/7 Hamlet
+Law and Litigation in Leonida|Hamlet|apartment block west of Mariana's Cafeteria, 2nd floor left apartment (break in)
+Driveshaft (Issue 193)|Southside|magazine rack, Xero Food Mart Southside
+PÊCHE (Issue 69)|Southside|magazine rack, Xero Food Mart Southside
+High Rollerz (Issue 37)|Tequesta Retreat|under a gazebo on the north tip of Tequesta Retreat (a card is next to it)
+Lethal By Design|Ocean Beach|square block north of the park, SW of WHS Ocean Beach, 3rd floor NE apartment bedroom
+Passion B.C.|Little Cuba|motel east of Fast Cash pawn shop, 2nd floor room
+Ratface (Issue 1)|Little Cuba|magazine rack, Ron Stop'n'Snack Little Cuba
+Ashes of Glory|La Perle|house north of Tyrone's apartment, desk
+Lights, Camera, Affirmative Action|Stockyard|office between Lot6 bar and Stockyard Speedshop Rentals
+Children of Wizard Wang|Stockyard|back of the Dr Froogal clothing store
+Endowed (Issue 27)|Leaf Links|couch by the pool behind the northernmost house (guard)
+Help Me Help You Help Me|Belville|living room of the house north of Peewees
+Two Pricks in the Bush|Capri|house on the north-west road, bedroom on the bed (occupants fight)
+11:59 (Issue 137)|Port Gellhorn|magazine rack, Eager Beaver Express
+Foiled|Port Gellhorn|magazine rack, Eager Beaver Express
+The Johnsons (Issue 1)|Gellhorn|magazine rack, Alpha Convenience Store NE of the Starlet Motel
+Manly Gaze (Issue 36)|Manifest Canyon|Farmer Scrumpy's Red Apple Orchard, climb the tractor at the back, on a barrel
+The Cowboy's Prayer is to Die Young|Millport|on a table, Jacob's Tavern
+Trigger Happy (Issue 99)|Millport|counter of the construction office at the logging camp north of Millport
+Book swap: The Wizard's Ruin|Watson Bay|book swap box
+Book swap: Killer Prom|Key Lento|book swap box
+Book swap: Thighlander|Southside|book swap box
+Book swap: Goodnight, Dollface, Goodnight|Vespucci Island|book swap box
+Book swap: Outback Gas Junkie|Waning Sands|book swap box
+Book swap: Humanity vs Space|Ambrosia|book swap box
+Book swap: Badlands Revenge|Capri|book swap box
+## g6-col-025
+Crowex Octane "Orca"|Port Gellhorn|Kingpin Bowling, back room past the lanes; safe 0300 (Ch2+)
+Crowex Ambassador "Breakfast"|Crosstown|Marbelle Hotel ground-floor safe, code 955214
+Crowex Ambassador|Little Cuba|Casa Guardia roof hatch, safe by cement bags
+Crowex Octane "Midas"|Balsero|Leonida Carrier Warehouse, room past the safe (code 9256)
+Novak Laurent Alcazar|Key Lento|party house on Dolphin Dr, upstairs first bedroom on the left
+Crowex Octane "Elite"|Watson Bay|Palmer Fishing Warehouse, north building 2nd floor
+B&G Ark Royal Quantum|Watson Bay|Watson Bay Safehouse, 2nd floor by the monitors
+B&G Ark Royal Ashore (Lucia)|Belpoint|safe in the wrecked yacht in the lagoon, code 731997
+Novak Laurent Argonaut (beach villa)|Catalan Key|south tip, beach villa past the bridge, turquoise sofa on terrace
+Crowex Submerge "Ratface"|Ocean Beach|penthouse, Luxx Artemis Heights
+B&G Ark Royal Ashore (Saber Shipping)|Balsero|Saber Shipping Facility, room by the stairs with the open safe
+B&G Ark Royal Ashore (Trap House)|Southside|Southside Trap House kitchen
+Novak Laurent Argonaut (Community Center)|Southside|Kamar Devon Community Center, desk by the TV
+## g6-col-024
+Nuestra Senora De La Etica Laxa (5 treasures)|Abismo Key|underwater, south of Key Lento and Abismo Key
+Nuestra Senora De La Noche (7 treasures)|Key Lento|underwater, south of Key Lento
+Urca De Cinco Torres (6 treasures)|Key Lento|underwater, off the south-east shore near the green islands
+Nuestra Senora Lujuriosa (6 treasures)|Key Lento|underwater, off the south-east shore near the green islands
+Urca De Santa Sierra (6 treasures)|Key Lento|underwater, south-east of Key Lento
+Bobcat Dive Site (6 treasures)|Bobcat Key|underwater, west of Bobcat Key (after Maritime Dispute)
+Belpoint Strait (5 treasures)|Belpoint|underwater, off Belpoint (after Maritime Dispute)
+## g6-col-022
+Smooth Sand|Belpoint|north tip of Belpoint (other guide: sandbar off Capri's west coast)
+Swamp|Buckskin Swamp|wooden dock by a lookout tower, middle of the swamp
+Worn Stone|Camp Moonflower|Emerald River bank at Camp Moonflower
+Red Rocks|Manifest Canyon|where the railway crosses the highway
+Water Wheel|Lawton Co. Paper Mill|by the waterwheel of the ruined paper mill, South Moreau
+Jutting Cliff|Mount Kalaga|cliff by a tower overlooking a mine
+Waterfall|Lake Tallaloko|north-west of Tallaloko, overlooking a waterfall
+Seaside|Waning Sands|rocky outcrop on the beach east of Waning Sands
+Ascent Mountain|Mount Kalaga|stone circle on the peak (appears after all others)
+## g6-col-021
+BURG Facility 1|Mile Zero Air Station|west of Mile Zero Air Station, under the yellow platform; safe 80085
+Wrecked Galleon|Abismo Key|just south of Abismo Key
+Downed Private Jet|Abismo Key|south of the bridge between Key Lento and Abismo Key
+Coral Farm|Abismo Key|south-east side of Abismo Key
+Nuestra Senora De La Etica Laxa|Abismo Key|south of Key Lento and Abismo Key (Kenton site)
+Nuestra Senora De La Noche|Key Lento|south of Key Lento (Kenton site)
+Sunken Fishing Vessel|Key Lento|deep, off the south end of Key Lento
+Nuestra Senora Lujuriosa|Key Lento|south-east shore near the green islands (Kenton site)
+Urca De Cinco Torres|Key Lento|south-east shore near the green islands (Kenton site)
+Wrecked Submarine|Key Lento|east of Key Lento near BURG 5
+Urca De Santa Sierra|Key Lento|south-east of Key Lento (Kenton site)
+BURG Facility 5|Key Lento|east of Key Lento near Kenton's shop, very deep
+Sunken Passenger Jet|Key Lento|far east among sand dunes
+Old Shipwreck|Key Lento|far east
+Submerged Fishing Boat|Key Lento|further out east, deep
+Freighter Wreck|Key Lento|east coast, deep
+Sunken Helicopter|Key Lento|east coast, past a sandbar
+Wrecked Sailing Ship|Corsair Key|far east, south of Corsair Key
+Sunken Yacht|Key Lento|just east of Kenton's shop
+Sailboat Wreck|Corsair Key|shallow, south of Corsair Key
+Sunken Fighter Plane|Key Lento|east of the north end of Key Lento
+Nuestra Senora Del Ocio|Corsair Key|off Corsair Key
+Underwater Hotel|The Wonder Whale|west shore, north of The Wonder Whale
+Trolley Car Reefs|Maroon Key|three sunken train cars north of Maroon Key
+BURG Facility 4|Mile Zero Air Station|north of Mile Zero Air Station
+Leonida Bay Carcass|Watson Bay|west of Watson Bay
+Bobcat Key Carcass|Bobcat Key|just off the south shore of Bobcat Key
+Aquatic Bones|Bobcat Key|west of Bobcat Key, south-west of Big Pine
+Capri Sound Carcass|Belpoint|just off the east coast of Belpoint
+BURG Facility 3|Wild Hog Point|west of Wild Hog Point, very deep
+Selfie Circle|Wild Hog Point|ring of statues in seagrass south of Wild Hog Point
+Kraken Sculpture|Dalton Island|south-east of Dalton Island
+BURG Facility 2|Little Hardin Island|east of Little Hardin Island
