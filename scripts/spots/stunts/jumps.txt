@@ -1,0 +1,130 @@
+1|Mile Zero Air Station South|Mariana County|Mile Zero Air Station|Mile Zero Air Station South
+2|Mile Zero Air Station Southeast|Mariana County|Mile Zero Air Station|Mile Zero Air Station Southeast
+3|Saltrock Bridge West|Mariana County|Saltrock Bridge|Saltrock Bridge West
+4|Saltrock Bridge East|Mariana County|Saltrock Bridge|Saltrock Bridge East
+5|Key Lento Bridge West|Mariana County|Key Lento|Key Lento Bridge West
+6|Key Lento Bridge East|Mariana County|Key Lento|Key Lento Bridge East
+7|Schlott Construction Key Lento|Mariana County|Key Lento|Schlott Construction Key Lento
+8|Ocean Sound Road|Mariana County|Mariana County|Ocean Sound Road
+9|Southpoint Airfield|Mariana County|Southpoint Airfield|Southpoint Airfield
+10|Longneck Trail|Mariana County|Mariana County|Longneck Trail
+11|US Route 82 Construction|Mariana County|Mariana County|US Route 82 Construction
+12|Goliath Global Quarry Railroad|Mariana County|Breakwater Quarry|Goliath Global Quarry Railroad
+13|Goliath Global Quarry Storage|Mariana County|Breakwater Quarry|Goliath Global Quarry Storage
+14|Goliath Global Quarry Heap|Mariana County|Breakwater Quarry|Goliath Global Quarry Heap
+15|Goliath Global Quarry Lakeside|Mariana County|Breakwater Quarry|Goliath Global Quarry Lakeside
+16|Goliath Global Quarry Conveyor|Mariana County|Breakwater Quarry|Goliath Global Quarry Conveyor
+17|Nehrling River|Mariana County|Nehrling River|Nehrling River
+18|Peregrine Bay Coastal|Vice-Dale County|Peregrine Bay|Peregrine Bay Coastal
+19|Hamlet Backyard|Vice-Dale County|Hamlet|Hamlet Backyard
+20|Anderson Murphy Construction|Vice-Dale County|Vice-Dale County|Anderson Murphy Construction
+21|Apollo Aggregates Quarry|Vice-Dale County|Peregrine Bay|Apollo Aggregates Quarry
+22|Gator Plaza Parking|Vice-Dale County|Southside|Gator Plaza Parking
+23|Peacock Estate|Vice-Dale County|Peacock Estates|Peacock Estate
+24|Skorpen Brothers Recycling|Vice-Dale County|Vice-Dale County|Skorpen Brothers Recycling
+25|Cargo Road Construction|Vice-Dale County|Vice City International Airport|Cargo Road Construction
+26|Go Postal|Vice-Dale County|Watson Bay|Go Postal
+27|West Vice-Dale County Broken Bridge|Vice-Dale County|Vice-Dale County|West Vice-Dale County Broken Bridge
+28|Schlott Construction West Vice-Dale County|Vice-Dale County|Vice-Dale County|Schlott Construction West Vice-Dale County
+29|Interstate 404|Vice-Dale County|Vice-Dale County|Interstate 404
+30|West Vice-Dale County Landfill|Vice-Dale County|Vice-Dale County|West Vice-Dale County Landfill
+31|VCIA North Central Gate|Vice-Dale County|Vice City International Airport|VCIA North Central Gate
+32|VCIA Gator Parking|Vice-Dale County|Vice City International Airport|VCIA Gator Parking
+33|VCIA Concourse|Vice-Dale County|Vice City International Airport|VCIA Concourse
+34|Banner Hotel & Spa Parking|Vice-Dale County|Downtown|Banner Hotel & Spa Parking
+35|DTH Depot Parking|Vice-Dale County|Vice City International Airport|DTH Depot Parking
+36|VCIA Storage Facility|Vice-Dale County|Vice City International Airport|VCIA Storage Facility
+37|Vice City Parking Department Salton|Vice-Dale County|Salton|Vice City Parking Department Salton
+38|Vice City Parking Department Tequesta|Vice-Dale County|Tequesta|Vice City Parking Department Tequesta
+39|Tequesta MVP Park|Vice-Dale County|Tequesta|Tequesta MVP Park
+40|Tequesta Park In|Vice-Dale County|Tequesta|Tequesta Park In
+41|SW 4th Avenue Construction|Vice-Dale County|Tequesta|SW 4th Avenue Construction
+42|Vice City Parking Department Downtown|Vice-Dale County|Downtown|Vice City Parking Department Downtown
+43|Valdemar on the River Parking North|Vice-Dale County|Downtown|Valdemar on the River Parking North
+44|Valdemar on the River Parking South|Vice-Dale County|Downtown|Valdemar on the River Parking South
+45|Downtown MVP Park|Vice-Dale County|Downtown|Downtown MVP Park
+46|Shoreline Park Amphitheater|Vice-Dale County|Shoreline|Shoreline Park Amphitheater
+47|Mariner's Highway|Vice-Dale County|Downtown|Mariner's Highway
+48|Port Vice City Plus Parking|Vice-Dale County|Port Vice City|Port Vice City Plus Parking
+49|Dalton Island Sculpture Park|Vice-Dale County|Dalton Island|Dalton Island Sculpture Park
+50|Ocean Beach Marina|Vice-Dale County|Ocean Beach|Ocean Beach Marina
+51|Harrison Harbor Parking|Vice-Dale County|Ocean Beach|Harrison Harbor Parking
+52|Vice Beach Police Headquarters|Vice-Dale County|Washington Beach|Vice Beach Police Headquarters
+53|Cruda Y Asi|Vice-Dale County|Ocean Beach|Cruda Y Asi
+54|Sixth & Harper Parking|Vice-Dale County|Ocean Beach|Sixth & Harper Parking
+55|Ocean Beach Plus Parking|Vice-Dale County|Ocean Beach|Ocean Beach Plus Parking
+56|Ocean Beach MVP Park South|Vice-Dale County|Ocean Beach|Ocean Beach MVP Park South
+57|Vice City Parking Department Ocean Beach|Vice-Dale County|Ocean Beach|Vice City Parking Department Ocean Beach
+58|Vice Beach Park In|Vice-Dale County|Washington Beach|Vice Beach Park In
+59|7777 Ocean Beach Parking|Vice-Dale County|Ocean Beach|7777 Ocean Beach Parking
+60|Nolan Center Parking|Vice-Dale County|Ocean Beach|Nolan Center Parking
+61|Ocean Beach MVP Park North|Vice-Dale County|Ocean Beach|Ocean Beach MVP Park North
+62|Hoopla Construction|Vice-Dale County|Decor District|Hoopla Construction
+63|Dolly and Darrel Zimmermann Parking|Vice-Dale County|Decor District|Dolly and Darrel Zimmermann Parking
+64|Opulence Construction|Vice-Dale County|Decor District|Opulence Construction
+65|Interstate 97 West|Vice-Dale County|Vice-Dale County|Interstate 97 West
+66|Interstate 97 East|Vice-Dale County|Vice-Dale County|Interstate 97 East
+67|Mastodon U.S.A|Vice-Dale County|Vice-Dale County|Mastodon U.S.A
+68|Blackwell Sandrock|Vice-Dale County|Vice-Dale County|Blackwell Sandrock
+69|La Perle Parking Lot|Vice-Dale County|La Perle|La Perle Parking Lot
+70|Vice-Dale Police Parking|Vice-Dale County|Vice-Dale County|Vice-Dale Police Parking
+71|Apollo Aggregates South|Vice-Dale County|Peregrine Bay|Apollo Aggregates South
+72|Leone Street|Vice-Dale County|Vice-Dale County|Leone Street
+73|Lake Leonida Lock South|Leonard County|Lake Leonida|Lake Leonida Lock South
+74|Waste Transfer Services Lake|Leonard County|Ambrosia|Waste Transfer Services Lake
+75|Waste Transfer Services Pond|Leonard County|Ambrosia|Waste Transfer Services Pond
+76|Waste Transfer Services North|Leonard County|Ambrosia|Waste Transfer Services North
+77|Waste Transfer Services South|Leonard County|Ambrosia|Waste Transfer Services South
+78|Lake Bonner Construction East|Leonard County|Lake Bonner|Lake Bonner Construction East
+79|Lake Bonner Construction West|Leonard County|Lake Bonner|Lake Bonner Construction West
+80|Thundergulf|Leonard County|Waning Sands|Thundergulf
+81|Lake Leonida Lock East|Leonard County|Lake Leonida|Lake Leonida Lock East
+82|Richard Barebone Overpass South|Leonard County|Richard Barebone State Park|Richard Barebone Overpass South
+83|Richard Barebone Overpass North|Leonard County|Richard Barebone State Park|Richard Barebone Overpass North
+84|The Free State of Henry Perculay|Leonard County|Leonard County|The Free State of Henry Perculay
+85|Kalaga River|Leonard County|Kalaga River|Kalaga River
+86|The Hog House|Kelly County|Kelly County|The Hog House
+87|Gellhorn Pylons|Kelly County|Port Gellhorn|Gellhorn Pylons
+88|Gellhorn International Raceway|Kelly County|Port Gellhorn|Gellhorn International Raceway
+89|Gellhorn Hilltop|Kelly County|Port Gellhorn|Gellhorn Hilltop
+90|Gellhorn Campsite|Kelly County|Port Gellhorn|Gellhorn Campsite
+91|Abandoned Radio Station|Kelly County|Kelly County|Abandoned Radio Station
+92|Axiom House|Kelly County|Kelly County|Axiom House
+93|Draper Island|Kelly County|Draper Island|Draper Island
+94|Gellhorn Drive-In Theatre|Kelly County|Port Gellhorn|Gellhorn Drive-In Theatre
+95|Prairie Court|Kelly County|Port Gellhorn|Prairie Court
+96|Port Gellhorn Center of Praise & Purpose|Kelly County|Port Gellhorn|Port Gellhorn Center of Praise & Purpose
+97|Gellhorn Roadworks West|Kelly County|Port Gellhorn|Gellhorn Roadworks West
+98|Gellhorn Roadworks East|Kelly County|Port Gellhorn|Gellhorn Roadworks East
+99|Starlet Motel Construction|Kelly County|Gellhorn|Starlet Motel Construction
+100|Howe Dairy|Kelly County|Kelly County|Howe Dairy
+101|County Route 62 Roadworks|Kelly County|Kelly County|County Route 62 Roadworks
+102|Kelly River|Kelly County|Kelly River|Kelly River
+103|South Ambrosia Broken Bridge|Kelly County|Ambrosia|South Ambrosia Broken Bridge
+104|South Ambrosia Water Treatment|Kelly County|Ambrosia|South Ambrosia Water Treatment
+105|Saputka River|Kelly County|Saputka River|Saputka River
+106|Manifest Canyon Trail East|Kelly County|Manifest Canyon|Manifest Canyon Trail East
+107|Manifest Canyon Trail West|Kelly County|Manifest Canyon|Manifest Canyon Trail West
+108|North Kelly County Railroad|Kelly County|Kelly County|North Kelly County Railroad
+109|North Kelly County Ledge|Kelly County|Kelly County|North Kelly County Ledge
+110|Mud Club Pond|Kelly County|Frogswater|Mud Club Pond
+111|Manifest Canyon|Kelly County|Manifest Canyon|Manifest Canyon
+112|Lake Leonida Lock Northwest|Kelly County|Lake Leonida|Lake Leonida Lock Northwest
+113|Lake Leonida Lock West|Kelly County|Lake Leonida|Lake Leonida Lock West
+114|Lake Leonida Lock Southwest|Kelly County|Lake Leonida|Lake Leonida Lock Southwest
+115|Mount Kalaga Lookout Point|Lummox County|Mount Kalaga National Park|Mount Kalaga Lookout Point
+116|Kalaga Roadside|Lummox County|Mount Kalaga National Park|Kalaga Roadside
+117|Millport Harbor|Lummox County|Millport|Millport Harbor
+118|Mount Kalaga Visitor Center|Lummox County|Mount Kalaga National Park|Mount Kalaga Visitor Center
+119|West Kalaga Logging|Lummox County|Mount Kalaga National Park|West Kalaga Logging
+120|Kalaga Pond|Lummox County|Mount Kalaga National Park|Kalaga Pond
+121|Kalaga Ramp|Lummox County|Mount Kalaga National Park|Kalaga Ramp
+122|Kalaga Ridge|Lummox County|Mount Kalaga National Park|Kalaga Ridge
+123|Grayson Rail Tunnel|Lummox County|Grayson|Grayson Rail Tunnel
+124|Dock Coal Company Freeway|Lummox County|Lummox County|Dock Coal Company Freeway
+125|Moreau Coal Mound|Lummox County|Moreau|Moreau Coal Mound
+126|US Route 628|Lummox County|Lummox County|US Route 628
+127|Moreau Broken Bridge|Lummox County|Moreau|Moreau Broken Bridge
+128|North Moreau Broken Bridge|Lummox County|Moreau|North Moreau Broken Bridge
+129|Bonanza Harbor|Lummox County|Bonanza|Bonanza Harbor
+130|Macalister Gold Mine|Lummox County|MacAlister Gold Mine|Macalister Gold Mine

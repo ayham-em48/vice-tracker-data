@@ -241,7 +241,9 @@ export function check(data, prev) {
       if (m.home !== undefined && typeof m.home !== 'boolean') fail('mapImage: "home" must be true or false');
       if (m.enabled !== undefined && typeof m.enabled !== 'boolean') fail('mapImage: "enabled" must be true or false');
       if (m.landmarks !== undefined && !https(m.landmarks)) fail('mapImage: "landmarks" must be an https:// link');
+      if (m.spots !== undefined && !https(m.spots)) fail('mapImage: "spots" must be an https:// link');
       if (m.creditUrl !== undefined && !https(m.creditUrl)) fail('mapImage: "creditUrl" must be an https:// link');
+      if (m.accessMinutes !== undefined && !(Number.isInteger(m.accessMinutes) && m.accessMinutes >= 0 && m.accessMinutes <= 1440)) fail('mapImage: "accessMinutes" must be a whole number of minutes, 0 to 1440');
       maxLen(m.title, 40, 'mapImage', 'title');
       maxLen(m.credit, 100, 'mapImage', 'credit');
     }

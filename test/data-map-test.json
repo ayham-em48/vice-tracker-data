@@ -1,7 +1,7 @@
 {
   "$schema": "./data.schema.json",
-  "version": 5.0,
-  "updatedAt": "2027-01-01",
+  "version": 5.3,
+  "updatedAt": "2027-01-02",
   "update": {
     "latestVersion": "1.1.0",
     "minVersion": "1.2.0",
@@ -212,16 +212,18 @@
   "mapImage": {
     "enabled": true,
     "title": "Leonida map",
-    "image": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-yanis-v18/preview.webp",
-    "width": 15104,
-    "height": 20992,
-    "tiles": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-yanis-v18/{z}/{x}/{y}.jpg",
-    "tilesHD": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-yanis-v18/hd/{z}/{x}/{y}.jpg",
+    "image": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-day/preview.webp",
+    "width": 30208,
+    "height": 41984,
+    "tiles": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-day/{z}/{x}/{y}.jpg",
+    "tilesHD": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-day/hd/{z}/{x}/{y}.jpg",
     "tileSize": 256,
     "home": true,
-    "credit": "Map + landmarks: gtadb.org & contributors, YANIS V18 (CC BY 4.0), cropped",
+    "credit": "Map + landmarks: gtadb.org & contributors, Day map (CC BY 4.0), cropped",
     "creditUrl": "https://map.gtadb.org",
-    "landmarks": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-yanis-v18/landmarks.json"
+    "landmarks": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-day/landmarks.json",
+    "spots": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-day/spots.json",
+    "accessMinutes": 10
   },
   "auth": {
     "allowGuest": true
@@ -1933,21 +1935,42 @@
           "name": "Steal Vehicles for Moses",
           "description": "Moses · Chapter 2. Opens after the Moses story mission. Tick each car under Optional tasks.",
           "character": "Jason or Lucia",
-          "giver": "Moses"
+          "giver": "Moses",
+          "pins": [
+            {
+              "x": 0.31927,
+              "y": 0.38065,
+              "label": "Watkins Auto Parts"
+            }
+          ]
         },
         {
           "id": "g6-side-010",
           "name": "Veteran Hunted",
           "description": "Bret Vogel · Chapter 2 · Jason only. Bret texts after Coffee Break.",
           "character": "Jason",
-          "giver": "Bret Vogel"
+          "giver": "Bret Vogel",
+          "pins": [
+            {
+              "x": 0.56114,
+              "y": 0.18548,
+              "label": "Killtelligence Provisions"
+            }
+          ]
         },
         {
           "id": "g6-side-011",
           "name": "Bret's Hunting Decks",
           "description": "Bret Vogel · Chapter 2 · Jason only. Shoot all 15 target decks for the Fair Game trophy.",
           "character": "Jason",
-          "giver": "Bret Vogel"
+          "giver": "Bret Vogel",
+          "pins": [
+            {
+              "x": 0.56114,
+              "y": 0.18548,
+              "label": "Killtelligence Provisions"
+            }
+          ]
         },
         {
           "id": "g6-side-012",
@@ -1968,56 +1991,112 @@
           "name": "Twist Wrist, Smash, Grab",
           "description": "Billy · Chapter 2.",
           "character": "Jason or Lucia",
-          "giver": "Billy"
+          "giver": "Billy",
+          "pins": [
+            {
+              "x": 0.4805,
+              "y": 0.31001,
+              "label": "Thrillbilly Mud Club"
+            }
+          ]
         },
         {
           "id": "g6-side-014",
           "name": "Mall Rats",
           "description": "Billy · Chapter 3.",
           "character": "Jason or Lucia",
-          "giver": "Billy"
+          "giver": "Billy",
+          "pins": [
+            {
+              "x": 0.4805,
+              "y": 0.31001,
+              "label": "Thrillbilly Mud Club"
+            }
+          ]
         },
         {
           "id": "g6-side-015",
           "name": "The Impaler",
           "description": "Billy · Chapter 3.",
           "character": "Jason or Lucia",
-          "giver": "Billy"
+          "giver": "Billy",
+          "pins": [
+            {
+              "x": 0.4805,
+              "y": 0.31001,
+              "label": "Thrillbilly Mud Club"
+            }
+          ]
         },
         {
           "id": "g6-side-016",
           "name": "Hometown Heroes",
           "description": "Billy · Chapter 3. Finishes the strand: The Lone Rider trophy.",
           "character": "Jason or Lucia",
-          "giver": "Billy"
+          "giver": "Billy",
+          "pins": [
+            {
+              "x": 0.4805,
+              "y": 0.31001,
+              "label": "Thrillbilly Mud Club"
+            }
+          ]
         },
         {
           "id": "g6-side-017",
           "name": "Join a Street Race",
           "description": "Yago · Chapter 3. Hit n Run VC racers in Salton. Counts for the trophy.",
           "character": "Jason or Lucia",
-          "giver": "Yago"
+          "giver": "Yago",
+          "pins": [
+            {
+              "x": 0.66862,
+              "y": 0.53563,
+              "label": "El Rincón Notorio"
+            }
+          ]
         },
         {
           "id": "g6-side-018",
           "name": "Bumper to Bumper",
           "description": "Yago · Chapter 3 · Jason only. Counts for the trophy.",
           "character": "Jason",
-          "giver": "Yago"
+          "giver": "Yago",
+          "pins": [
+            {
+              "x": 0.66862,
+              "y": 0.53563,
+              "label": "El Rincón Notorio"
+            }
+          ]
         },
         {
           "id": "g6-side-019",
           "name": "Race Against Yago",
           "description": "Yago · Chapter 3 · Jason only. Time-sensitive and missable. Not needed for 100%.",
           "character": "Jason",
-          "giver": "Yago"
+          "giver": "Yago",
+          "pins": [
+            {
+              "x": 0.66862,
+              "y": 0.53563,
+              "label": "El Rincón Notorio"
+            }
+          ]
         },
         {
           "id": "g6-side-020",
           "name": "Brother to Brother",
           "description": "Yago · Chapter 3 · Jason only. Counts for the trophy.",
           "character": "Jason",
-          "giver": "Yago"
+          "giver": "Yago",
+          "pins": [
+            {
+              "x": 0.66862,
+              "y": 0.53563,
+              "label": "El Rincón Notorio"
+            }
+          ]
         },
         {
           "id": "g6-side-021",
@@ -2073,49 +2152,98 @@
           "name": "Yasmani's Jewelry Jobs",
           "description": "Yasmani · Chapter 3.",
           "character": "Jason or Lucia",
-          "giver": "Yasmani"
+          "giver": "Yasmani",
+          "pins": [
+            {
+              "x": 0.66522,
+              "y": 0.53266,
+              "label": "Vape & Smoke Shop"
+            }
+          ]
         },
         {
           "id": "g6-side-027",
           "name": "Yasmani's ATM Jobs",
           "description": "Yasmani · Chapter 3.",
           "character": "Jason or Lucia",
-          "giver": "Yasmani"
+          "giver": "Yasmani",
+          "pins": [
+            {
+              "x": 0.66522,
+              "y": 0.53266,
+              "label": "Vape & Smoke Shop"
+            }
+          ]
         },
         {
           "id": "g6-side-028",
           "name": "Yasmani's Payday Loans Jobs",
           "description": "Yasmani · Chapter 3.",
           "character": "Jason or Lucia",
-          "giver": "Yasmani"
+          "giver": "Yasmani",
+          "pins": [
+            {
+              "x": 0.66522,
+              "y": 0.53266,
+              "label": "Vape & Smoke Shop"
+            }
+          ]
         },
         {
           "id": "g6-side-029",
           "name": "Tail the Security Van",
           "description": "Yasmani · Chapter 3.",
           "character": "Jason or Lucia",
-          "giver": "Yasmani"
+          "giver": "Yasmani",
+          "pins": [
+            {
+              "x": 0.66522,
+              "y": 0.53266,
+              "label": "Vape & Smoke Shop"
+            }
+          ]
         },
         {
           "id": "g6-side-030",
           "name": "Randy's Wish List",
           "description": "Randy · Chapter 3. Steal 16 cars for the Supply & Demand trophy. Tick each car under Optional tasks.",
           "character": "Jason or Lucia",
-          "giver": "Randy"
+          "giver": "Randy",
+          "pins": [
+            {
+              "x": 0.5719,
+              "y": 0.49665,
+              "label": "Leonida Auto World"
+            }
+          ]
         },
         {
           "id": "g6-side-031",
           "name": "Take Out Kitty Litter",
           "description": "Tyrone · Chapter 3 · Jason only.",
           "character": "Jason",
-          "giver": "Tyrone"
+          "giver": "Tyrone",
+          "pins": [
+            {
+              "x": 0.6914,
+              "y": 0.46913,
+              "label": "La Perle"
+            }
+          ]
         },
         {
           "id": "g6-side-032",
           "name": "Spin On This",
           "description": "Tyrone · Chapter 3 · Jason only. Finishes the strand: Spin On This! trophy.",
           "character": "Jason",
-          "giver": "Tyrone"
+          "giver": "Tyrone",
+          "pins": [
+            {
+              "x": 0.6914,
+              "y": 0.46913,
+              "label": "La Perle"
+            }
+          ]
         },
         {
           "id": "g6-side-033",

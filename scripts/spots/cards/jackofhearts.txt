@@ -1,0 +1,36 @@
+24|MonaLi$a (Gold)|Mariana County|Abismo Key|Small island south of Abismo Key, beside a beach chair (boat)
+32|Pricilla Pace (Silver)|Mariana County|Permit Keys|Small community on a central island, on a wooden stand (boat)
+10|Brianna Blue (Red)|Mariana County|Pelican Valley|Shed on an island west of Pelican Valley, large shelf (boat)
+35|Jada Watts (Silver)|Mariana County|Bobcat Key|South beach, in front of a garden gnome
+1|Kadisha (Red)|Mariana County|Breakwater Quarry|Train carriage south of Breakwater Quarry
+11|Briana Blue (Purple)|Mariana County|Capri|Xero Gas Station south of Capri, staff room bulletin board
+33|Pricilla Pace (Gold)|Mariana County|Tortoise Lake|Top of a water tower north of Tortoise Lake
+18|Jemila (Pink)|Vice-Dale County|Peacock Bay|Rooftop of a three-storey apartment building, by a lawn chair
+29|Vanessa (Silver)|Vice-Dale County|Salton|Rooftop of a tall apartment building west of Tequesta, by a lawn chair
+5|Kelly (Purple)|Vice-Dale County|Tequesta|Atop shipping containers beside a freeway, in a crate
+3|Kadisha (Pink)|Vice-Dale County|Salton|House below a freeway, on a mattress (break the door)
+9|Christel (Pink)|Vice-Dale County|Salton|RON Stop'N'Snack staff bathroom
+19|Zaria "RI RI" Luckett (Bronze)|Vice-Dale County|Balsero|Top of a billboard, two ladders
+16|Jemila (Red)|Vice-Dale County|Rockridge|Rooftop of Lisette's Food Store, via stairs and fence behind it
+7|Christel (Red)|Vice-Dale County|La Perle|Rooftop of a large orange apartment building, by lawn chairs
+30|Vanessa (Gold)|Vice-Dale County|Bayside|Uncle Jack's Liquor back office safe, code 7869
+17|Jemila (Purple)|Vice-Dale County|Ocean Beach|Upstairs back room of Fairbanks Pharmacy, via external staircase
+8|Christel (Purple)|Vice-Dale County|Ocean Beach|Rooftop of Sixth & Harper Food Court, Parking Level 4 then stairs
+6|Kelly (Pink)|Leonard County|Belville|Xero Gas Station bathroom (break the staff door)
+13|Malena (Red)|Leonard County|Belville|House full of mannequins, desk in bedroom, via backdoor
+21|Zaria "RI RI" Luckett (Gold)|Leonard County|Little Hardin Island|Beach on the southwest point (boat)
+25|Lexi Campbell (Bronze)|Leonard County|North Leonard County|Bunker near a treehouse on the county edge, on a mattress
+28|Vanessa (Bronze)|Leonard County|North Leonard County|Outhouse, on a shelf
+14|Malena (Purple)|Kelly County|Buckskin Swamp|Top of a spiral staircase at a radio tower on the swamp's east side
+26|Lexi Campbell (Silver)|Kelly County|Buckskin Swamp|Abandoned Cougar's Cave Adult Store, office desk
+22|MonaLi$a (Bronze)|Kelly County|South Kelly County|Roadside public bathroom, men's room
+36|Jada Watts (Gold)|Kelly County|Gellhorn|Top of a radio tower south of the Starlet Motel
+2|Kadisha (Purple)|Kelly County|Gellhorn|Small garage west of the Starlet Motel, on a window ledge
+20|Zaria "RI RI" Luckett (Silver)|Kelly County|Port Gellhorn|Train carriage by the tracks, just north of Moses
+34|Jada Watts (Bronze)|Kelly County|Port Gellhorn|House in the west of Port Gellhorn, bedside table (alarmed)
+27|Lexi Campbell (Gold)|Kelly County|Port Gellhorn|Safe in a storage building by the drive-in cinema
+4|Kelly (Red)|Kelly County|Port Gellhorn|Pink trailer, open drawer in the bedroom
+15|Malena (Pink)|Lummox County|Dawson Dam|Window ledge at the top of a firewatch tower on a hill
+31|Pricilla Pace (Bronze)|Lummox County|Dawson Dam|Rear porch of a house north of Dawson Dam
+12|Brianna Blue (Pink)|Lummox County|Moreau|Inside Outlaw's Hut north of Moreau, via basement and ladder
+23|MonaLi$a (Silver)|Lummox County|Featherstone Islands|Top of the control room on a wrecked cargo ship off the islands

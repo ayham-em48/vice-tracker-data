@@ -2,10 +2,13 @@
 # into a standard {z}/{x}/{y}.jpg pyramid of the island crop, legend panel removed.
 import os,sys,math,shutil
 from PIL import Image
+# usage: gtadb-map-tiles.py <gtadb tile set dir> <out dir> [scale]
+# scale 1: a tile set whose deepest gtadb zoom is 5 (YANIS); scale 2: deepest zoom 6 (Day).
 src,out=sys.argv[1],sys.argv[2]
-X0,Y0,X1,Y1=5120,5120,20224,26112
+K=int(sys.argv[3]) if len(sys.argv)>3 else 1
+X0,Y0,X1,Y1=5120*K,5120*K,20224*K,26112*K   # the island, in gtadb world pixels at the deepest zoom
 W,H=X1-X0,Y1-Y0
-BG=(44,103,164); S=256; ZMAX=7
+BG=tuple(int(v) for v in (sys.argv[4].split(',') if len(sys.argv)>4 else (44,103,164))); S=256; ZMAX=7+(K-1)
 cache={}
 def srct(gz,x,y):
   p=os.path.join(src,str(gz),f'{gz},{y},{x}.jpg')
@@ -42,8 +45,8 @@ for Z in (1,0):
           if os.path.exists(p): c.paste(Image.open(p),(i*S,j*S))
       d=os.path.join(out,str(Z),str(tx)); os.makedirs(d,exist_ok=True)
       c.resize((S,S),Image.LANCZOS).save(os.path.join(d,f'{ty}.jpg'),quality=95,subsampling=0); count+=1
-# preview from zoom 4 (1/8 size)
-Z=4; f=8; pw,ph=math.ceil(W/f),math.ceil(H/f)
+# preview from zoom ZMAX-3 (1/8 size)
+Z=ZMAX-3; f=8; pw,ph=math.ceil(W/f),math.ceil(H/f)
 P=Image.new('RGB',(pw,ph),BG)
 for tx in range(math.ceil(pw/S)):
   for ty in range(math.ceil(ph/S)):
