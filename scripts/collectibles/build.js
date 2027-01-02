@@ -46,3 +46,11 @@ for (const item of col.items) {
 }
 fs.writeFileSync(dataOut, JSON.stringify(data, null, 2) + '\n');
 console.log(stats);
+// The map's spots file format (map/gtadb-day/spots.json): [n, x, y, sure, title, hint, near].
+if (process.argv[5]) {
+  const P = { exact: 'e', near: 'n', street: 'n', approx: 'n', area: 'a', none: '-' };
+  const sets = {};
+  for (const [item, spots] of Object.entries(all)) sets[item] = spots.map((s, i) => [i + 1, s.x ?? 0, s.y ?? 0, P[s.precision] || '-', `#${i + 1} ${s.label}`, s.where.replace(/^[^:]*: /, ''), s.gtadb && byId[s.gtadb] ? byId[s.gtadb].name : '']);
+  fs.writeFileSync(process.argv[5], JSON.stringify({ version: 1, note: 'Positions: gtadb.org landmark positions (CC BY 4.0) on the Day map crop. Hints: our own notes from written guides. [n, x, y, sure(e exact, n near a named place, a area only, - not placed), title, hint, near]', sets }));
+  console.log('spots file', Object.values(sets).reduce((a, v) => a + v.length, 0));
+}
