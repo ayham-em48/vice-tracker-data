@@ -236,10 +236,14 @@ export function check(data, prev) {
       if (!https(m.image)) fail('mapImage: "image" must be an https:// link');
       for (const f of ['width', 'height']) if (!(Number.isInteger(m[f]) && m[f] >= 256)) fail(`mapImage: "${f}" must be a whole number of pixels, 256 or more`);
       if (m.tiles !== undefined && !(https(m.tiles) && /\{z\}.*\{x\}.*\{y\}/.test(m.tiles))) fail('mapImage: "tiles" must be an https:// link with {z}, {x} and {y}');
+      if (m.tilesHD !== undefined && !(https(m.tilesHD) && /\{z\}.*\{x\}.*\{y\}/.test(m.tilesHD))) fail('mapImage: "tilesHD" must be an https:// link with {z}, {x} and {y}');
       if (m.tileSize !== undefined && !(Number.isInteger(m.tileSize) && m.tileSize >= 128)) fail('mapImage: "tileSize" must be a whole number, 128 or more');
       if (m.home !== undefined && typeof m.home !== 'boolean') fail('mapImage: "home" must be true or false');
+      if (m.enabled !== undefined && typeof m.enabled !== 'boolean') fail('mapImage: "enabled" must be true or false');
+      if (m.landmarks !== undefined && !https(m.landmarks)) fail('mapImage: "landmarks" must be an https:// link');
+      if (m.creditUrl !== undefined && !https(m.creditUrl)) fail('mapImage: "creditUrl" must be an https:// link');
       maxLen(m.title, 40, 'mapImage', 'title');
-      maxLen(m.credit, 80, 'mapImage', 'credit');
+      maxLen(m.credit, 100, 'mapImage', 'credit');
     }
   }
 

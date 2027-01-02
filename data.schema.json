@@ -88,14 +88,18 @@
       "required": ["image", "width", "height"],
       "additionalProperties": false,
       "properties": {
+        "enabled": { "type": "boolean", "default": true, "description": "false turns the map off everywhere in the app (no Home banner, no map page, no Show on map). There is no backup map." },
         "title": { "type": "string", "minLength": 1, "maxLength": 40, "description": "Top of the map page. Default \"Leonida map\"." },
         "image": { "type": "string", "pattern": "^https://", "description": "The whole map as one image (webp, png or jpg). Also used as the Home banner picture." },
         "width": { "type": "integer", "minimum": 256, "description": "Full map width in pixels." },
         "height": { "type": "integer", "minimum": 256, "description": "Full map height in pixels." },
         "tiles": { "type": "string", "pattern": "^https://.*\\{z\\}.*\\{x\\}.*\\{y\\}", "description": "Optional tiles, like https://…/{z}/{x}/{y}.webp, for sharp zoom on big images." },
+        "tilesHD": { "type": "string", "pattern": "^https://.*\\{z\\}.*\\{x\\}.*\\{y\\}", "description": "Optional double-size tiles for 2x/3x phone screens: {z} is the 2x2 block of normal tiles at zoom z+1 (scripts/gtadb-map-hd.py). Fewer downloads, same sharpness." },
         "tileSize": { "type": "integer", "minimum": 128, "default": 1024 },
         "home": { "type": "boolean", "default": true, "description": "false hides the map banner on Home." },
-        "credit": { "type": "string", "maxLength": 80, "description": "Optional credit line shown on the map." }
+        "credit": { "type": "string", "maxLength": 100, "description": "Optional credit line shown on the map." },
+        "creditUrl": { "type": "string", "pattern": "^https://", "description": "Optional link for the credit line (e.g. the license)." },
+        "landmarks": { "type": "string", "pattern": "^https://", "description": "Optional landmarks file (map/<name>/landmarks.json) drawn as small dots on the map." }
       }
     },
     "completion": {

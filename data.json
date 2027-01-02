@@ -1,7 +1,7 @@
 {
   "$schema": "./data.schema.json",
-  "version": 4.9,
-  "updatedAt": "2026-12-27",
+  "version": 5.0,
+  "updatedAt": "2027-01-01",
   "update": {
     "latestVersion": "1.1.0",
     "minVersion": "1.2.0",
@@ -210,13 +210,18 @@
     "outNowDays": 7
   },
   "mapImage": {
+    "enabled": true,
     "title": "Leonida map",
-    "image": "https://ayham-em48.github.io/vice-tracker-data/map/leonida-yanis-v18-neon-clean-1-mx0lxgtn/preview.webp",
-    "width": 12147,
-    "height": 16384,
-    "tiles": "https://ayham-em48.github.io/vice-tracker-data/map/leonida-yanis-v18-neon-clean-1-mx0lxgtn/{z}/{x}/{y}.webp",
-    "tileSize": 1024,
-    "home": true
+    "image": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-yanis-v18/preview.webp",
+    "width": 15104,
+    "height": 20992,
+    "tiles": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-yanis-v18/{z}/{x}/{y}.jpg",
+    "tilesHD": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-yanis-v18/hd/{z}/{x}/{y}.jpg",
+    "tileSize": 256,
+    "home": true,
+    "credit": "Map + landmarks: gtadb.org & contributors, YANIS V18 (CC BY 4.0), cropped",
+    "creditUrl": "https://map.gtadb.org",
+    "landmarks": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-yanis-v18/landmarks.json"
   },
   "auth": {
     "allowGuest": true
@@ -1861,8 +1866,8 @@
           "giver": "Shirley",
           "pins": [
             {
-              "x": 0.4103,
-              "y": 0.8176,
+              "x": 0.4246,
+              "y": 0.7953,
               "label": "0"
             }
           ]
@@ -1903,8 +1908,8 @@
           "giver": "Kyle",
           "pins": [
             {
-              "x": 0.3305,
-              "y": 0.3453,
+              "x": 0.3468,
+              "y": 0.3486,
               "label": "0"
             }
           ]
@@ -1952,8 +1957,8 @@
           "giver": "Billy",
           "pins": [
             {
-              "x": 0.3295,
-              "y": 0.3091,
+              "x": 0.3459,
+              "y": 0.3144,
               "label": "0"
             }
           ]
@@ -2022,8 +2027,8 @@
           "giver": "Andy",
           "pins": [
             {
-              "x": 0.4581,
-              "y": 0.4117,
+              "x": 0.4712,
+              "y": 0.4114,
               "label": "0"
             }
           ]
@@ -2036,8 +2041,8 @@
           "giver": "Andy",
           "pins": [
             {
-              "x": 0.4581,
-              "y": 0.4117,
+              "x": 0.4712,
+              "y": 0.4114,
               "label": "0"
             }
           ]
@@ -2120,8 +2125,8 @@
           "giver": "Dunk",
           "pins": [
             {
-              "x": 0.2149,
-              "y": 0.3607,
+              "x": 0.2342,
+              "y": 0.3632,
               "label": "0"
             }
           ]
@@ -2155,8 +2160,8 @@
           "giver": "Pilot Pete",
           "pins": [
             {
-              "x": 0.3874,
-              "y": 0.7629,
+              "x": 0.4023,
+              "y": 0.7436,
               "label": "0"
             }
           ]
