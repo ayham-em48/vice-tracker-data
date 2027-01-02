@@ -1,7 +1,7 @@
 {
   "$schema": "./data.schema.json",
-  "version": 5.0,
-  "updatedAt": "2027-01-01",
+  "version": 5.1,
+  "updatedAt": "2027-01-02",
   "update": {
     "latestVersion": "1.1.0",
     "minVersion": "1.2.0",
@@ -212,16 +212,16 @@
   "mapImage": {
     "enabled": true,
     "title": "Leonida map",
-    "image": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-yanis-v18/preview.webp",
-    "width": 15104,
-    "height": 20992,
-    "tiles": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-yanis-v18/{z}/{x}/{y}.jpg",
-    "tilesHD": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-yanis-v18/hd/{z}/{x}/{y}.jpg",
+    "image": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-day/preview.webp",
+    "width": 30208,
+    "height": 41984,
+    "tiles": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-day/{z}/{x}/{y}.jpg",
+    "tilesHD": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-day/hd/{z}/{x}/{y}.jpg",
     "tileSize": 256,
     "home": true,
-    "credit": "Map + landmarks: gtadb.org & contributors, YANIS V18 (CC BY 4.0), cropped",
+    "credit": "Map + landmarks: gtadb.org & contributors, Day map (CC BY 4.0), cropped",
     "creditUrl": "https://map.gtadb.org",
-    "landmarks": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-yanis-v18/landmarks.json"
+    "landmarks": "https://ayham-em48.github.io/vice-tracker-data/map/gtadb-day/landmarks.json"
   },
   "auth": {
     "allowGuest": true

@@ -1,7 +1,7 @@
 {
   "$schema": "./data.schema.json",
-  "version": 5.0,
-  "updatedAt": "2027-01-01",
+  "version": 5.1,
+  "updatedAt": "2027-01-02",
   "update": {
     "latestVersion": "1.1.0",
     "minVersion": "1.2.0",
@@ -212,16 +212,16 @@
   "mapImage": {
     "enabled": true,
     "title": "Leonida map",
-    "image": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-yanis-v18/preview.webp",
-    "width": 15104,
-    "height": 20992,
-    "tiles": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-yanis-v18/{z}/{x}/{y}.jpg",
-    "tilesHD": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-yanis-v18/hd/{z}/{x}/{y}.jpg",
+    "image": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-day/preview.webp",
+    "width": 30208,
+    "height": 41984,
+    "tiles": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-day/{z}/{x}/{y}.jpg",
+    "tilesHD": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-day/hd/{z}/{x}/{y}.jpg",
     "tileSize": 256,
     "home": true,
-    "credit": "Map + landmarks: gtadb.org & contributors, YANIS V18 (CC BY 4.0), cropped",
+    "credit": "Map + landmarks: gtadb.org & contributors, Day map (CC BY 4.0), cropped",
     "creditUrl": "https://map.gtadb.org",
-    "landmarks": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-yanis-v18/landmarks.json"
+    "landmarks": "https://raw.githubusercontent.com/ayham-em48/vice-tracker-data/claude/project-thread-6a9nfg/map/gtadb-day/landmarks.json"
   },
   "auth": {
     "allowGuest": true
