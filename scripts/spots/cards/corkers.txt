@@ -1,0 +1,24 @@
+1|Aoi Watanabe|Vice-Dale County|Peacock Bay|Highest point of the building with lawnchairs overlooking the mall, on the banister
+2|Victor Maravilla|Kelly County|Ambrosia|On a bench just outside the bathrooms
+3|Si-Woo Choo|Vice-Dale County|Washington Beach|On the closed refreshments stand
+4|Miguel Ayala|Lummox County|Moreau|On the concrete wall behind the Ranger Station
+5|Xavier Gomez|Vice-Dale County|Hamlet|Stuck to the refrigerator in the car wash office
+6|Jesus De Fuente|Vice-Dale County|Hamlet|On the banister on the second floor
+7|Terrence Jackson|Lummox County|East Lummox County|In the container on the property with the gnomes
+8|Terrence Jackson|Leonard County|Belville|On the floor next to a poolside lounge chair
+9|Terrence Jackson|Mariana County|Grassrivers|On the floor by the bench closest to the ticket window
+10|Jonah Clemmons|Mariana County|Watson Bay|On a stand in the bedroom on the right, past the woman lying in the hallway
+11|Jonah Clemmons|Vice-Dale County|Salton|On a chess table under the overhang
+12|Jonah Clemmons|Vice-Dale County|Southside|On the rooftops, next to a chair
+13|Samuel Buono|Mariana County|Grassrivers|On the junction box at the top of the radio tower
+14|Samuel Buono|Vice-Dale County|Tequesta|On a bench at the tram station
+15|Samuel Buono|Mariana County|Watson Bay|On a bench upstairs on the front porch
+16|Franklin Turner|Leonard County|Belville|In the garage, on the bench by the baseball bat
+17|Franklin Turner|Leonard County|Waning Sands|In the garage, on the back counter
+18|Franklin Turner|Mariana County|Capri|On a second-floor table at the base of the steps to the third floor
+19|Carlos Larios|Vice-Dale County|Ocean Beach|Under the overhang by the cooler
+20|Carlos Larios|Vice-Dale County|Balsero|On the corkboard inside the US National Mail Service building
+21|Carlos Larios|Vice-Dale County|Rockridge|On the rooftop floor by some chairs
+22|Anthony Herndon|Kelly County|Frogswater|On a bench in the detached garage
+23|Anthony Herndon|Vice-Dale County|VCIA|On a desk in the room behind the Lost & Found; entering triggers police
+24|Anthony Herndon|Vice-Dale County|Tequesta|In a safe inside the storage garage

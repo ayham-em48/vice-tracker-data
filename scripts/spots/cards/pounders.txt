@@ -1,0 +1,24 @@
+13|Maximus Goldbart|Mariana County|Southwind|TV stand outside the shed downstairs
+3|Lionel Taber|Mariana County|Key Lento|Bathroom toilet inside a house
+19|Laki Maivia|Mariana County|Cottonmouth Lake|Inside the safe, code 44017
+1|Granian Beach|Mariana County|Watson Bay|Floor of the first bedroom on the right
+11|Dravy Mease|Vice-Dale County|Hamlet|Banister in front of Skeeter's
+22|Randolph Topolski|Vice-Dale County|Hamlet|Floor inside the little shack
+14|Maximus Goldbart|Vice-Dale County|Salton|Chess table just outside the building
+8|Sione Apa|Vice-Dale County|Tequesta|Locker room of the Vice Seven Condominiums Gym
+24|Randolph Topolski|Vice-Dale County|Tequesta|Roof, next to a chair outside the inaccessible roof door
+16|Rider Butler|Vice-Dale County|Balsero|Inside the trailer's living room
+7|Sione Apa|Vice-Dale County|Rockridge|Apartment 23, top floor, back room, on a desk
+21|Laki Maivia|Vice-Dale County|Rialto Islands|Workout room, second floor
+20|Laki Maivia|Vice-Dale County|Ocean Beach|Roof living area (ladder with purple lights), near workout equipment
+12|Dravy Mease|Vice-Dale County|Ocean Beach|Shipping container hanging on the lockers at Muscle Sands workout area
+18|Rider Butler|Vice-Dale County|Ocean Beach|Bench in the swimming pool area
+10|Dravy Mease|Vice-Dale County|Washington Beach|Second floor poolside hallway, box of sports memorabilia
+15|Maximus Goldbart|Leonard County|Waning Sands|Garage, back wall shelf
+2|Zander Paton|Leonard County|Waning Sands|Near the bench outside the pavilion
+4|Tyson Brooks|Leonard County|Waning Sands|Inside the garage, on the counter
+5|Benjamin Quintana|Kelly County|Ambrosia|Windowsill on the canopy side of the building
+6|Bingo Johnson|Kelly County|Port Gellhorn|Inside the trailer, hanging on the refrigerator
+23|Randolph Topolski|Kelly County|Manifest Canyon|Upper part of the barn (Apple Orchard building), climb the tractor in back
+17|Rider Butler|Lummox County|Millport|Floor next to a bench at the train station
+9|Sione Apa|Lummox County|Grayson|Porch on the side of the house, tucked into a magazine

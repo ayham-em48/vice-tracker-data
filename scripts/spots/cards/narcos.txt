@@ -1,0 +1,24 @@
+1|Bryson Powers (White)|Vice-Dale County|Vice Beach|Table inside the lifeguard hut
+2|Carl Kasey (White)|Mariana County|Key Lento|Bags under the bench next to the basketball court
+3|Branco Roncevic (White)|Vice-Dale County|La Perle|Railing of the house's front porch
+4|Andre Stevenson (White)|Leonard County|Waning Sands|Back of the statue on basketball balls outside Baller World
+5|Antoine Bello (White)|Vice-Dale County|Tequesta|Beside a white bag under a green bench, under the flyover near two basketball courts
+6|Christoph Schulz (White)|Vice-Dale County|Downtown|Office of the Eris clothes store, through the door behind the fitting rooms on the second floor
+7|Kyle Lewicki (Silver)|Kelly County|Port Gellhorn|Southern-most bleacher at the basketball courts
+8|Kyle Lewicki (Teal)|Vice-Dale County|Bayside|Bench in the southwest hallway inside Dynamix Fitness
+9|Kyle Lewicki (Orange)|Mariana County|Capri|Corner of a table behind Hair by Clair salon, up some stairs
+10|Beck R. Heffer (Silver)|Vice-Dale County|Hamlet|Ledge on the arch on the roof of Te Invito, reached by a ladder at the back
+11|Beck R. Heffer (Teal)|Vice-Dale County|Downtown|Row of seats at the train station, up the steps
+12|Beck R. Heffer (Orange)|Leonard County|Port Gellhorn|Corkboard above a PC in the office of Powell's Construction & Lumber Supply warehouse
+13|Otis Adams (Silver)|Vice-Dale County|Downtown|Locker in the storage room on the south side of the CBA Independent construction site
+14|Otis Adams (Teal)|Vice-Dale County|VCIA|Top of a black chair against the wall of the central terminal
+15|Otis Adams (Orange)|Vice-Dale County|Washington Beach|Second floor balcony of the apartment building
+16|Dylan Eequiel Mack Jr. (Bronze)|Vice-Dale County|Downtown|Base of the large basketball hoop sculpture in the centre of the Sahara Arena
+17|Dylan Eequiel Mack Jr. (Silver)|Mariana County|Capri|TV stand in front of the TV, in the house surrounded by a fumigation tent
+18|Dylan Eequiel Mack Jr. (Gold)|Vice-Dale County|Washington Beach|Highest roof of the Amphitrite building, via stairs and ladders from the southwest side
+19|Nicky McVee (Bronze)|Vice-Dale County|Peacock Bay|Roof of The Ortega Rooms, beneath a white folding chair
+20|Nicky McVee (Silver)|Mariana County|Watson Bay|Fridge inside the blue house
+21|Nicky McVee (Gold)|Vice-Dale County|Ocean Beach|Next to a red bag on the basketball court on the roof of Beach Rose Apartments
+22|Leroy Rook (Bronze)|Mariana County|Watson Bay|Safe in the second floor office of the Royal Bay Marina (code 0135 or a Sticky Bomb)
+23|Leroy Rock (Silver)|Vice-Dale County|South Vice-Dale County|Safe in the offices of the Apollo Aggregates warehouse
+24|Leroy Rock (Gold)|Leonard County|Belville|Safe in a bedroom closet of a cream-coloured house

@@ -1,0 +1,24 @@
+1|Carl Camp|Kelly County|Ambrosia|On the bleachers outside the basketball court
+2|Lloyd Robinson|Vice-Dale County|Tequesta|In the bridge control room upstairs
+3|Marquise Bernard|Mariana County|Key Lento|On a wooden barrel outside at the Island Dreams dock
+4|Santiago Lopez|Mariana County|Key Lento|In a bedroom inside the trailer, on a nightstand
+5|Oluwa Mohammed|Vice-Dale County|Rockridge|Inside the lower middle apartment, back room, on a desk
+6|Jackson Belton|Vice-Dale County|Little Cuba|On a railing upstairs
+7|Nikkander Orlov|Mariana County|Watson Bay|On shelves in the makeshift carport
+8|Nikkander Orlov|Vice-Dale County|Southside|On the banister on the back porch
+9|Nikkander Orlov|Leonard County|Waning Sands|In the garage, on a counter
+10|Jakob Markic|Vice-Dale County|Little Cuba|On the washing machines outside
+11|Jakob Markic|Lummox County|East Lummox County|On the basketball hoop base in the front lawn
+12|Jakob Markic|Vice-Dale County|Tequesta|On a bench at the tram station upstairs
+13|Damarion Carter|Vice-Dale County|Washington Beach|On the desk in the outdoor living area on the roof
+14|Damarion Carter|Leonard County|Waning Sands|By a chair, up the billboard behind the gas station
+15|Damarion Carter|Vice-Dale County|Ocean Beach|On a banister on the second floor in front of the elevator
+16|Chibuike Bello|Kelly County|Ambrosia|On the refrigerator inside the trailer
+17|Chibuike Bello|Vice-Dale County|Little Cuba|On the roof above Payday Loans, near the lawn chair
+18|Chibuike Bello|Leonard County|Waning Sands|In the garage near the cooler
+19|Terrance Ericks|Vice-Dale County|La Perle|On a shelf inside the garage
+20|Terrance Ericks|Vice-Dale County|Decor District|Inside the staff room on the corkboard
+21|Terrance Ericks|Vice-Dale County|Salton|On the roof's edge in the highest corner, in front of a lawn chair
+22|Quinton Allen|Lummox County|East Lummox County|In the safe inside the trailer
+23|Quinton Allen|Kelly County|Ambrosia|In room 115 of the motel, in the safe (combination 4242)
+24|Quinton Allen|Kelly County|Emerald Springs|Inside the abandoned house, in a safe opened with explosives
