@@ -21,7 +21,7 @@ for (const line of fs.readFileSync(dir + '/manual.txt', 'utf8').split(/\r?\n/)) 
   const [label, id, precision, note, off] = line.split('|'); const l = byId[id]; const [dx, dy] = (off || '0,0').split(',').map(Number);
   (manual[curM] ||= {})[label] = { label, x: r5(l.x + dx), y: r5(l.y + dy), precision, where: note, gtadb: id };
 }
-for (const f of ['cards', 'others', 'flamingos']) {
+for (const f of ['cards', 'others', 'flamingos', 'stunts']) {
   const placed = JSON.parse(fs.readFileSync(`${dir}/${f}.placed.json`, 'utf8'));
   for (const [item, list] of Object.entries(placed)) {
     all[item] = list.map((p, i) => manual[item]?.[p.label] ?? ({

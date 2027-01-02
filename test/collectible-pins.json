@@ -6081,6 +6081,972 @@
     "precision": "area",
     "where": "Featherstone Islands: in the water among flamingos, NE tip of the big island"
    }
+  ],
+  "g6-act-022": [
+   {
+    "label": "Mile Zero Air Station South",
+    "x": 0.28588,
+    "y": 0.84117,
+    "precision": "near",
+    "where": "Goose Key: Mile Zero Air Station, dirt slope outside the base fence; jump NW over the fence onto the concrete pad",
+    "gtadb": "L354"
+   },
+   {
+    "label": "Mile Zero Air Station",
+    "x": 0.28588,
+    "y": 0.84117,
+    "precision": "near",
+    "where": "Goose Key: Mile Zero Air Station, dirt slope before the barbed-wire fence; jump NW onto the grass by the taxiway",
+    "gtadb": "L354"
+   },
+   {
+    "label": "Saltrock Bridge West",
+    "x": 0.28588,
+    "y": 0.84117,
+    "precision": "near",
+    "where": "Goose Key: Saltrock Bridge, broken deck by Mile Zero Air Station; jump E across the gap",
+    "gtadb": "L354"
+   },
+   {
+    "label": "Saltrock Bridge East",
+    "x": 0.36565,
+    "y": 0.87619,
+    "precision": "near",
+    "where": "Abismo Key: Saltrock Bridge, last rising piece on the Abismo Key side; jump E over the water",
+    "gtadb": "L589"
+   },
+   {
+    "label": "Key Lento Bridge West",
+    "x": 0.62718,
+    "y": 0.78177,
+    "precision": "near",
+    "where": "Key Lento: Key Lento Bridge (defunct), broken end beside Sunbelt Hwy; drive off over the gap",
+    "gtadb": "L826"
+   },
+   {
+    "label": "Key Lento Bridge East",
+    "x": 0.62718,
+    "y": 0.78177,
+    "precision": "near",
+    "where": "Key Lento: Key Lento Bridge (defunct), second broken end; clear the water onto the last piece",
+    "gtadb": "L826"
+   },
+   {
+    "label": "Schlott Construction Key Lento",
+    "x": 0.58087,
+    "y": 0.81852,
+    "precision": "area",
+    "where": "Key Lento: Schlott Construction, wooden ramp on the building site; jump SW onto a flat roof"
+   },
+   {
+    "label": "Ocean Sound Road",
+    "x": 0.66274,
+    "y": 0.7525,
+    "precision": "approx",
+    "where": "Corsair Key: Ocean Sound Road, metal ramp between containers; jump NE over the water",
+    "gtadb": "L1825"
+   },
+   {
+    "label": "Southpoint Airfield",
+    "x": 0.56196,
+    "y": 0.74721,
+    "precision": "near",
+    "where": "Shoeless Keys: Southpoint Airfield, sand slope at the end of the runway; jump S over the water",
+    "gtadb": "L1562"
+   },
+   {
+    "label": "Longneck Trail",
+    "x": 0.44809,
+    "y": 0.65146,
+    "precision": "area",
+    "where": "Mariana County: Longneck Trail, broken wooden bridge; jump S over the river"
+   },
+   {
+    "label": "US Route 82 Construction",
+    "x": 0.45083,
+    "y": 0.71511,
+    "precision": "area",
+    "where": "Grassrivers: US-82 roadworks, dirt slope; jump N over the footbridge onto the road"
+   },
+   {
+    "label": "Goliath Global Quarry Railroad",
+    "x": 0.47901,
+    "y": 0.57238,
+    "precision": "near",
+    "where": "Breakwater Quarry: Goliath Global, dirt slope; jump NW over the railway bridge",
+    "gtadb": "L5719"
+   },
+   {
+    "label": "Goliath Global Quarry Storage",
+    "x": 0.47901,
+    "y": 0.57238,
+    "precision": "near",
+    "where": "Breakwater Quarry: Goliath Global, gravel slope; jump W over the shed with the tank",
+    "gtadb": "L5719"
+   },
+   {
+    "label": "Goliath Global Quarry Heap",
+    "x": 0.47901,
+    "y": 0.57238,
+    "precision": "near",
+    "where": "Breakwater Quarry: Goliath Global, low slope on the hilltop; jump NW down to the quarry floor",
+    "gtadb": "L5719"
+   },
+   {
+    "label": "Goliath Global Quarry Lakeside",
+    "x": 0.47901,
+    "y": 0.57238,
+    "precision": "near",
+    "where": "Breakwater Quarry: Goliath Global, gravel slope by the block wall; jump N over the pond",
+    "gtadb": "L5719"
+   },
+   {
+    "label": "Goliath Global Quarry Conveyor",
+    "x": 0.47901,
+    "y": 0.57238,
+    "precision": "near",
+    "where": "Breakwater Quarry: Goliath Global, tall gravel heap; jump SE over the rails and conveyor",
+    "gtadb": "L5719"
+   },
+   {
+    "label": "Nehrling River",
+    "x": 0.44809,
+    "y": 0.65146,
+    "precision": "area",
+    "where": "Mariana County: Nehrling River, rubble ramp at the water; jump NW over the river"
+   },
+   {
+    "label": "Peregrine Bay Coastal",
+    "x": 0.64552,
+    "y": 0.71816,
+    "precision": "near",
+    "where": "Peregrine Bay: sandy lot south of the Tortoise Head Power Plant; jump SW over the yard",
+    "gtadb": "L882"
+   },
+   {
+    "label": "Hamlet Backyard",
+    "x": 0.56953,
+    "y": 0.69292,
+    "precision": "area",
+    "where": "Hamlet: wooden ramp in a run-down backyard; jump W over the house into the LPL lot"
+   },
+   {
+    "label": "Anderson Murphy Construction",
+    "x": 0.56953,
+    "y": 0.69292,
+    "precision": "area",
+    "where": "Hamlet: Anderson Murphy Construction, under the overpasses; jump S over the canal"
+   },
+   {
+    "label": "Apollo Aggregates Quarry",
+    "x": 0.62411,
+    "y": 0.6736,
+    "precision": "near",
+    "where": "Bluegrass: Apollo Aggregates, big sand slope; jump E over Calderone Ave",
+    "gtadb": "L2453"
+   },
+   {
+    "label": "Gator Plaza Parking",
+    "x": 0.6196,
+    "y": 0.64671,
+    "precision": "near",
+    "where": "Southside: Gator Plaza car park top deck; jump N over a low building",
+    "gtadb": "L3400"
+   },
+   {
+    "label": "Peacock Estates",
+    "x": 0.6778,
+    "y": 0.66407,
+    "precision": "near",
+    "where": "Peacock Bay: Peacock Estates, dirt slope at the waterline; jump SE onto a mansion lawn",
+    "gtadb": "L2018"
+   },
+   {
+    "label": "Skorpen Brothers Recycling",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: Skorpen Brothers Recycling bank; jump SW over the water by the bridge"
+   },
+   {
+    "label": "Cargo Road Construction",
+    "x": 0.62679,
+    "y": 0.63543,
+    "precision": "area",
+    "where": "Southside: Cargo Rd, dirt slope at the end of the road; jump NE over the ditch"
+   },
+   {
+    "label": "Go Postal",
+    "x": 0.56983,
+    "y": 0.6339,
+    "precision": "area",
+    "where": "Bluegrass: Go Postal, blast fence inside the airport; jump SW over the fence"
+   },
+   {
+    "label": "West Vice-Dale County Broken Bridge",
+    "x": 0.64881,
+    "y": 0.54927,
+    "precision": "area",
+    "where": "Vice-Dale County: broken bridge behind Road Closed signs; jump W over the river"
+   },
+   {
+    "label": "Schlott Construction West Vice-Dale County",
+    "x": 0.64881,
+    "y": 0.54927,
+    "precision": "area",
+    "where": "Vice-Dale County: Schlott Construction site through the highway underpass; jump N over the river"
+   },
+   {
+    "label": "Interstate 404",
+    "x": 0.64881,
+    "y": 0.54927,
+    "precision": "area",
+    "where": "Vice-Dale County: I-404, rubble slope in a field; jump NE over the interstate"
+   },
+   {
+    "label": "West Vice-Dale County Landfill",
+    "x": 0.64881,
+    "y": 0.54927,
+    "precision": "area",
+    "where": "Vice-Dale County: landfill dirt slope; jump E over Cargo Rd"
+   },
+   {
+    "label": "VCIA North Central Gate",
+    "x": 0.5972,
+    "y": 0.52288,
+    "precision": "near",
+    "where": "Vice City International Airport: airport gate ramp, Balsero side; jump NW onto a hangar roof",
+    "gtadb": "L2396"
+   },
+   {
+    "label": "VCIA Gator Parking",
+    "x": 0.60353,
+    "y": 0.56495,
+    "precision": "area",
+    "where": "Vice City International Airport: Gator Parking top deck; jump N onto the next deck"
+   },
+   {
+    "label": "VCIA Concourse",
+    "x": 0.60353,
+    "y": 0.56495,
+    "precision": "area",
+    "where": "Vice City International Airport: departures hall ramp by orange barrels; jump E onto the bus lot"
+   },
+   {
+    "label": "Banner Hotel & Spa Parking",
+    "x": 0.63285,
+    "y": 0.5755,
+    "precision": "near",
+    "where": "Vice City International Airport: Banner Hotel & Spa car park, level 5; jump SE over the street",
+    "gtadb": "L1353"
+   },
+   {
+    "label": "DTH Depot Parking",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: DTH Depot car park roof; jump S onto the next deck"
+   },
+   {
+    "label": "VCIA Storage Facility",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: depot yard sand slope; jump S over the fence and exit ramp"
+   },
+   {
+    "label": "Vice City Parking Department Salton",
+    "x": 0.65218,
+    "y": 0.56275,
+    "precision": "area",
+    "where": "Salton: Vice City Parking Department car park, level 6; jump N onto I-35"
+   },
+   {
+    "label": "Vice City Parking Department Tequesta",
+    "x": 0.66341,
+    "y": 0.62063,
+    "precision": "area",
+    "where": "Peacock Bay: Vice City Parking Department car park, level 5; jump S over the metro line"
+   },
+   {
+    "label": "Tequesta MVP Park",
+    "x": 0.68651,
+    "y": 0.58847,
+    "precision": "area",
+    "where": "Tequesta: MVP Park car park, one level below the roof; jump N over the street"
+   },
+   {
+    "label": "Tequesta Park In",
+    "x": 0.72813,
+    "y": 0.58888,
+    "precision": "area",
+    "where": "Tequesta Retreat: Park In car park roof by the hedge; jump S onto the roundabout road"
+   },
+   {
+    "label": "SW 4th Avenue Construction",
+    "x": 0.68651,
+    "y": 0.58847,
+    "precision": "area",
+    "where": "Tequesta: SW 4th Ave, sand heap under the overpasses; jump N over the river"
+   },
+   {
+    "label": "Vice City Parking Department Downtown",
+    "x": 0.70411,
+    "y": 0.54128,
+    "precision": "area",
+    "where": "Downtown: Vice City Parking Department car park under the highway; jump N down to the lot"
+   },
+   {
+    "label": "Valdemar on the River Parking North",
+    "x": 0.66552,
+    "y": 0.54228,
+    "precision": "near",
+    "where": "Little Cuba: Valdemar on the River car park roof corner; jump NW onto the bridge",
+    "gtadb": "L3081"
+   },
+   {
+    "label": "Valdemar on the River Parking South",
+    "x": 0.66552,
+    "y": 0.54228,
+    "precision": "near",
+    "where": "Little Cuba: Valdemar on the River car park roof edge; jump N onto the street",
+    "gtadb": "L3081"
+   },
+   {
+    "label": "Downtown MVP Park",
+    "x": 0.68651,
+    "y": 0.58847,
+    "precision": "area",
+    "where": "Tequesta: MVP Park car park, level 7 wall opening; jump W between towers"
+   },
+   {
+    "label": "Shoreline Park Amphitheater",
+    "x": 0.72537,
+    "y": 0.54497,
+    "precision": "near",
+    "where": "Downtown: Shoreline Park, dirt slope through the big ring; jump NE",
+    "gtadb": "L824"
+   },
+   {
+    "label": "Mariner's Highway",
+    "x": 0.78527,
+    "y": 0.56064,
+    "precision": "area",
+    "where": "Port Vice City: raised half of the lift bridge; jump E onto Mariner's Highway"
+   },
+   {
+    "label": "Port Vice City Plus Parking",
+    "x": 0.78527,
+    "y": 0.56064,
+    "precision": "area",
+    "where": "Port Vice City: Plus Parking, level 3 wall opening; jump E down to the road"
+   },
+   {
+    "label": "Dalton Island Sculpture Park",
+    "x": 0.86992,
+    "y": 0.60102,
+    "precision": "near",
+    "where": "Dalton Island: curved gold sculpture by the Big Entrance Sculpture; jump N onto the lawn",
+    "gtadb": "L2126"
+   },
+   {
+    "label": "Ocean Beach Marina",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: pink and black promo ramp at the marina; jump NW onto the quay path"
+   },
+   {
+    "label": "Harrison Harbor Parking",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: Harrison Harbor car park roof corner; jump NE down to the street"
+   },
+   {
+    "label": "Vice Beach Police Headquarters",
+    "x": 0.84397,
+    "y": 0.51731,
+    "precision": "near",
+    "where": "Ocean Beach: Vice Beach Police car park roof; jump S onto the street",
+    "gtadb": "L1293"
+   },
+   {
+    "label": "Cruda Y Asi",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: Cruda Y Asi car park roof edge (blue bay); jump E onto the crossroads"
+   },
+   {
+    "label": "Sixth & Harper Parking",
+    "x": 0.85442,
+    "y": 0.52355,
+    "precision": "near",
+    "where": "Ocean Beach: Sixth & Harper car park roof; jump NE onto the Ocean Beach Plus roof",
+    "gtadb": "L6259"
+   },
+   {
+    "label": "Ocean Beach Plus Parking",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: Ocean Beach Plus car park, yellow frame on level 4; jump N"
+   },
+   {
+    "label": "Ocean Beach MVP Park South",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: MVP Park car park roof; jump SW onto the pavement"
+   },
+   {
+    "label": "Vice City Parking Department Ocean Beach",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: Vice City Parking Department roof edge by orange arrows; jump S into an alley"
+   },
+   {
+    "label": "Vice Beach Park In",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: Park In car park roof edge; jump S onto the crossroads"
+   },
+   {
+    "label": "7777 Ocean Beach Parking",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: 7777 car park open deck; jump S onto the Nolan Center deck"
+   },
+   {
+    "label": "Nolan Center Parking",
+    "x": 0.86062,
+    "y": 0.50077,
+    "precision": "area",
+    "where": "Ocean Beach: Nolan Center car park roof edge; jump E down to the road"
+   },
+   {
+    "label": "Ocean Beach MVP Park North",
+    "x": 0.84553,
+    "y": 0.45052,
+    "precision": "area",
+    "where": "Oldby Island: MVP Park car park roof; jump N over the highway"
+   },
+   {
+    "label": "Hoopla Construction",
+    "x": 0.84553,
+    "y": 0.45052,
+    "precision": "area",
+    "where": "Oldby Island: Hoopla Construction site, big dirt slope; jump E onto the sand"
+   },
+   {
+    "label": "Dolly and Darrel Zimmermann Parking",
+    "x": 0.8214,
+    "y": 0.4571,
+    "precision": "area",
+    "where": "Penmarch Isle: Zimmermann car park roof; jump N down to the road"
+   },
+   {
+    "label": "Opulence Construction",
+    "x": 0.74789,
+    "y": 0.43064,
+    "precision": "near",
+    "where": "Decor District: Opulence building site at the water; jump N over the water",
+    "gtadb": "L168"
+   },
+   {
+    "label": "Interstate 97 West",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: end of the closed I-97 ramp; jump SW under the highway"
+   },
+   {
+    "label": "Interstate 97 East",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: closed I-97 on-ramp, metal ramp; jump S onto the interstate"
+   },
+   {
+    "label": "Mastodon U.S.A",
+    "x": 0.71188,
+    "y": 0.45929,
+    "precision": "near",
+    "where": "Stockyard: Mastodon building site under the highway; jump N through the Black Holes sign",
+    "gtadb": "L485"
+   },
+   {
+    "label": "Blackwell Sandrock",
+    "x": 0.7013,
+    "y": 0.48304,
+    "precision": "area",
+    "where": "Crosstown: Blackwell Sandrock unfinished building corridor; jump NW over the street"
+   },
+   {
+    "label": "La Perle Parking Lot",
+    "x": 0.6829,
+    "y": 0.46671,
+    "precision": "area",
+    "where": "La Perle: metal ramp against a container; jump NW onto the bridge"
+   },
+   {
+    "label": "Vice-Dale Police Parking",
+    "x": 0.7013,
+    "y": 0.48304,
+    "precision": "area",
+    "where": "Crosstown: police car park roof; jump S over the tracks"
+   },
+   {
+    "label": "Apollo Aggregates South",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: Apollo Aggregates yard; jump NW over a low building"
+   },
+   {
+    "label": "Leone Street",
+    "x": 0.59789,
+    "y": 0.50704,
+    "precision": "area",
+    "where": "Balsero: Leone St, dirt slope at the bend; jump NW over the water"
+   },
+   {
+    "label": "Lake Leonida Lock South",
+    "x": 0.61499,
+    "y": 0.31117,
+    "precision": "approx",
+    "where": "Lake Leonida: lock ramp; jump W over the lock",
+    "gtadb": "L1000"
+   },
+   {
+    "label": "Waste Transfer Services Lake",
+    "x": 0.58924,
+    "y": 0.41023,
+    "precision": "near",
+    "where": "Belville: Waste Transfer Services, slope by the lake; jump E over the water",
+    "gtadb": "L472"
+   },
+   {
+    "label": "Waste Transfer Services Pond",
+    "x": 0.58924,
+    "y": 0.41023,
+    "precision": "near",
+    "where": "Belville: Waste Transfer Services dump; jump NW over the ditch",
+    "gtadb": "L472"
+   },
+   {
+    "label": "Waste Transfer Services North",
+    "x": 0.58924,
+    "y": 0.41023,
+    "precision": "near",
+    "where": "Belville: Waste Transfer Services heap; jump N over two ponds",
+    "gtadb": "L472"
+   },
+   {
+    "label": "Waste Transfer Services South",
+    "x": 0.58924,
+    "y": 0.41023,
+    "precision": "near",
+    "where": "Belville: Waste Transfer Services heap; jump SE into bushes",
+    "gtadb": "L472"
+   },
+   {
+    "label": "Lake Bonner Construction East",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: Lake Bonner, slope by the overpass; jump S onto I-97"
+   },
+   {
+    "label": "Lake Bonner Construction West",
+    "x": 0.65919,
+    "y": 0.40168,
+    "precision": "area",
+    "where": "Belville: Lake Bonner sandy lot; jump S over the water"
+   },
+   {
+    "label": "Thundergolf",
+    "x": 0.73737,
+    "y": 0.33425,
+    "precision": "near",
+    "where": "Waning Sands: Thundergolf, slope beside the round building; jump S over its roof",
+    "gtadb": "L158"
+   },
+   {
+    "label": "Lake Leonida Lock East",
+    "x": 0.61499,
+    "y": 0.31117,
+    "precision": "approx",
+    "where": "Lake Leonida: lock slope; jump S onto the road",
+    "gtadb": "L1000"
+   },
+   {
+    "label": "Richard Barebone Overpass South",
+    "x": 0.73915,
+    "y": 0.25356,
+    "precision": "area",
+    "where": "Richard Barebone State Park: unfinished overpass sand bank; jump NW between pillars"
+   },
+   {
+    "label": "Richard Barebone Overpass North",
+    "x": 0.73915,
+    "y": 0.25356,
+    "precision": "area",
+    "where": "Richard Barebone State Park: unfinished overpass north bank; jump SE over the girders"
+   },
+   {
+    "label": "The Free State of Henry Perculay",
+    "x": 0.66196,
+    "y": 0.36369,
+    "precision": "area",
+    "where": "Leonard County: The Free State of Henry Perculay, ridge slope; jump SE over the barn"
+   },
+   {
+    "label": "Kalaga River",
+    "x": 0.66196,
+    "y": 0.36369,
+    "precision": "area",
+    "where": "Leonard County: Kalaga River road bend; jump S over the river"
+   },
+   {
+    "label": "The Hog House",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "Kelly County: The Hog House, caved-in barn roof; jump W"
+   },
+   {
+    "label": "Gellhorn Pylons",
+    "x": 0.31579,
+    "y": 0.42782,
+    "precision": "area",
+    "where": "Gellhorn: rock hill by the pylon; jump NW"
+   },
+   {
+    "label": "Gellhorn International Raceway",
+    "x": 0.33907,
+    "y": 0.40686,
+    "precision": "near",
+    "where": "Port Gellhorn: Gellhorn International Raceway, slope beside the track; jump N over the track",
+    "gtadb": "L2668"
+   },
+   {
+    "label": "Gellhorn Hilltop",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: top of the hill dirt track; jump W"
+   },
+   {
+    "label": "Gellhorn Campsite",
+    "x": 0.31579,
+    "y": 0.42782,
+    "precision": "area",
+    "where": "Gellhorn: long wooden ramp on the hill; jump NW over the road"
+   },
+   {
+    "label": "Abandoned Radio Station",
+    "x": 0.24822,
+    "y": 0.38207,
+    "precision": "near",
+    "where": "Wild Hog Point: Wild Hog Point Radar Base, plank ramp by a dead tree; jump SE to the old airstrip",
+    "gtadb": "L3789"
+   },
+   {
+    "label": "Axiom House",
+    "x": 0.25263,
+    "y": 0.28956,
+    "precision": "area",
+    "where": "Draper Island: Axiom House, metal ramp by yellow blocks; jump S over the railway"
+   },
+   {
+    "label": "Draper Island",
+    "x": 0.25263,
+    "y": 0.28956,
+    "precision": "area",
+    "where": "Draper Island: metal ramp under the overpasses; jump SW onto I-45"
+   },
+   {
+    "label": "Gellhorn Drive-In Theatre",
+    "x": 0.32628,
+    "y": 0.34756,
+    "precision": "near",
+    "where": "Port Gellhorn: Gellhorn Drive-In, ramp by the shed; jump NW onto the lot",
+    "gtadb": "L7574"
+   },
+   {
+    "label": "Prairie Court",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: Prairie Court, board against a caravan; jump SW"
+   },
+   {
+    "label": "Center of Praise & Purpose",
+    "x": 0.3291,
+    "y": 0.34311,
+    "precision": "near",
+    "where": "Port Gellhorn: Center of Praise & Purpose building site; jump NW over the church roof",
+    "gtadb": "L303"
+   },
+   {
+    "label": "Gellhorn Roadworks West",
+    "x": 0.31866,
+    "y": 0.35629,
+    "precision": "area",
+    "where": "Port Gellhorn: roadworks slope; jump W onto the road"
+   },
+   {
+    "label": "Gellhorn Roadworks East",
+    "x": 0.31579,
+    "y": 0.42782,
+    "precision": "area",
+    "where": "Gellhorn: roadworks slope; jump E onto the road"
+   },
+   {
+    "label": "Starlet Motel Construction",
+    "x": 0.31579,
+    "y": 0.42782,
+    "precision": "area",
+    "where": "Gellhorn: roadworks in front of the Starlet Motel; jump NW over the cross street"
+   },
+   {
+    "label": "Howe Dairy",
+    "x": 0.41348,
+    "y": 0.38783,
+    "precision": "near",
+    "where": "Kelly County: Howe Dairy, dirt heap by the barn; jump NW to the silos",
+    "gtadb": "L5282"
+   },
+   {
+    "label": "County Route 62 Roadworks",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "Kelly County: CR 62 roadworks; jump NE over the river"
+   },
+   {
+    "label": "Kelly River",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: Kelly River bank track; jump S over the river"
+   },
+   {
+    "label": "South Ambrosia Broken Bridge",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: broken wooden bridge; jump S over the river"
+   },
+   {
+    "label": "South Ambrosia Water Treatment",
+    "x": 0.55023,
+    "y": 0.3434,
+    "precision": "area",
+    "where": "Ambrosia: tall dirt heap; jump N toward Aggro Feed & Farm Supply"
+   },
+   {
+    "label": "Saputka River",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "Kelly County: Saputka River, low slope; jump N over the road"
+   },
+   {
+    "label": "Manifest Canyon Trail East",
+    "x": 0.41537,
+    "y": 0.29236,
+    "precision": "area",
+    "where": "Manifest Canyon: red dirt slope on the forest trail; jump SW",
+    "gtadb": "L1341"
+   },
+   {
+    "label": "Manifest Canyon Trail West",
+    "x": 0.41537,
+    "y": 0.29236,
+    "precision": "area",
+    "where": "Manifest Canyon: trail edge; jump SW over the road",
+    "gtadb": "L1341"
+   },
+   {
+    "label": "North Kelly County Railroad",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "Kelly County: dirt road bend; jump SW over the railway"
+   },
+   {
+    "label": "North Kelly County Ledge",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "Kelly County: Thrillbilly Mud Club, rubble slope; jump NE over the gully"
+   },
+   {
+    "label": "Mud Club Pond",
+    "x": 0.42999,
+    "y": 0.39296,
+    "precision": "area",
+    "where": "Kelly County: Thrillbilly Mud Club, path above the pond; jump W"
+   },
+   {
+    "label": "Manifest Canyon viewpoint",
+    "x": 0.41537,
+    "y": 0.29236,
+    "precision": "area",
+    "where": "Manifest Canyon: hill edge at the viewpoint; jump SE into the valley",
+    "gtadb": "L1341"
+   },
+   {
+    "label": "Lake Leonida Lock Northwest",
+    "x": 0.61499,
+    "y": 0.31117,
+    "precision": "approx",
+    "where": "Lake Leonida: gravel slope by the water; jump E onto I-27",
+    "gtadb": "L1000"
+   },
+   {
+    "label": "Lake Leonida Lock West",
+    "x": 0.61499,
+    "y": 0.31117,
+    "precision": "approx",
+    "where": "Lake Leonida: lock ramp; jump N onto the dam road",
+    "gtadb": "L1000"
+   },
+   {
+    "label": "Lake Leonida Lock Southwest",
+    "x": 0.61499,
+    "y": 0.31117,
+    "precision": "approx",
+    "where": "Lake Leonida: lock ramp; jump W onto the painted grass",
+    "gtadb": "L1000"
+   },
+   {
+    "label": "Mount Kalaga Lookout Point",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: dirt mound between boardwalks; jump SE",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Kalaga Roadside",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: roadside slope; jump SE",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Millport Harbor",
+    "x": 0.67611,
+    "y": 0.23005,
+    "precision": "area",
+    "where": "Millport: metal ramp by the harbour workshop; jump SE onto the timber yard"
+   },
+   {
+    "label": "Mount Kalaga Visitor Center",
+    "x": 0.53168,
+    "y": 0.21053,
+    "precision": "near",
+    "where": "Mount Kalaga: Mount Kalaga National Park Visitor Center, slope behind it; jump NE over its roof",
+    "gtadb": "L3817"
+   },
+   {
+    "label": "West Kalaga Logging",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: logging site slope; jump W",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Kalaga Pond",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: trail slope; jump N over the pond",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Kalaga Ramp",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: long wooden ramp along the rock face; jump NW",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Kalaga Ridge",
+    "x": 0.51864,
+    "y": 0.23311,
+    "precision": "area",
+    "where": "Mount Kalaga: rocky ridge slope; jump NW",
+    "gtadb": "L530"
+   },
+   {
+    "label": "Grayson Rail Tunnel",
+    "x": 0.38019,
+    "y": 0.20939,
+    "precision": "area",
+    "where": "Grayson: mound above the rail tunnel; jump N over the tracks"
+   },
+   {
+    "label": "Dock Coal Company Freeway",
+    "x": 0.51637,
+    "y": 0.17511,
+    "precision": "near",
+    "where": "Moreau: Dock Coal Co., walkway in the old conveyor; jump N onto the freeway",
+    "gtadb": "L822"
+   },
+   {
+    "label": "Moreau Coal Mound",
+    "x": 0.51637,
+    "y": 0.17511,
+    "precision": "near",
+    "where": "Moreau: Dock Coal Co. coal heap; jump NE over the coal train",
+    "gtadb": "L822"
+   },
+   {
+    "label": "US Route 628",
+    "x": 0.48904,
+    "y": 0.16426,
+    "precision": "area",
+    "where": "Moreau: US-628, big dirt heap; jump E to the old rail bridge"
+   },
+   {
+    "label": "Moreau Broken Bridge",
+    "x": 0.48904,
+    "y": 0.16426,
+    "precision": "area",
+    "where": "Moreau: broken rail bridge; jump W over the freeway"
+   },
+   {
+    "label": "North Moreau Broken Bridge",
+    "x": 0.48904,
+    "y": 0.16426,
+    "precision": "area",
+    "where": "Moreau: broken covered wooden bridge; jump E over the ravine"
+   },
+   {
+    "label": "Bonanza Harbor",
+    "x": 0.48223,
+    "y": 0.13391,
+    "precision": "area",
+    "where": "Bonanza: sandy track at the water; jump E over the fishing hut"
+   },
+   {
+    "label": "Macalister Gold Mine",
+    "x": 0.48904,
+    "y": 0.16426,
+    "precision": "area",
+    "where": "Moreau: MacAlister Gold Mine, hill edge above the village; jump SW into the pit"
+   }
   ]
  }
 }

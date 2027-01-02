@@ -1,0 +1,131 @@
+## g6-act-022
+Mile Zero Air Station South|Goose Key|Mile Zero Air Station, dirt slope outside the base fence; jump NW over the fence onto the concrete pad
+Mile Zero Air Station|Goose Key|Mile Zero Air Station, dirt slope before the barbed-wire fence; jump NW onto the grass by the taxiway
+Saltrock Bridge West|Goose Key|Saltrock Bridge, broken deck by Mile Zero Air Station; jump E across the gap
+Saltrock Bridge East|Abismo Key|Saltrock Bridge, last rising piece on the Abismo Key side; jump E over the water
+Key Lento Bridge West|Key Lento|Key Lento Bridge (defunct), broken end beside Sunbelt Hwy; drive off over the gap
+Key Lento Bridge East|Key Lento|Key Lento Bridge (defunct), second broken end; clear the water onto the last piece
+Schlott Construction Key Lento|Key Lento|Schlott Construction, wooden ramp on the building site; jump SW onto a flat roof
+Ocean Sound Road|Corsair Key|Ocean Sound Road, metal ramp between containers; jump NE over the water
+Southpoint Airfield|Shoeless Keys|Southpoint Airfield, sand slope at the end of the runway; jump S over the water
+Longneck Trail|Mariana County|Longneck Trail, broken wooden bridge; jump S over the river
+US Route 82 Construction|Grassrivers|US-82 roadworks, dirt slope; jump N over the footbridge onto the road
+Goliath Global Quarry Railroad|Breakwater Quarry|Goliath Global, dirt slope; jump NW over the railway bridge
+Goliath Global Quarry Storage|Breakwater Quarry|Goliath Global, gravel slope; jump W over the shed with the tank
+Goliath Global Quarry Heap|Breakwater Quarry|Goliath Global, low slope on the hilltop; jump NW down to the quarry floor
+Goliath Global Quarry Lakeside|Breakwater Quarry|Goliath Global, gravel slope by the block wall; jump N over the pond
+Goliath Global Quarry Conveyor|Breakwater Quarry|Goliath Global, tall gravel heap; jump SE over the rails and conveyor
+Nehrling River|Mariana County|Nehrling River, rubble ramp at the water; jump NW over the river
+Peregrine Bay Coastal|Peregrine Bay|sandy lot south of the Tortoise Head Power Plant; jump SW over the yard
+Hamlet Backyard|Hamlet|wooden ramp in a run-down backyard; jump W over the house into the LPL lot
+Anderson Murphy Construction|Hamlet|Anderson Murphy Construction, under the overpasses; jump S over the canal
+Apollo Aggregates Quarry|Bluegrass|Apollo Aggregates, big sand slope; jump E over Calderone Ave
+Gator Plaza Parking|Southside|Gator Plaza car park top deck; jump N over a low building
+Peacock Estates|Peacock Bay|Peacock Estates, dirt slope at the waterline; jump SE onto a mansion lawn
+Skorpen Brothers Recycling|Southside|Skorpen Brothers Recycling bank; jump SW over the water by the bridge
+Cargo Road Construction|Southside|Cargo Rd, dirt slope at the end of the road; jump NE over the ditch
+Go Postal|Bluegrass|Go Postal, blast fence inside the airport; jump SW over the fence
+West Vice-Dale County Broken Bridge|Vice-Dale County|broken bridge behind Road Closed signs; jump W over the river
+Schlott Construction West Vice-Dale County|Vice-Dale County|Schlott Construction site through the highway underpass; jump N over the river
+Interstate 404|Vice-Dale County|I-404, rubble slope in a field; jump NE over the interstate
+West Vice-Dale County Landfill|Vice-Dale County|landfill dirt slope; jump E over Cargo Rd
+VCIA North Central Gate|Vice City International Airport|airport gate ramp, Balsero side; jump NW onto a hangar roof
+VCIA Gator Parking|Vice City International Airport|Gator Parking top deck; jump N onto the next deck
+VCIA Concourse|Vice City International Airport|departures hall ramp by orange barrels; jump E onto the bus lot
+Banner Hotel & Spa Parking|Vice City International Airport|Banner Hotel & Spa car park, level 5; jump SE over the street
+DTH Depot Parking|Salton|DTH Depot car park roof; jump S onto the next deck
+VCIA Storage Facility|Salton|depot yard sand slope; jump S over the fence and exit ramp
+Vice City Parking Department Salton|Salton|Vice City Parking Department car park, level 6; jump N onto I-35
+Vice City Parking Department Tequesta|Peacock Bay|Vice City Parking Department car park, level 5; jump S over the metro line
+Tequesta MVP Park|Tequesta|MVP Park car park, one level below the roof; jump N over the street
+Tequesta Park In|Tequesta Retreat|Park In car park roof by the hedge; jump S onto the roundabout road
+SW 4th Avenue Construction|Tequesta|SW 4th Ave, sand heap under the overpasses; jump N over the river
+Vice City Parking Department Downtown|Downtown|Vice City Parking Department car park under the highway; jump N down to the lot
+Valdemar on the River Parking North|Little Cuba|Valdemar on the River car park roof corner; jump NW onto the bridge
+Valdemar on the River Parking South|Little Cuba|Valdemar on the River car park roof edge; jump N onto the street
+Downtown MVP Park|Tequesta|MVP Park car park, level 7 wall opening; jump W between towers
+Shoreline Park Amphitheater|Downtown|Shoreline Park, dirt slope through the big ring; jump NE
+Mariner's Highway|Port Vice City|raised half of the lift bridge; jump E onto Mariner's Highway
+Port Vice City Plus Parking|Port Vice City|Plus Parking, level 3 wall opening; jump E down to the road
+Dalton Island Sculpture Park|Dalton Island|curved gold sculpture by the Big Entrance Sculpture; jump N onto the lawn
+Ocean Beach Marina|Ocean Beach|pink and black promo ramp at the marina; jump NW onto the quay path
+Harrison Harbor Parking|Ocean Beach|Harrison Harbor car park roof corner; jump NE down to the street
+Vice Beach Police Headquarters|Ocean Beach|Vice Beach Police car park roof; jump S onto the street
+Cruda Y Asi|Ocean Beach|Cruda Y Asi car park roof edge (blue bay); jump E onto the crossroads
+Sixth & Harper Parking|Ocean Beach|Sixth & Harper car park roof; jump NE onto the Ocean Beach Plus roof
+Ocean Beach Plus Parking|Ocean Beach|Ocean Beach Plus car park, yellow frame on level 4; jump N
+Ocean Beach MVP Park South|Ocean Beach|MVP Park car park roof; jump SW onto the pavement
+Vice City Parking Department Ocean Beach|Ocean Beach|Vice City Parking Department roof edge by orange arrows; jump S into an alley
+Vice Beach Park In|Ocean Beach|Park In car park roof edge; jump S onto the crossroads
+7777 Ocean Beach Parking|Ocean Beach|7777 car park open deck; jump S onto the Nolan Center deck
+Nolan Center Parking|Ocean Beach|Nolan Center car park roof edge; jump E down to the road
+Ocean Beach MVP Park North|Oldby Island|MVP Park car park roof; jump N over the highway
+Hoopla Construction|Oldby Island|Hoopla Construction site, big dirt slope; jump E onto the sand
+Dolly and Darrel Zimmermann Parking|Penmarch Isle|Zimmermann car park roof; jump N down to the road
+Opulence Construction|Decor District|Opulence building site at the water; jump N over the water
+Interstate 97 West|La Perle|end of the closed I-97 ramp; jump SW under the highway
+Interstate 97 East|La Perle|closed I-97 on-ramp, metal ramp; jump S onto the interstate
+Mastodon U.S.A|Stockyard|Mastodon building site under the highway; jump N through the Black Holes sign
+Blackwell Sandrock|Crosstown|Blackwell Sandrock unfinished building corridor; jump NW over the street
+La Perle Parking Lot|La Perle|metal ramp against a container; jump NW onto the bridge
+Vice-Dale Police Parking|Crosstown|police car park roof; jump S over the tracks
+Apollo Aggregates South|Balsero|Apollo Aggregates yard; jump NW over a low building
+Leone Street|Balsero|Leone St, dirt slope at the bend; jump NW over the water
+Lake Leonida Lock South|Lake Leonida|lock ramp; jump W over the lock
+Waste Transfer Services Lake|Belville|Waste Transfer Services, slope by the lake; jump E over the water
+Waste Transfer Services Pond|Belville|Waste Transfer Services dump; jump NW over the ditch
+Waste Transfer Services North|Belville|Waste Transfer Services heap; jump N over two ponds
+Waste Transfer Services South|Belville|Waste Transfer Services heap; jump SE into bushes
+Lake Bonner Construction East|Belville|Lake Bonner, slope by the overpass; jump S onto I-97
+Lake Bonner Construction West|Belville|Lake Bonner sandy lot; jump S over the water
+Thundergolf|Waning Sands|Thundergolf, slope beside the round building; jump S over its roof
+Lake Leonida Lock East|Lake Leonida|lock slope; jump S onto the road
+Richard Barebone Overpass South|Richard Barebone State Park|unfinished overpass sand bank; jump NW between pillars
+Richard Barebone Overpass North|Richard Barebone State Park|unfinished overpass north bank; jump SE over the girders
+The Free State of Henry Perculay|Leonard County|The Free State of Henry Perculay, ridge slope; jump SE over the barn
+Kalaga River|Leonard County|Kalaga River road bend; jump S over the river
+The Hog House|Kelly County|The Hog House, caved-in barn roof; jump W
+Gellhorn Pylons|Gellhorn|rock hill by the pylon; jump NW
+Gellhorn International Raceway|Port Gellhorn|Gellhorn International Raceway, slope beside the track; jump N over the track
+Gellhorn Hilltop|Port Gellhorn|top of the hill dirt track; jump W
+Gellhorn Campsite|Gellhorn|long wooden ramp on the hill; jump NW over the road
+Abandoned Radio Station|Wild Hog Point|Wild Hog Point Radar Base, plank ramp by a dead tree; jump SE to the old airstrip
+Axiom House|Draper Island|Axiom House, metal ramp by yellow blocks; jump S over the railway
+Draper Island|Draper Island|metal ramp under the overpasses; jump SW onto I-45
+Gellhorn Drive-In Theatre|Port Gellhorn|Gellhorn Drive-In, ramp by the shed; jump NW onto the lot
+Prairie Court|Port Gellhorn|Prairie Court, board against a caravan; jump SW
+Center of Praise & Purpose|Port Gellhorn|Center of Praise & Purpose building site; jump NW over the church roof
+Gellhorn Roadworks West|Port Gellhorn|roadworks slope; jump W onto the road
+Gellhorn Roadworks East|Gellhorn|roadworks slope; jump E onto the road
+Starlet Motel Construction|Gellhorn|roadworks in front of the Starlet Motel; jump NW over the cross street
+Howe Dairy|Kelly County|Howe Dairy, dirt heap by the barn; jump NW to the silos
+County Route 62 Roadworks|Kelly County|CR 62 roadworks; jump NE over the river
+Kelly River|Ambrosia|Kelly River bank track; jump S over the river
+South Ambrosia Broken Bridge|Ambrosia|broken wooden bridge; jump S over the river
+South Ambrosia Water Treatment|Ambrosia|tall dirt heap; jump N toward Aggro Feed & Farm Supply
+Saputka River|Kelly County|Saputka River, low slope; jump N over the road
+Manifest Canyon Trail East|Manifest Canyon|red dirt slope on the forest trail; jump SW
+Manifest Canyon Trail West|Manifest Canyon|trail edge; jump SW over the road
+North Kelly County Railroad|Kelly County|dirt road bend; jump SW over the railway
+North Kelly County Ledge|Kelly County|Thrillbilly Mud Club, rubble slope; jump NE over the gully
+Mud Club Pond|Kelly County|Thrillbilly Mud Club, path above the pond; jump W
+Manifest Canyon viewpoint|Manifest Canyon|hill edge at the viewpoint; jump SE into the valley
+Lake Leonida Lock Northwest|Lake Leonida|gravel slope by the water; jump E onto I-27
+Lake Leonida Lock West|Lake Leonida|lock ramp; jump N onto the dam road
+Lake Leonida Lock Southwest|Lake Leonida|lock ramp; jump W onto the painted grass
+Mount Kalaga Lookout Point|Mount Kalaga|dirt mound between boardwalks; jump SE
+Kalaga Roadside|Mount Kalaga|roadside slope; jump SE
+Millport Harbor|Millport|metal ramp by the harbour workshop; jump SE onto the timber yard
+Mount Kalaga Visitor Center|Mount Kalaga|Mount Kalaga National Park Visitor Center, slope behind it; jump NE over its roof
+West Kalaga Logging|Mount Kalaga|logging site slope; jump W
+Kalaga Pond|Mount Kalaga|trail slope; jump N over the pond
+Kalaga Ramp|Mount Kalaga|long wooden ramp along the rock face; jump NW
+Kalaga Ridge|Mount Kalaga|rocky ridge slope; jump NW
+Grayson Rail Tunnel|Grayson|mound above the rail tunnel; jump N over the tracks
+Dock Coal Company Freeway|Moreau|Dock Coal Co., walkway in the old conveyor; jump N onto the freeway
+Moreau Coal Mound|Moreau|Dock Coal Co. coal heap; jump NE over the coal train
+US Route 628|Moreau|US-628, big dirt heap; jump E to the old rail bridge
+Moreau Broken Bridge|Moreau|broken rail bridge; jump W over the freeway
+North Moreau Broken Bridge|Moreau|broken covered wooden bridge; jump E over the ravine
+Bonanza Harbor|Bonanza|sandy track at the water; jump E over the fishing hut
+Macalister Gold Mine|Moreau|MacAlister Gold Mine, hill edge above the village; jump SW into the pit
